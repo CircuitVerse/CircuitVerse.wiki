@@ -1,4 +1,4 @@
-# Projects
+
 These are view project ideas we need to work on 
 
 ## Simulator based projects 
