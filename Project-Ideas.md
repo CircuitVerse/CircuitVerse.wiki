@@ -2,11 +2,13 @@
 These are view project ideas we need to work on 
 
 ## Simulator based projects 
-1. Subcircuit Layout (#48)
+1. Subcircuit Layout (#48)(#36)
    * Implement highly flexible and extensible circuit layout
 1. Mobile app 
    * Touch compatible implementation 
 1. Test Bench 
+1. Miscellaneous Features
+   * Autosave and crash recovery (#34)
 
 ## Backend/Platform based projects
 1. Test suite 
@@ -18,5 +20,6 @@ These are view project ideas we need to work on
 1. Search Engine integration
    * Search engine - projects, users 
 1. Miscellaneous Features
-   * Featured/Trending projects
-   * Autosave and crash recovery 
+   * Featured/Trending projects (#6)
+   * Weekly challenges 
+1. Powerpoint Plugin (#1)
