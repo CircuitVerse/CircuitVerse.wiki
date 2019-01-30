@@ -21,9 +21,8 @@ These are view project ideas we need to work on
    * Grading
    * Ability to restrict features for assignments
    * Testbench integration 
-1. Search Engine integration
-   * Search engine - projects, users 
 1. Miscellaneous Features
+   * Search engine - projects, users 
    * Featured/Trending projects (#6)
    * Weekly challenges 
 1. Powerpoint Plugin (#1)
