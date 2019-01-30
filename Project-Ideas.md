@@ -5,10 +5,14 @@ These are view project ideas we need to work on
 1. Subcircuit Layout (#48)(#36)
    * Implement highly flexible and extensible circuit layout
 1. Mobile app 
-   * Touch compatible implementation 
+   * Touch compatible implementation
+   * Mobile app for iOS and Android 
 1. Test Bench 
 1. Miscellaneous Features
    * Autosave and crash recovery (#34)
+   * Fix issues with combinational analysis 
+   * Improve graph plotting
+   * Subcircuit reordering (#84)
 
 ## Backend/Platform based projects
 1. Test suite 
