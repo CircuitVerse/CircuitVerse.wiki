@@ -30,3 +30,4 @@ These are view project ideas we need to work on
    * Featured/Trending projects (#6)
    * Weekly challenges 
 1. Powerpoint Plugin (#1)
+   * Embed live circuits in powerpoint
