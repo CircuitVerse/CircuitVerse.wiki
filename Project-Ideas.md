@@ -13,6 +13,10 @@ These are view project ideas we need to work on
    * Fix issues with combinational analysis 
    * Improve graph plotting
    * Subcircuit reordering (#84)
+1. Online Interactive Book 
+   * Create informative material for digital logic design 
+   * Design interactive circuits 
+   * Aim is to provide create a DIY digital logic design E-book
 
 ## Backend/Platform based projects
 1. Test suite 
