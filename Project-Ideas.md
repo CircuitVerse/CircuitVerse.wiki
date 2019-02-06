@@ -3,6 +3,8 @@ These are view project ideas contributors can work on
 
 # Project 1 - Subcircuit Layout 
 
+**Difficulty:** Hard
+
 ## Brief Explanation: 
 SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can only chose the position of inputs, outputs and the dimension of the subcircuit. While this is more than sufficient for most users, advanced users require more flexibility. The following features are to be implemented
 
@@ -23,11 +25,13 @@ SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can 
    * Subcircuit rendering - Correctly render the subcircuit as per the design. 
    * User Interface - The layout mode where the subcircuit design can be configured. 
 
-**Knowledge Prerequisites:** JavaScript, DataStructures, HTML5 Canvas Rendering
+**Knowledge/Skills Involved:** JavaScript, DataStructures, HTML5 Canvas Rendering
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 # Project 2 - Mobile App
+
+**Difficulty:** Medium
 
 ## Brief Explanation: 
 CircuitVerse's core simulator code is built in Javascript with the goal that the simulator should run anywhere on any device without need for installing any software. While the core code is mobile compatible, the user interface is not touch compatible yet. 
@@ -37,11 +41,13 @@ CircuitVerse's core simulator code is built in Javascript with the goal that the
    * API end points for mobile app
    * Develop React Native android and iOS app
  
-**Knowledge Prerequisites:** JavaScript, Rails, React Native
+**Knowledge/Skills Involved:** JavaScript, Rails, React Native
 
 **Mentor:** [Vikas Yadav](http://github.com/vik-y/)
 
 # Project 3 - Testbench 
+
+**Difficulty:** Hard
 
 ## Brief Explanation: 
 Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalisability of circuits.
@@ -61,14 +67,28 @@ Features to be implemented are:
    * Testbench - simulator integration
    * Test report generator
 
-**Knowledge Prerequisites:** JavaScript, Rails, Digital Logic Design, Testing
+**Knowledge/Skills Involved:** JavaScript, Rails, Digital Logic Design, Testing
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 
+# Project 5 - Search Engine and SEO 
+
+**Difficulty:** Medium 
+
+## Brief Explanation: 
+Currently, CircuitVerse uses google custom search as the search engine. CircuitVerse needs to have a customizable search engine so that users can have more personal experience. The website needs better SEO with respect to project pages so that they show up on search results.
+
+## Expected results
+* Custom Inbuilt Search engine
+  * User search
+  * Group search
+  * Project search
+* Project tags feature
+  * Search by tag
+* Other SEO optimizations 
 
 
-1. Test Bench 
 1. Miscellaneous Features
    * Autosave and crash recovery (#34)
    * Fix issues with combinational analysis 
