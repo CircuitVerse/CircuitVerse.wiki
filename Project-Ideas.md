@@ -56,13 +56,13 @@ Features to be implemented are:
 * Run tests within the simulator and generate correctness report
 * Testbench - assignment integration
 
-**Knowledge Prerequisites:** JavaScript, Rails, Digital Logic Design, Testing
-
 ## Expected results
    * TestBench Suite
    * Testbench - simulator integration
    * Test report generator
- 
+
+**Knowledge Prerequisites:** JavaScript, Rails, Digital Logic Design, Testing
+
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 
