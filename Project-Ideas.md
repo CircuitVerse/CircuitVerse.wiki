@@ -120,18 +120,6 @@ Currently, we have an interactive guide to CircuitVerse. Checkout [CircuitVerse 
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
-# Project 6 - Test Suite
 
-**Difficulty:** Medium
-
-## Brief Explanation: 
-
-
-## Expected results
-
- 
-**Knowledge/Skills Involved:** JavaScript, Rails
-
-**Mentor:** [Vikas Yadav](http://github.com/vik-y/)
 
 
