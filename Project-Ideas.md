@@ -1,5 +1,5 @@
 
-These are view project ideas we need to work on 
+These are view project ideas contributors can work on
 
 ## Simulator based projects 
 1. Subcircuit Layout (#48)(#36)
