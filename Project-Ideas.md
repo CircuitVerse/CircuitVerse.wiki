@@ -72,7 +72,7 @@ Features to be implemented are:
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 
-# Project 5 - Search Engine and SEO 
+# Project 4 - Search Engine and SEO 
 
 **Difficulty:** Medium 
 
@@ -88,6 +88,9 @@ Currently, CircuitVerse uses google custom search as the search engine. CircuitV
   * Search by tag
 * Other SEO optimizations 
 
+**Knowledge/Skills Involved:** Search Engines, Elastic Search, SEO, Rails
+
+**Mentor:** [Gaurav Koley](https://github.com/arkokoley)
 
 1. Miscellaneous Features
    * Autosave and crash recovery (#34)
