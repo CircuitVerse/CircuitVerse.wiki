@@ -29,19 +29,17 @@ SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can 
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
-# Project 2 - Mobile App
+# Project 2 - Test Suite
 
 **Difficulty:** Medium
 
 ## Brief Explanation: 
-CircuitVerse's core simulator code is built in Javascript with the goal that the simulator should run anywhere on any device without need for installing any software. While the core code is mobile compatible, the user interface is not touch compatible yet. 
+
 
 ## Expected results
-   * Refactor code to be touch compatible  
-   * API end points for mobile app
-   * Develop React Native android and iOS app
+
  
-**Knowledge/Skills Involved:** JavaScript, Rails, React Native
+**Knowledge/Skills Involved:** JavaScript, Rails
 
 **Mentor:** [Vikas Yadav](http://github.com/vik-y/)
 
