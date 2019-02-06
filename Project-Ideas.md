@@ -1,9 +1,19 @@
 
 These are view project ideas contributors can work on
 
-## Simulator based projects 
-1. Subcircuit Layout (#48)(#36)
-   * Implement highly flexible and extensible circuit layout
+# Subcircuit Layout (#48)(#36)
+
+## Brief Explanation: 
+SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can only chose the position of inputs, outputs and the dimension of the subcircuit. While this is more than sufficient for most users, advanced users require more flexibility. The following features are to be implemented
+
+   * Selectively chose LEDs (DigitalLed, RGB Led, Analog Led) and position them on the subcircuit
+   * Selectively chose Buttons, Steppers and position them correctly
+   * Clock to be externally connected (Currently the clock is internal)
+   * Custom text elements
+
+## Expected results
+
+
 1. Mobile app 
    * Touch compatible implementation
    * Mobile app for iOS and Android 
