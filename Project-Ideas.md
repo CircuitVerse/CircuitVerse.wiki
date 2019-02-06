@@ -27,7 +27,7 @@ SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can 
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
-# Mobile App
+# Project 2 - Mobile App
 
 ## Brief Explanation: 
 CircuitVerse's core simulator code is built in Javascript with the goal that the simulator should run anywhere on any device without need for installing any software. While the core code is mobile compatible, the user interface is not touch compatible yet. 
@@ -41,7 +41,33 @@ CircuitVerse's core simulator code is built in Javascript with the goal that the
 
 **Mentor:** [Vikas Yadav](http://github.com/vik-y/)
 
-## Inbuilt S
+# Project 3 - Testbench 
+
+## Brief Explanation: 
+Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalisability of circuits.
+
+Features to be implemented are:
+* Testbench creator suite 
+  * Test cases by truth-table
+  * Timing specification
+  * Other test configurations 
+* Create, share test benches similar to projects
+* Integrate test benches with the simulator 
+* Run tests within the simulator and generate correctness report
+* Testbench - assignment integration
+
+**Knowledge Prerequisites:** JavaScript, Rails, Digital Logic Design, Testing
+
+## Expected results
+   * TestBench Suite
+   * Testbench - simulator integration
+   * Test report generator
+ 
+**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
+
+
+
+
 1. Test Bench 
 1. Miscellaneous Features
    * Autosave and crash recovery (#34)
