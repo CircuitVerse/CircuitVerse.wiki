@@ -72,7 +72,7 @@ Features to be implemented are:
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 
-# Project 4 - Search Engine and SEO 
+# Project 4 - Search Engine
 
 **Difficulty:** Medium 
 
