@@ -125,6 +125,8 @@ As CircuitVerse grows as a community, the needs of the community evolve. As a re
 
 With advances in technology, we no longer need to go to a physical classroom to learn. CircuitVerse aims to provide a virtual classroom environment where one can self learn digital logic design. One of the initiatives that we would like to undertake is to create an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. 
 
+Currently, we have an interactive guide to CircuitVerse. Checkout [CircuitVerse Docs](https://docs.circuitverse.org/) to know more. 
+
 ## Expected results
    * Create informative material for digital logic design 
    * Design interactive circuits 
