@@ -29,21 +29,7 @@ SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can 
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
-# Project 2 - Test Suite
-
-**Difficulty:** Medium
-
-## Brief Explanation: 
-
-
-## Expected results
-
- 
-**Knowledge/Skills Involved:** JavaScript, Rails
-
-**Mentor:** [Vikas Yadav](http://github.com/vik-y/)
-
-# Project 3 - Testbench 
+# Project 2 - Testbench 
 
 **Difficulty:** Hard
 
@@ -70,7 +56,7 @@ Features to be implemented are:
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 
-# Project 4 - Search Engine
+# Project 3 - Search Engine
 
 **Difficulty:** Medium 
 
@@ -90,7 +76,7 @@ Currently, CircuitVerse uses google custom search as the search engine. CircuitV
 
 **Mentor:** [Gaurav Koley](https://github.com/arkokoley)
 
-# Project 5 - Community platform improvements
+# Project 4 - Community platform improvements
 
 **Difficulty:** Medium 
 
@@ -115,7 +101,7 @@ As CircuitVerse grows as a community, the needs of the community evolve. As a re
 
 **Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
 
-# Project 6 - Online Interactive Book
+# Project 5 - Online Interactive Book
 
 **Difficulty:** Easy 
 
@@ -133,3 +119,19 @@ Currently, we have an interactive guide to CircuitVerse. Checkout [CircuitVerse 
 **Knowledge/Skills Involved:** Digital Logic Design, HTML5
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
+
+# Project 6 - Test Suite
+
+**Difficulty:** Medium
+
+## Brief Explanation: 
+
+
+## Expected results
+
+ 
+**Knowledge/Skills Involved:** JavaScript, Rails
+
+**Mentor:** [Vikas Yadav](http://github.com/vik-y/)
+
+
