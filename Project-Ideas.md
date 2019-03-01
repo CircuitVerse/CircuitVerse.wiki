@@ -13,11 +13,15 @@ SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can 
    * Clock to be externally connected (Currently the clock is internal)
    * Custom text elements
 
+Checkout the issues to learn more
+
+**Issues**
+* [Subcircuit Layout Upgrade](https://github.com/CircuitVerse/CircuitVerse/issues/48)
+* [Subcircuit Surface LEDs](https://github.com/CircuitVerse/CircuitVerse/issues/36)
+
 **Further Reading** : 
 * [Layout.js - LayoutMode user interface and datastructure code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/layout.js) 
 * [Subcircuit.js - Subcircuit rendering code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/subcircuit.js) 
-* [Subcircuit Layout Upgrade](https://github.com/CircuitVerse/CircuitVerse/issues/48)
-* [Subcircuit Surface LEDs](https://github.com/CircuitVerse/CircuitVerse/issues/36)
 
 ## Expected results
    * Design and implementation of the data structure which can maintain state information of the above structure
