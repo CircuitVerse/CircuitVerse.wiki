@@ -1,6 +1,7 @@
 # GSoC'19 Project List
 
 
+
 ## Project 1 - Subcircuit Layout 
 
 **Difficulty:** Hard
@@ -125,6 +126,17 @@ Currently, we have an interactive guide to CircuitVerse. Checkout [CircuitVerse 
 **Knowledge/Skills Involved:** Digital Logic Design, HTML5
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
+
+## Your Idea! 
+
+Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
+
+1. A brief description of the idea. 
+1. Wireframes, images, screenshots etc which can illustrate your idea better. 
+1. Who will this project primarily benefit? 
+1. Implementation details -  methodology, algorithm etc 
+
+It is recommended that you discuss your idea with one of the mentors before sending in your proposal. 
 
 
 
