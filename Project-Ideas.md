@@ -1,5 +1,5 @@
+# GSoC'19 Project List
 
-These are view project ideas contributors can work on
 
 ## Project 1 - Subcircuit Layout 
 
