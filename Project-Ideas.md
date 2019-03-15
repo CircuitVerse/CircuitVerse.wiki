@@ -1,11 +1,11 @@
 
 These are view project ideas contributors can work on
 
-# Project 1 - Subcircuit Layout 
+## Project 1 - Subcircuit Layout 
 
 **Difficulty:** Hard
 
-## Brief Explanation: 
+### Brief Explanation: 
 SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can only chose the position of inputs, outputs and the dimension of the subcircuit. While this is more than sufficient for most users, advanced users require more flexibility. The following features are to be implemented
 
    * Selectively choose LEDs (DigitalLed, RGB Led, Analog Led) and position them on the subcircuit
@@ -23,7 +23,7 @@ Checkout the issues to learn more
 * [Layout.js - LayoutMode user interface and datastructure code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/layout.js) 
 * [Subcircuit.js - Subcircuit rendering code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/subcircuit.js) 
 
-## Expected results
+### Expected results
    * Design and implementation of the data structure which can maintain state information of the above structure
    * Backward compatibility - Old circuits with old data structure to automatically convert to newer data structure
    * Subcircuit rendering - Correctly render the subcircuit as per the design. 
@@ -33,11 +33,11 @@ Checkout the issues to learn more
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
-# Project 2 - Testbench 
+## Project 2 - Testbench 
 
 **Difficulty:** Hard
 
-## Brief Explanation: 
+### Brief Explanation: 
 Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalisability of circuits.
 
 Features to be implemented are:
@@ -50,7 +50,7 @@ Features to be implemented are:
 * Run tests within the simulator and generate correctness report
 * Testbench - assignment integration
 
-## Expected results
+### Expected results
    * TestBench Suite
    * Testbench - simulator integration
    * Test report generator
@@ -60,14 +60,14 @@ Features to be implemented are:
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 
-# Project 3 - Search Engine
+## Project 3 - Search Engine
 
 **Difficulty:** Medium 
 
-## Brief Explanation: 
+### Brief Explanation: 
 Currently, CircuitVerse uses google custom search as the search engine. CircuitVerse needs to have a customizable search engine so that users can have more personal experience. The website needs better SEO with respect to project pages so that they show up on search results.
 
-## Expected results
+### Expected results
 * Custom Inbuilt Search engine
   * User search
   * Group search
@@ -80,14 +80,14 @@ Currently, CircuitVerse uses google custom search as the search engine. CircuitV
 
 **Mentor:** [Gaurav Koley](https://github.com/arkokoley)
 
-# Project 4 - Community platform improvements
+## Project 4 - Community platform improvements
 
 **Difficulty:** Medium 
 
-## Brief Explanation: 
+### Brief Explanation: 
 As CircuitVerse grows as a community, the needs of the community evolve. As a result, new features need to be developed to meet the community requirements. One section of the community includes teachers who use the platform in their class. Another section of the community includes hobbyists who use the platform to have fun and exchange knowledge with others. This project involves implementing some of the features requested by them. 
 
-## Some possible results
+### Some possible results
 * Assignment features - Teachers use the platform for assignments, they would like to have options for restricting the use of certain elements
    * Grading
    * Disable copy/paste in an assignment
@@ -105,11 +105,11 @@ As CircuitVerse grows as a community, the needs of the community evolve. As a re
 
 **Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
 
-# Project 5 - Online Interactive Book
+## Project 5 - Online Interactive Book
 
 **Difficulty:** Easy 
 
-## Brief Explanation: 
+### Brief Explanation: 
 
 **IMPORTANT GSoC**- Read Details at https://github.com/CircuitVerse/CircuitVerseDocs/wiki/Interactive-Book
 
@@ -117,7 +117,7 @@ With advances in technology, we no longer need to go to a physical classroom to 
 
 Currently, we have an interactive guide to CircuitVerse. Checkout [CircuitVerse Docs](https://docs.circuitverse.org/) to know more. 
 
-## Expected results
+### Expected results
    * Create informative material for digital logic design 
    * Design interactive circuits 
    * DIY digital logic design E-book
