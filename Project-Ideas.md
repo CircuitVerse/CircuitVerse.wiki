@@ -1,20 +1,22 @@
 # GSoC'19 Project List
 
+Welcome to the projects page. We encourage candidates to come up with their own project idea. We want candidates to note that for the organization, project 4 and 5 have high priority while project 2 has low priority. Details of project 5 are in the CircuitVerseDocs repository. 
 
+Join our [Mailing List](https://circuitverse.us20.list-manage.com/subscribe?u=89207abda49deef3ba56f1411&id=29473194d6) and stay tuned for updates. 
 
 ## Project 1 - Subcircuit Layout 
 
 **Difficulty:** Hard
 
 ### Brief Explanation: 
-SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can only chose the position of inputs, outputs and the dimension of the subcircuit. While this is more than sufficient for most users, advanced users require more flexibility. The following features are to be implemented
+SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can only choose the position of inputs, outputs and the dimension of the subcircuit. While this is more than sufficient for most users, advanced users require more flexibility. The following features are to be implemented
 
    * Selectively choose LEDs (DigitalLed, RGB Led, Analog Led) and position them on the subcircuit
    * Selectively choose Buttons, Steppers and position them correctly
    * Clock to be externally connected (Currently the clock is internal)
    * Custom text elements
 
-Checkout the issues to learn more
+Check out the issues to learn more
 
 **Issues**
 * [Subcircuit Layout Upgrade](https://github.com/CircuitVerse/CircuitVerse/issues/48)
@@ -26,7 +28,7 @@ Checkout the issues to learn more
 
 ### Expected results
    * Design and implementation of the data structure which can maintain state information of the above structure
-   * Backward compatibility - Old circuits with old data structure to automatically convert to newer data structure
+   * Backward compatibility - Old circuits with an old data structure to automatically convert to the newer data structure
    * Subcircuit rendering - Correctly render the subcircuit as per the design. 
    * User Interface - The layout mode where the subcircuit design can be configured. 
 
@@ -86,7 +88,7 @@ Currently, CircuitVerse uses google custom search as the search engine. CircuitV
 **Difficulty:** Medium 
 
 ### Brief Explanation: 
-As CircuitVerse grows as a community, the needs of the community evolve. As a result, new features need to be developed to meet the community requirements. One section of the community includes teachers who use the platform in their class. Another section of the community includes hobbyists who use the platform to have fun and exchange knowledge with others. This project involves implementing some of the features requested by them. 
+As CircuitVerse grows as a community, the needs of the community evolve. As a result, new features need to be developed to meet community requirements. One section of the community includes teachers who use the platform in their class. Another section of the community includes hobbyists who use the platform to have fun and exchange knowledge with others. This project involves implementing some of the features requested by them. 
 
 ### Some possible results
 * Assignment features - Teachers use the platform for assignments, they would like to have options for restricting the use of certain elements
@@ -116,7 +118,7 @@ As CircuitVerse grows as a community, the needs of the community evolve. As a re
 
 With advances in technology, we no longer need to go to a physical classroom to learn. CircuitVerse aims to provide a virtual classroom environment where one can self learn digital logic design. One of the initiatives that we would like to undertake is to create an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. 
 
-Currently, we have an interactive guide to CircuitVerse. Checkout [CircuitVerse Docs](https://docs.circuitverse.org/) to know more. 
+Currently, we have an interactive guide to CircuitVerse. Check out [CircuitVerse Docs](https://docs.circuitverse.org/) to know more. 
 
 ### Expected results
    * Create informative material for digital logic design 
