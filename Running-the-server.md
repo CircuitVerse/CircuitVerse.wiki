@@ -13,14 +13,4 @@ https://medium.com/koaandco/rails-5-postgresql-on-wsl-9b1315ac0679
   - The ruby code-base contains the server-side code; this includes user, groups and project management. 
   - The javascript code (under public/js) contains the client UI and the simulator code. 
 
-You can work in the simulator without touching the ruby code, but you will need to setting up your database config file, so the ruby server can run and serve the simulator pages. *It might be an interesting project to decouple the simulator completely from the server code, so one could run just the simulator directly from the file system*.
- 
-- **RAM:/EEPROM**:
-  - You can read and write one address at a time.
-  - The bitWidth of the ADDRESS pin determines how many addresses the element will have.
-  - The usual bitWidth determines the size of the value in each of these addresses.
-  - To read a value, set the WRITE pin to zero and set the ADDRESS pin to the desired value and the DO pin will return the value in that particular address.
-  - To write a value, connect the DI pin to the desired value and raise the WRITE pin to 1. 
-  - There are two additional pins:
-    - RESET will do just that, the value of every address goes back to zero.
-    - CORE DUMP: when you raise this to 1 the element will write its contents to the browser's console; this is meant as a debugging facility.
+You can work in the simulator without touching the ruby code, but you will need to setting up your database config file, so the ruby server can run and serve the simulator pages.rite its contents to the browser's console; this is meant as a debugging facility.
