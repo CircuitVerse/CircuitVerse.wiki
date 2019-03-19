@@ -23,6 +23,7 @@ Check out the issues to learn more
 * [Subcircuit Surface LEDs](https://github.com/CircuitVerse/CircuitVerse/issues/36)
 
 **Further Reading** : 
+* (Simulator Overview)[https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview]
 * [Layout.js - LayoutMode user interface and datastructure code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/layout.js) 
 * [Subcircuit.js - Subcircuit rendering code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/subcircuit.js) 
 
@@ -62,6 +63,7 @@ Features to be implemented are:
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
+* (Simulator Overview)[https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview]
 
 ## Project 3 - Search Engine
 
