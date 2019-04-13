@@ -1,6 +1,6 @@
 # GSoC'19 Project List
 
-Welcome to the projects page. We encourage candidates to come up with their own project idea. We want candidates to note that for the organization, project 4 and 5 have high priority while project 2 has low priority. Details of project 5 are in the CircuitVerseDocs repository. Candidates should note that some of the projects are small and they may be expected to do more work beyond their chosen project. 
+Welcome to the projects page. We encourage candidates to come up with their own project idea. We want candidates to note that details of project 5 are in the CircuitVerseDocs repository. Candidates should note that some of the projects are small and they may be expected to do more work beyond their chosen project. 
 
 Join our [Mailing List](https://circuitverse.us20.list-manage.com/subscribe?u=89207abda49deef3ba56f1411&id=29473194d6) and stay tuned for updates. 
 
