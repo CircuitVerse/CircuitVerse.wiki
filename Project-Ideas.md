@@ -65,7 +65,7 @@ Features to be implemented are:
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
-* (Simulator Overview)[https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview]
+* [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview)
 
 ## Project 3 - Search Engine
 
