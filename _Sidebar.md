@@ -3,4 +3,4 @@
 - [[Running the server]]
 - [[Simulator Overview]]
 - GSoC '19
-    - [[GSoC'19 - Community Platform Improvements]]
+    - [[Report - Community Platform Improvements]]
