@@ -3,4 +3,4 @@
 - [[Running the server]]
 - [[Simulator Overview]]
 - GSoC '19
-    - [[Report   Community Platform Improvements (Ankit Kataria)]]
+    - [[Community Platform Improvements Report (Ankit Kataria)]]
