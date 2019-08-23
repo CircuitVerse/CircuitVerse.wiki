@@ -3,4 +3,4 @@
 - [[Simulator Overview]]
 - GSoC '19
     - [[GSoC'19 Project List]]
-    - [[Community Platform Improvements Report (Ankit Kataria)]]
+    - [[Ankit Kataria - Report]]
