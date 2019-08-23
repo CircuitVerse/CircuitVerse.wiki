@@ -1,4 +1,4 @@
-# Community Platform Improvements Report (Ankit Kataria)
+# Community Platform Improvements Project
 
 ## GSoC Final Report Blog
 
