@@ -10,6 +10,8 @@ The organization "CircuitVerse" manages a site that provides free digital design
 I added a menu for the user containing all the elements in his circuit that he is allowed to show on the surface of his subcircuit. The user is allowed to drag any of them and place it wherever he wants on his subcircuit. The user gets to choose some of the preperties for any element such as: label, using a properties menu. The user also can now control his circuit from the outside. This means that if a button is clicked on the surface of the subcircuit, the click is captured and the circuit is resolved as if the button was clicked from within the circuit.
 If you prefer a visual summary for the project, check this my GSoC final project video. _The first 10 minutes shows enough._
 
+[Video Report](https://www.youtube.com/watch?v=O-LGh4AUUVc&t=29s)
+
 ## Code
 
 This Pull Request is the final one gathering all the commits I have made since the start of my project. As this PR shows I made over 35 commits, added 824 lines of code to the branch.
