@@ -1,0 +1,1 @@
+Gitpod is an easy way to setup the development environment. It launches ready to use workspaces.
