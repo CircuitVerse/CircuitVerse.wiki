@@ -1,4 +1,4 @@
-## Create Facebook App
+## Create a Facebook App
 
 - Create a Facebook app by going [here](https://developers.facebook.com/).
 - Go to basic settings of the app.
@@ -31,7 +31,7 @@
 - Voila :beers: You have created a Google app.
 - Note the client ID and client Secret.
 
-## Create Github App
+## Create a Github App
 
 - Create a Github app by going [here](https://github.com/settings/developers).
 - In the ``Homepage URL field`` add the following :
