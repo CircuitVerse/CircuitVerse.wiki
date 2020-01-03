@@ -10,7 +10,7 @@
 - Go to the settings of "Facebook Login".
 - In ``Valid OAuth Redirect URIs field`` add the following :
 1. If you are running the application locally, then add this ``http://localhost:3000/users/auth/facebook/callback``.
-2. If you are running the application via gitpod, then : first add this ``<gitpod url>/users/auth/facebook/callback`` in ``Redirect URI Validator`` then in ``Valid OAuth Redirect URIs``.
+2. If you are running the application via gitpod, then add this ``<gitpod url>/users/auth/facebook/callback`` in  ``Valid OAuth Redirect URIs``.
 - Voila :beers: You have created a Facebook app.
 - Note the App ID and App Secret.
 
