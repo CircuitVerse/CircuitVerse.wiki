@@ -9,4 +9,6 @@
     - [[Ankit Kataria Report]]
     - [[Aman Singla Report]]
     - [[Abdullah Mohamed Report]]
+- GSoC '20
+    - [[GSoC'20 Project List]]
 - [[GCI 2019]]
