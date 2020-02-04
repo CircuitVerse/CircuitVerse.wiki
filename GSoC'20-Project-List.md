@@ -55,7 +55,7 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 **Difficulty:** Medium 
 
 ### Brief Explanation: 
-As CircuitVerse grows as a community, the needs of the community evolve. As a result, new features need to be developed to meet community requirements. One section of the community includes teachers who use the platform in their class. Another section of the community includes hobbyists who use the platform to have fun and exchange knowledge with others. This project involves implementing some of the features requested by them. 
+There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments from their phone. 
 
 ### Some possible results
 * Assignment features - Teachers use the platform for assignments, they would like to have options for restricting the use of certain elements
@@ -67,34 +67,9 @@ As CircuitVerse grows as a community, the needs of the community evolve. As a re
    * Editor picks
 * Powerpoint Plugin - Teachers who use the platform to explain logic design in class would prefer to not leave their powerpoint presentation. Since CircuitVerse uses JavaScript, a powerpoint plugin can be developed that the teacher can use to embed live circuits right within the presentation.
 
-**Further Reading** : 
-* [Featured Circuits](https://github.com/CircuitVerse/CircuitVerse/issues/6)
-* [Powerpoint Plugin](https://github.com/CircuitVerse/CircuitVerse/issues/1)
-
-**Knowledge/Skills Involved:** Rails, Javascript
+**Knowledge/Skills Involved:** Rails, Javascript, App Development
 
 **Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
-
-## Project 5 - Online Interactive Book
-
-**Difficulty:** Easy 
-
-### Brief Explanation: 
-
-**IMPORTANT GSoC**- Read Details at https://github.com/CircuitVerse/CircuitVerseDocs/wiki/Interactive-Book
-
-With advances in technology, we no longer need to go to a physical classroom to learn. CircuitVerse aims to provide a virtual classroom environment where one can self learn digital logic design. One of the initiatives that we would like to undertake is to create an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. 
-
-Currently, we have an interactive guide to CircuitVerse. Check out [CircuitVerse Docs](https://docs.circuitverse.org/) to know more. 
-
-### Expected results
-   * Create informative material for digital logic design 
-   * Design interactive circuits 
-   * DIY digital logic design E-book
-
-**Knowledge/Skills Involved:** Digital Logic Design, HTML5
-
-**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 ## Your Idea! 
 
