@@ -55,17 +55,12 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 **Difficulty:** Medium 
 
 ### Brief Explanation: 
-There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments from their phone. 
+There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments and their projects from their phone. 
 
 ### Some possible results
-* Assignment features - Teachers use the platform for assignments, they would like to have options for restricting the use of certain elements
-   * Grading
-   * Disable copy/paste in an assignment
-   * Restrict usage of circuit elements
+* Mobile App for Android and iOS
+* Assignments - Information of Grades, Deadlines, Descriptions etc
 * Featured/Trending projects - Users would like to know what are the currently trending popular works.
-   * Automatic detection of trending circuits
-   * Editor picks
-* Powerpoint Plugin - Teachers who use the platform to explain logic design in class would prefer to not leave their powerpoint presentation. Since CircuitVerse uses JavaScript, a powerpoint plugin can be developed that the teacher can use to embed live circuits right within the presentation.
 
 **Knowledge/Skills Involved:** Rails, Javascript, App Development
 
