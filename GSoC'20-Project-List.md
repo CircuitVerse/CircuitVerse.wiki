@@ -6,45 +6,12 @@ Join our [Mailing List](https://circuitverse.us20.list-manage.com/subscribe?u=89
 
 Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
 
-## Project 1 - Subcircuit Layout 
+## Project 1 - Testbench 
 
 **Difficulty:** Hard
 
 ### Brief Explanation: 
-SubCircuits are used in CircuitVerse to reuse circuits. Currently, the user can only choose the position of inputs, outputs and the dimension of the subcircuit. While this is more than sufficient for most users, advanced users require more flexibility. The following features are to be implemented
-
-   * Selectively choose LEDs (DigitalLed, RGB Led, Analog Led) and position them on the subcircuit
-   * Selectively choose Buttons, Steppers and position them correctly
-   * Clock to be externally connected (Currently the clock is internal)
-   * Custom text elements
-
-Check out the issues to learn more
-
-**Issues**
-* [Subcircuit Layout Upgrade](https://github.com/CircuitVerse/CircuitVerse/issues/48)
-* [Subcircuit Surface LEDs](https://github.com/CircuitVerse/CircuitVerse/issues/36)
-
-**Further Reading** : 
-* [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview)
-* [Layout.js - LayoutMode user interface and datastructure code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/layout.js) 
-* [Subcircuit.js - Subcircuit rendering code](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/js/subcircuit.js) 
-
-### Expected results
-   * Design and implementation of the data structure which can maintain state information of the above structure
-   * Backward compatibility - Old circuits with an old data structure to automatically convert to the newer data structure
-   * Subcircuit rendering - Correctly render the subcircuit as per the design. 
-   * User Interface - The layout mode where the subcircuit design can be configured. 
-
-**Knowledge/Skills Involved:** JavaScript, DataStructures, HTML5 Canvas Rendering
-
-**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/)
-
-## Project 2 - Testbench 
-
-**Difficulty:** Hard
-
-### Brief Explanation: 
-Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalisability of circuits.
+Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalizability of circuits. The way we propose to achieve this in CircuitVerse is to develop a tool in which the user can provide the specification of the circuit (by giving test cases) and then have an integration with the simulator to run the test cases and generate a report for the same.
 
 Features to be implemented are:
 * Testbench creator suite 
@@ -67,27 +34,23 @@ Features to be implemented are:
 
 * [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview)
 
-## Project 3 - Search Engine
+## Project 2 - Desktop App
 
 **Difficulty:** Medium 
 
 ### Brief Explanation: 
-Currently, CircuitVerse uses google custom search as the search engine. CircuitVerse needs to have a customizable search engine so that users can have more personal experience. The website needs better SEO with respect to project pages so that they show up on search results.
+Currently, CircuitVerse works online and requires an internet connection. An offline desktop application built with electron can help increase accessibility to users. Further, the simulator can be designed to work as a PWA (Progressive Web App).
 
 ### Expected results
-* Custom Inbuilt Search engine
-  * User search
-  * Group search
-  * Project search
-* Project tags feature
-  * Search by tag
-* Other SEO optimizations 
+* Refactoring of code
+* Electron App
+* Simulator as a PWA
 
-**Knowledge/Skills Involved:** Search Engines, Elastic Search, SEO, Rails
+**Knowledge/Skills Involved:** Progressive Web App, Electron, Javascript
 
 **Mentor:** [Gaurav Koley](https://github.com/arkokoley)
 
-## Project 4 - Community platform improvements
+## Project 3 - Mobile App
 
 **Difficulty:** Medium 
 
