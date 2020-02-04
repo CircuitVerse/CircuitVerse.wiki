@@ -80,6 +80,10 @@ Currently the simulator interface while functional lacks many common features fo
 * Built in tutorial for getting started
 * Enabling support for touch screen enabled devices
 
+**Knowledge/Skills Involved:** UX Design, HTML5, CSS, JQuery, Javascript
+
+**Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
+
 ## Your Idea! 
 
 Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
