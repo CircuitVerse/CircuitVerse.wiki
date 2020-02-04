@@ -66,6 +66,19 @@ There has been a lot of demand for a mobile app. A lot of our users are students
 
 **Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
 
+## Project 4 - Enhancing Simulator User Interface
+
+**Difficulty:** Medium 
+
+### Brief Explanation:
+Currently the simulator interface while functional lacks many common features found in other CAD tools. This project aims to bridge the gap and make the experience more enriching for the user
+
+### Some possible results
+* Color Themes 
+* Bug fixes in the current user interface
+* Custom Shortcuts to common features
+* Built in tutorial for getting started
+* Enabling support for touch screen enabled devices
 
 ## Your Idea! 
 
