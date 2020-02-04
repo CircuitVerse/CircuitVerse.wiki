@@ -55,7 +55,7 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 **Difficulty:** Medium 
 
 ### Brief Explanation: 
-There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments and their projects from their phone. 
+There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments and their projects from their phone. Note that the app will not be used for the simulation of circuits itself. 
 
 ### Some possible results
 * Mobile App for Android and iOS
