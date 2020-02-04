@@ -1,6 +1,6 @@
 # GSoC'20 Project List
 
-Welcome to the projects page. We encourage candidates to come up with their own project idea. We want candidates to note that details of project 5 are in the CircuitVerseDocs repository. 
+Welcome to the projects page. We encourage candidates to come up with their own project idea.
 
 Join our [Mailing List](https://circuitverse.us20.list-manage.com/subscribe?u=89207abda49deef3ba56f1411&id=29473194d6) and stay tuned for updates. 
 
