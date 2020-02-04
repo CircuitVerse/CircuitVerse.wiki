@@ -66,6 +66,7 @@ There has been a lot of demand for a mobile app. A lot of our users are students
 
 **Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
 
+
 ## Your Idea! 
 
 Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
