@@ -48,7 +48,7 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 
 **Knowledge/Skills Involved:** Progressive Web App, Electron, Javascript
 
-**Mentor:** TBD
+**Mentor:** [Ankit Kataria](https://github.com/ankitkataria)
 
 ## Project 3 - Mobile App
 
