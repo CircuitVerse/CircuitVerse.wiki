@@ -48,7 +48,7 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 
 **Knowledge/Skills Involved:** Progressive Web App, Electron, Javascript
 
-**Mentor:** [Gaurav Koley](https://github.com/arkokoley)
+**Mentor:** TBD
 
 ## Project 3 - Mobile App
 
@@ -64,7 +64,7 @@ There has been a lot of demand for a mobile app. A lot of our users are students
 
 **Knowledge/Skills Involved:** Rails, Javascript, App Development
 
-**Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
+**Mentors:** [Aboobacker MK](https://github.com/tachyons)
 
 ## Project 4 - Enhancing Simulator User Interface
 
@@ -82,7 +82,7 @@ Currently the simulator interface while functional lacks many common features fo
 
 **Knowledge/Skills Involved:** UX Design, HTML5, CSS, JQuery, Javascript
 
-**Mentors:** [Gaurav Koley](https://github.com/arkokoley), [Vikas Yadav](https://github.com/vik-y)
+**Mentors:** [Satvik Ramaprasad](http://github.com/satu0king/)
 
 ## Your Idea! 
 
