@@ -34,11 +34,15 @@ Features to be implemented are:
 
 * [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview)
 
-## Project 2 - Desktop App
+## Project 2 - Refactor simulator code + Desktop App
 
 **Difficulty:** Medium 
 
 ### Brief Explanation: 
+We currently do not have much standards or guidelines for the simulator code. This project aims to set this right. As part of the project, first you will have to research on good practices and standards which applies to our project. Then you will need to refactor everything to meet the standards. Read #199
+
+An issue which is hindering the development process is that we do not have a way to test our simulator code because of the way it has been designed. Ideas and solutions on this will be extremely helpful. 
+
 Currently, CircuitVerse works online and requires an internet connection. An offline desktop application built with electron can help increase accessibility to users. Further, the simulator can be designed to work as a PWA (Progressive Web App).
 
 ### Expected results
