@@ -46,13 +46,14 @@ An issue which is hindering the development process is that we do not have a way
 Currently, CircuitVerse works online and requires an internet connection. An offline desktop application built with electron can help increase accessibility to users. Further, the simulator can be designed to work as a PWA (Progressive Web App).
 
 ### Expected results
-* Refactoring of code
-* Electron App
-* Simulator as a PWA
+* Refactoring of code (high priority)
+* Researching and solutions on methods to test the simulator code (high priority)
+* Electron App (low priority)
+* Simulator as a PWA (low priority)
 
-**Knowledge/Skills Involved:** Progressive Web App, Electron, Javascript
+**Knowledge/Skills Involved:** Software Design, Progressive Web App, Electron, Javascript
 
-**Mentor:** [Ankit Kataria](https://github.com/ankitkataria)
+**Mentor:** [Ankit Kataria](https://github.com/ankitkataria) [Satvik Ramaprasad](http://github.com/satu0king/)
 
 ## Project 3 - Mobile App
 
