@@ -6,18 +6,28 @@ Join our [Mailing List](https://circuitverse.us20.list-manage.com/subscribe?u=89
 
 Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
 
-## Project 1 - Testbench 
+## Project 1 - Testbench + Timing Diagrams
 
 **Difficulty:** Hard
 
 ### Brief Explanation: 
-Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalizability of circuits. The way we propose to achieve this in CircuitVerse is to develop a tool in which the user can provide the specification of the circuit (by giving test cases) and then have an integration with the simulator to run the test cases and generate a report for the same.
+Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalizability of circuits. The way we propose to achieve this in CircuitVerse is to develop a tool in which the user can provide the specification of the circuit (by giving test cases) and then have an integration with the simulator to run the test cases and generate a report for the same. 
+
+This is an open ended project. Right now the current implementation of testbench and the timing diagrams has only been done as proof of concept and has to be completely revamped. Your proposal needs to have research on what are the different testing methods that we can use, how can that be implemented with our current implementation of the simulator. What other methods can we have to improve circuit debugging? Currently the timing diagrams are measuring time incorrectly and only measuring time at a clock level and not incorporating the circuit delay between gates, this will need to be corrected. 
+
+[Test Bench Documentation](https://docs.circuitverse.org/#/testbench?id=test-bench) - Note due to some breaking changes, test bench isn't working correctly. 
+[Timing Diagrams Documentation](https://docs.circuitverse.org/#/timing_diagrams)
 
 Features to be implemented are:
 * Testbench creator suite 
   * Test cases by truth-table
   * Timing specification
   * Other test configurations 
+* Timing Digrams
+  * Correct time in timing diagram 
+  * Improve the UI and fix the bugs
+  * Save timeline
+  * Zoom, Scale and other expected features
 * Create, share test benches similar to projects
 * Integrate test benches with the simulator 
 * Run tests within the simulator and generate correctness report
