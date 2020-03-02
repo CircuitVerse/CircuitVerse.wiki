@@ -8,10 +8,10 @@ Launching CircuitVerse on Gitpod is very easy. It can be done in the following w
 * Click on the Gitpod toggle button in the readme.
 
     **OR**
-* Add gitpod.io/# in the beginning of the page link.
+* Add gitpod.io/# at the beginning of the page link.
 i.e gitpod.io/#https://github.com/CircuitVerse/CircuitVerse
 
-After the clicking on the above link, Gitpod will confirm which Github Account you want to use.
+After clicking on the above link, Gitpod will confirm which Github Account you want to use.
 Choose your Account and Gitpod will start loading your Workspace.
 
 
@@ -26,7 +26,7 @@ It will then pull Docker images
 
 
 
-After completely loading, your workspace will be created.It will then install all the packages.
+After completely loading, your workspace will be created. It will then install all the packages.
 
 
 
@@ -34,12 +34,14 @@ After completely loading, your workspace will be created.It will then install al
 
 
 
-Alert not exposed ports and finally create your workspace.
+Finally, make the ports public. 
 
 
 
-![](https://raw.githubusercontent.com/sakshi1499/PICS/master/portnotexposed.PNG)
+![](https://user-images.githubusercontent.com/35162705/75674787-da4f1400-5cab-11ea-8cf9-8c9d2e498609.png)
 
+
+Your workspace has been successfully created! Cheers 🍺 
 
 This is how your workspace looks
 
@@ -56,4 +58,4 @@ After making changes you can save them to your workspace and re-run the preview 
 **bundle exec rails s**
 
 
-At last you can close your workspace by clicking on `File -> Close` Workspace and then stop the workspace by `File -> Stop Workspace`. This will redirect you to your Dashboard where you can restart it again.
+At last, you can close your workspace by clicking on `File -> Close` Workspace and then stop the workspace by `File -> Stop Workspace`. This will redirect you to your Dashboard where you can restart it again.
