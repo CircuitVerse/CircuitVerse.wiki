@@ -97,7 +97,7 @@ Currently the simulator interface while functional lacks many common features fo
 
 **Knowledge/Skills Involved:** UX Design, HTML5, CSS, JQuery, Javascript
 
-**Mentors:** [Satvik Ramaprasad](http://github.com/satu0king/)
+**Mentors:** [Satvik Ramaprasad](http://github.com/satu0king/) [Nitin Singhal](http://github.com/nitin10s/)
 
 ## Your Idea! 
 
