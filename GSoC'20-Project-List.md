@@ -6,6 +6,8 @@ Join our [Slack Channel](https://join.slack.com/t/circuitverse-team/shared_invit
 
 Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
 
+> Each project has a task submission, please check the [tasks details page](https://docs.google.com/document/d/1LlZNY9bpn2_gWGxvHS-q4GX7fEHExCMWiA5xR7T1uhQ/edit?usp=sharing).
+
 ## Project 1 - Testbench + Timing Diagrams
 
 **Difficulty:** Medium
