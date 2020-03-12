@@ -8,7 +8,7 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 
 ## Project 1 - Testbench + Timing Diagrams
 
-**Difficulty:** Hard
+**Difficulty:** Medium
 
 ### Brief Explanation: 
 Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalizability of circuits. The way we propose to achieve this in CircuitVerse is to develop a tool in which the user can provide the specification of the circuit (by giving test cases) and then have an integration with the simulator to run the test cases and generate a report for the same. 
@@ -98,6 +98,19 @@ Currently the simulator interface while functional lacks many common features fo
 **Knowledge/Skills Involved:** UX Design, HTML5, CSS, JQuery, Javascript
 
 **Mentors:** [Satvik Ramaprasad](http://github.com/satu0king/) [Nitin Singhal](http://github.com/nitin10s/)
+
+## Project 5 - Platform Improvement Project
+
+**Difficulty:** Medium 
+
+As our platform grows, so does our requirements. 
+
+1) Having User Preferences/Settings for things like notifications   
+2) Support Internationalization (i18n) - This is a high priority for us, as 90% of our traffic comes from English speaking countries. 
+3) Introduction of a Moderator Role - identify good work for featuring, filter our obscene data etc 
+4) Notification Mechanism - The notification feature is implemented but not used yet. 
+
+**Mentors:** [Aboobacker MK](https://github.com/tachyons)
 
 ## Your Idea! 
 
