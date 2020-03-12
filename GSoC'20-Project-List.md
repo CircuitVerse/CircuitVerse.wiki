@@ -44,7 +44,7 @@ Features to be implemented are:
 
 * [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Working-Overview)
 
-## Project 2 - Refactor simulator code + Desktop App
+## Project 2 - Refactor simulator code
 
 **Difficulty:** Medium 
 
