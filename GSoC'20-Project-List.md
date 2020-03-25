@@ -61,10 +61,9 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 ### Expected results
 * Refactoring of code (high priority)
 * Researching and solutions on methods to test the simulator code (high priority)
-* Electron App (low priority)
-* Simulator as a PWA (low priority)
+* Electron App (low priority) - This is just an add on if there is time. 
 
-**Knowledge/Skills Involved:** Software Design, Progressive Web App, Electron, Javascript
+**Knowledge/Skills Involved:** Software Design, Javascript
 
 **Mentor:** [Ankit Kataria](https://github.com/ankitkataria) [Satvik Ramaprasad](http://github.com/satu0king/)
 
