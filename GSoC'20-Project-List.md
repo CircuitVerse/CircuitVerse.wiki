@@ -95,7 +95,7 @@ Currently the simulator interface while functional lacks many common features fo
 ### Some possible results
 * Color Themes 
 * Bug fixes in the current user interface
-* Custom Shortcuts to common features
+* Custom Keyboard Shortcuts to common features
 * Built in tutorial for getting started
 * Enabling support for touch screen enabled devices
 
