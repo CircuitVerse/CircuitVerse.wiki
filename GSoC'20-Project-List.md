@@ -48,7 +48,8 @@ Features to be implemented are:
 
 ## Project 2 - Refactor simulator code
 
-**Difficulty:** Medium 
+**Difficulty:** Medium
+**Priority**: High
 
 ### Brief Explanation: 
 We currently do not have much standards or guidelines for the simulator code. This project aims to set this right. As part of the project, first you will have to research on good practices and standards which applies to our project. Then you will need to refactor everything to meet the standards. Read #199
@@ -69,7 +70,8 @@ Currently, CircuitVerse works online and requires an internet connection. An off
 
 ## Project 3 - Mobile App
 
-**Difficulty:** Medium 
+**Difficulty:** Medium
+**Priority**: Low
 
 ### Brief Explanation: 
 There has been a lot of demand for a mobile app. A lot of our users are students and they would like to see the status of their assignments and their projects from their phone. Note that the app will not be used for the simulation of circuits itself. 
@@ -86,6 +88,7 @@ There has been a lot of demand for a mobile app. A lot of our users are students
 ## Project 4 - Enhancing Simulator User Interface
 
 **Difficulty:** Medium 
+**Priority**: Medium
 
 ### Brief Explanation:
 Currently the simulator interface while functional lacks many common features found in other CAD tools. This project aims to bridge the gap and make the experience more enriching for the user
@@ -99,6 +102,7 @@ Currently the simulator interface while functional lacks many common features fo
 
 **Knowledge/Skills Involved:** UX Design, HTML5, CSS, JQuery, Javascript
 
+
 **Mentors:** [Satvik Ramaprasad](http://github.com/satu0king/) [Nitin Singhal](http://github.com/nitin10s/)
 
 ## Project 5 - Platform Improvement Project
@@ -110,7 +114,12 @@ As our platform grows, so does our requirements.
 1) Having User Preferences/Settings for things like notifications   
 2) Support Internationalization (i18n) - This is a high priority for us, as 90% of our traffic comes from English speaking countries. 
 3) Introduction of a Moderator Role - identify good work for featuring, filter our obscene data etc 
-4) Notification Mechanism - The notification feature is implemented but not used yet. 
+4) Notification Mechanism - The notification feature is implemented but not used yet.
+
+Knowledge/Skills Involved: Rails, HTML, CSS
+
+**Priority**: Medium
+**Difficulty**: Medium 
 
 **Mentors:** [Aboobacker MK](https://github.com/tachyons)
 
