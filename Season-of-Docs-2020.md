@@ -4,7 +4,7 @@ The idealist is not exhaustive, and we're open to ideas brought by the technical
 We will quickly provide any and all assistance you need and point you to the right people. We will trust you to make decisions both in writing and in the organization.
 
 ## Idea #1
-To generate useful content for the <a href="https://learn.circuitverse.org/">Interactive Book</a>. We require to expand the Interactive Book content, make it both more detailed and comprehensive. Currently, the content is mostly collected through various online education website but we wish to rewrite our own content
+To write useful content for the <a href="https://learn.circuitverse.org/">Interactive Book</a>. We require to expand the Interactive Book content, make it both more detailed and comprehensive. Currently, the content is mostly collected through various online education website but we wish to rewrite our own content
 
 ### Audience: From a beginner to an expert who visits to seek some information.
 
