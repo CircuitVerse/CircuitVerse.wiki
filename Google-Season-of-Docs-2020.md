@@ -67,6 +67,20 @@ Note: The simulator is being revamped as a GSoC project and therefore the corres
 
 **Skills Required:** Digital Logic Design, Technical writing skills, basic HTML5 and markdown knowledge, knowledge of working with version control and a passion for writing
 
+We will quickly provide any and all assistance you need and point you to the right people. We will trust you to make decisions both in writing and in the organization.
+
+
+## Project 2 - Developer Documentation
+
+**Difficulty:** Medium
+
+### Some Deliverables
+- Tutorials on how to do a number of things: Write a new decoder, write a new encoder,
+- Help us write an official “onboarding” tutorial to help new developers join the team without feeling overwhelmed by our codebase.
+- Create an overview, FAQ and table of contents, so devs can find the info they are looking for easily.
+- In collaboration with our dev team, make sure all the sections are correct, detailed and complete.
+- Work with the designers to develop design contribution guidelines
+
 > Note: The project list is not exhaustive, we encourage and welcome new ideas brought by the technical writers as well.
 
 
