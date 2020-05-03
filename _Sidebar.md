@@ -12,3 +12,4 @@
 - GSoC '20
     - [[GSoC'20 Project List]]
 - [[GCI 2019]]
+- [[Season of Docs 2020]
