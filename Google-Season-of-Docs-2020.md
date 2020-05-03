@@ -70,7 +70,7 @@ Note: The simulator is being revamped as a GSoC project and therefore the corres
 We will quickly provide any and all assistance you need and point you to the right people. We will trust you to make decisions both in writing and in the organization.
 
 
-## Project 2 - Developer Documentation
+## Project 3 - Developer Documentation
 
 **Difficulty:** Medium
 
