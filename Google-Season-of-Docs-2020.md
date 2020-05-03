@@ -25,13 +25,13 @@ Google Season of Docs is a program giving technical writers an opportunity to co
 
 This project is an online interactive guide for digital logic design. This means that the user can try out the circuits right from within the book to give the user a more interactive experience. The project was kick-started in Google Summer of Code 2019. 
 
-Currently the project is growing organically with the help of the student community without much direction. Our organization consists mainly of developers and we therefore need external help with this project. As part of GSoD, we require rewriting of certain sections and addition of the content, make it both more detailed and comprehensive.  
+Currently, the project is growing organically with the help of the student community without much direction. Our organization consists mainly of developers and we, therefore, need external help with this project. As part of GSoD, we require rewriting of certain sections and addition of the content, make it both more detailed and comprehensive.  
 
 See Project -  [Interactive Book](http://learn.circuitverse.org/)
 
 ### Some Deliverables
 * Setting down the guidelines for new contributors and direction/plan for the project
-    * Guidelines involve rules for adding new content such as required sections(eg. introduction, detailed explaination, examples, conclusion, further reading), citing sources etc. Guidelines for reviewers also is needed.
+    * Guidelines involve rules for adding new content such as required sections(eg. introduction, detailed explanation, examples, conclusion, further reading), citing sources etc. Guidelines for reviewers also is needed.
     * Plan would involve the topics to be covered, the order in which they need to be added and other relevant details. 
 * Rewriting sections of the current content to make it more comprehensive and cohesive 
 * Addition of new content as per the plan
@@ -46,7 +46,7 @@ See Project -  [Interactive Book](http://learn.circuitverse.org/)
 
 **Difficulty:** Easy 
 
-Any good tool has documentation for users to get started quickly and leverage all the features effectively. Even though the simulator is fairly intuitive, good user guides are required as most of our users are beginners and are not familiar with CAD tools. As part of GSoD, we require updation of documentation for the latest features and addition of tutorials/guides for beginners.
+Any good tool has documentation for users to get started quickly and leverage all the features effectively. Even though the simulator is fairly intuitive, good user guides are required as most of our users are beginners and are not familiar with CAD tools. As part of GSoD, we require updating of documentation for the latest features and addition of tutorials/guides for beginners.
 
 ### Some Deliverables
 - Cover documentation for all new features and update documentation for existing features which have been changed
@@ -61,13 +61,13 @@ Any good tool has documentation for users to get started quickly and leverage al
 See Project -  [CircuitVerse User Documentation](http://docs.circuitverse.org/)
 Simulator Documentation
 
-Note: The simulator is being revamped as a GSoC project and therefore the corressponding documentation will need to be updated as well 
+Note: The simulator is being revamped as a GSoC project and therefore the corresponding documentation will need to be updated as well 
 
 **Ideal Candidate:** Anyone who can understand circuit design and can work with our simulator
 
 **Skills Required:** Digital Logic Design, Technical writing skills, basic HTML5 and markdown knowledge, knowledge of working with version control and a passion for writing
 
-> Note: The project list is not exhaustive, and encourage and welcome new ideas brought by the technical writers as well.
+> Note: The project list is not exhaustive, we encourage and welcome new ideas brought by the technical writers as well.
 
 
 ### Our commitment to technical writers
