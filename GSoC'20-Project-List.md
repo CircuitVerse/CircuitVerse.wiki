@@ -110,8 +110,8 @@ Currently the simulator interface while functional lacks many common features fo
 
 As our platform grows, so does our requirements. 
 
-1) Having User Preferences/Settings for things like notifications   
-2) Support Internationalization (i18n) - This is a high priority for us, as 90% of our traffic comes from English speaking countries. 
+1) Having User Preferences/Settings for things like notifications (#849)
+2) Support Internationalization (i18n) - This is a high priority for us, as 90% of our traffic comes from English speaking countries. (#963)
 3) Introduction of a Moderator Role - identify good work for featuring, filter our obscene data etc 
 4) Notification Mechanism - The notification feature is implemented but not used yet.
 
