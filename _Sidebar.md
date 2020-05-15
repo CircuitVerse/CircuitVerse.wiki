@@ -1,6 +1,8 @@
 - [[Home]]
 - [[Running the server]]
-- [[Simulator Overview]]
+- Simulator
+  - [[Simulator Overview]]
+  - [[How Simulator UI is Setup?]]
 - Development
   - [[Development on Gitpod]]
   - [[Pull Requests using Gitpod]]
