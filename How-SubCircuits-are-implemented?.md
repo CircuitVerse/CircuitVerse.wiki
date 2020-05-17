@@ -11,4 +11,7 @@ Once the SubCircuit is drawn onto the canvas we check for 3 errors:
 
 If all the above conditions do not cause any error the we proceed further and in the constructor, we call `scheduleBackup` function on the subCircuitScope to generate data for the subCircuit's scope in JSON. This data is then used in next 2 function calls : `buildCircuit()` and `makeConnections()`
 `buildCircuit` loads all the data of the subCircuitScope and draws all its nodes and `makeConnections` connects all these nodes wirelessly. This makes a whole connected circuit onto the current circuit but without actually drawing wires.
+
+_**Loading Subcircuits:**_
+
 While loading circuits with Subcircuits we can pass in `savedData` argument during the `SubCircuit` constructor call in `loadScope()` made in the main `load()` function which will draw the subcircuit according to the given data.
