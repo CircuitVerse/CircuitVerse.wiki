@@ -13,4 +13,4 @@ Different properties of a project added onto the JSON for saving it are:
     3. id: Id of the circuit
     4. name: name of the circuit.
     5. An array of all the elements included with the name of the element as key for it. For eg: data["NotGate"] will have an array of all not gates as a NotGate object. This is where SubCircuits are included too as they are also CircuitElements.
-7. nods: An array of intermediatory node Id's.
+7. nodes: An array of intermediatory node Id's.
