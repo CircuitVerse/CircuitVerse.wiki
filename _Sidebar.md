@@ -4,6 +4,7 @@
   - [[Simulator Overview]]
   - [[How Simulator UI is Setup?]]
   - [[How SubCircuits are implemented?]]
+  - [[How data is generated for saving a project?]]
 - Development
   - [[Development on Gitpod]]
   - [[Pull Requests using Gitpod]]
