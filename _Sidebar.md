@@ -6,6 +6,7 @@
   - [[How SubCircuits are implemented?]]
   - [[How data is generated for saving a project?]]
   - [[How Data is loaded in Simulator?]]
+  - [[What is layout mode and it's implementation.]]
 - Development
   - [[Development on Gitpod]]
   - [[Pull Requests using Gitpod]]
