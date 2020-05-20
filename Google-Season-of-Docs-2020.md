@@ -15,7 +15,7 @@ CircuitVerse is a free, open-source platform which allows users to create and sh
 * [Satvik Ramaprasad](http://github.com/satu0king/) 
 * Email us with any queries at support@circuitverse.org
 
-### About Google Summer of Docs
+### About Google Season of Docs
 Google Season of Docs is a program giving technical writers an opportunity to contribute to open source projects, by paying them a three-month stipend and facilitating connections between writers and projects.
 
 
