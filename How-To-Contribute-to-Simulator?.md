@@ -2,7 +2,7 @@ author: @shubhankarsharma00
 
 Once this [PR](https://github.com/CircuitVerse/CircuitVerse/pull/1468) is merged in a new branch most of the simulator side development is going to shift to that branch and This is a guide on how to start development with webpacker.
 
-Currently, the JS is loaded in the simulator by using `<javascript_pack_tag>simulator.js</javascript_pack_tag>` in `app/views/logix/simulator.html.erb` which webpacker will convert to the name of the automatically bundled file in public/packs/js during runtime.
+Currently, the JS is loaded in the simulator by using `<<%= javascript_pack_tag 'simulator' %>` in `app/views/logix/simulator.html.erb` which webpacker will convert to the name of the automatically bundled file in public/packs/js during runtime.
 
 app/javascript/packs/simulator.js imports public/src/app.js which is where we call setup function onto the HTML page to set up the whole simulator.
 
