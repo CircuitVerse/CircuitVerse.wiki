@@ -2,6 +2,7 @@
 - [[Running the server]]
 - Simulator
   - [[Simulator Overview]]
+  - [[How To contribute to simulator?]]
   - [[How Simulator UI is Setup?]]
   - [[How SubCircuits are implemented?]]
   - [[How data is generated for saving a project?]]
