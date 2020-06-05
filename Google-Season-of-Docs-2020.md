@@ -10,10 +10,11 @@ CircuitVerse is a free, open-source platform which allows users to create and sh
 * [Github Organization](http://github.com/CircuitVerse)
 
 ### Contact Mentors
-* [Aboobacker MK](https://github.com/tachyons)
-* [Nitin Singhal](http://github.com/nitin10s/)
-* [Satvik Ramaprasad](http://github.com/satu0king/) 
-* Email us with any queries at support@circuitverse.org
+* [mahmoudHammad](https://github.com/mahmodHammad)
+* [Shivansh Srivastava](http://github.com/Shivansh2407/)
+* [Yash Kumar Verma](https://github.com/YashKumarVerma) 
+
+* Email us with any queries at gsod-2020@circuitverse.org
 
 ### About Google Season of Docs
 Google Season of Docs is a program giving technical writers an opportunity to contribute to open source projects, by paying them a three-month stipend and facilitating connections between writers and projects.
