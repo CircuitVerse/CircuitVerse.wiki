@@ -5,6 +5,7 @@
 ## [stories/webpack_setup] - Jun 7 2020
 
 ### Added
+- embedListeners are imported with listeners and `startListeners` function is called based on if variable embed is true or flase.
 - `Provideplugin` for jQuery in webpack/environtment.js
 - `baseSetup()` memeber function to `CircuitElement` for adding a element to `scopeList`.
 - Documentaion for most of the major classes and their member functions. 
