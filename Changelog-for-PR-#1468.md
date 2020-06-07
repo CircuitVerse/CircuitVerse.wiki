@@ -5,7 +5,7 @@
 ## [stories/webpack_setup] - Jun 7 2020
 
 ### Added
-- embedListeners are imported with listeners and `startListeners` function is called based on if variable embed is true or flase.
+- embedListeners are imported with listeners and `startListeners` function is called based on if variable embed is true or false.
 - `Provideplugin` for jQuery in webpack/environtment.js
 - `baseSetup()` memeber function to `CircuitElement` for adding a element to `scopeList`.
 - Documentaion for most of the major classes and their member functions. 
@@ -15,7 +15,7 @@
 
 
 ### Changed
-- directly adding the element to the scopeList is change to a call to `baseSetup` in `CircuitElement` constructor.
+- directly adding the element to the scopeList is change to a call to `baseSetup` in `CircuitElement` constructor to remove dependence on this.constructor.name which caused problems while minification.
 - moved all object literals from logix.js to standalone files
 - changed all es5 classes to es6 classes.
 - moved Scope class to circuit.js.
