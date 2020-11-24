@@ -15,7 +15,7 @@ CircuitElement is the base class of all elements.
 Elements carry their associated state data and know how to draw, save and load themselves and how to calculate their next state.
 
 Here are some methods to know if you plan on fixing elements or creating new ones:
-- The constructor must take at least three parameters: x, y & scope; this are the position and an object that indicates which circuit the element belongs to - usually you just pass those to the base class.
+- The constructor must take at least three parameters: x, y & scope; these are the position coordinates and an object that indicates which circuit the element belongs to - usually you just pass those to the base class.
 - If the element has state that must be persisted it will receive them as additional constructor arguments.
 - Nodes are created in the element's constructor as well. The element decides where the nodes are positioned in relationship to the center of the element.
 - **customSave** must return an object with the nodes and the extra constructor parameters needed by the element; do not include the x/y/scope parameters in this save data as the base class takes care of it.
