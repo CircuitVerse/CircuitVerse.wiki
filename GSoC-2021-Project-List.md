@@ -135,6 +135,11 @@ TBD - https://github.com/CircuitVerse/CircuitVerse/issues/1892
 
 Mentor - Aayush
 
+# Project 9 - Platform Recommendation System
+
+TBD 
+
+
 ## Your Idea! 
 
 Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
