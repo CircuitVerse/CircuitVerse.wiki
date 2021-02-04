@@ -21,7 +21,7 @@ Features to be implemented are:
 * Backend System + Platform Integrations
   * Ability to reuse tests in multiple projects
   * Association of assignment and tests
-  * Test Suite page (similart to prokect page)
+  * Test Suite page (similar to project page)
 
 ### Expected results
    * TestBench creator suite (Primary)
@@ -41,7 +41,7 @@ For more details check this Issue linked below
 **Difficulty:** Medium
 
 ### Brief Explanation: 
-Over the years, CircuitVerse's simulator has gone through several change. We do our best to ensure backward compatability. However, sometimes thats not always easy or possible. Therefore, in order to be able to have the occasional breaking change, we need to have system in place to toggle between simulator versions. A secondary goal is to provide a way for our users and developers to easily test beta and experimental features.
+Over the years, CircuitVerse's simulator has gone through several changes. We do our best to ensure backward compatibility. However, sometimes that's not always easy or possible. Therefore, in order to be able to have the occasional breaking change, we need to have a system in place to toggle between simulator versions. A secondary goal is to provide a way for our users and developers to easily test the beta and experimental features.
 
 ### Expected results
   * Decouple simulator code from the backend 
@@ -57,7 +57,7 @@ Over the years, CircuitVerse's simulator has gone through several change. We do 
 **Difficulty:** Easy
 
 ### Brief Explanation: 
-CircuitVerse's core vision is to make learning digital logic design accessible. The covid19 pandemic has proven how useful the platform has been in enabling teachers take their classes online. 
+CircuitVerse's core vision is to make learning digital logic design accessible. The covid19 pandemic has proven how useful the platform has been in enabling teachers to take their classes online. 
 
 However, our platform currently only supports English and we need to develop infrastructure to support multiple languages in order to be more accessible.
 
@@ -70,7 +70,7 @@ i18n support for:
 
 **Knowledge/Skills Involved:** Rails
 
-**Bonus:** Knowledge of atleast one language (apart from English)
+**Bonus:** Knowledge of at least one language (apart from English)
 
 **Mentor:** [Nitish Aggarwal](https://github.com/Nitish145), [Aboobacker MK](https://github.com/tachyons)
 
@@ -79,21 +79,21 @@ i18n support for:
 **Difficulty:** Medium
 
 ### Brief Explanation:
-We currently have a basic LMS within CircuitVerse to manage assignments. We have been getting lot of requests for full fledged LMS features. However, our core product is the simulator. Therefore, we need to build integrations with complete LMS in order to bridge the gap.
+We currently have a basic LMS within CircuitVerse to manage assignments. We have been getting a lot of requests for full-fledged LMS features. However, our core product is the simulator. Therefore, we need to build integrations with complete LMS in order to bridge the gap.
 
-This is an experimental and open ended project. Candidate is expected to do research on the possibilities of integrating with the different LMS. 
+This is an experimental and open-ended project. The candidate is expected to do research on the possibilities of integrating with the different LMS. 
 
 ### Possible Features
-* Single Sign On (SSO) integration LMS
+* Single Sign-On (SSO) integration LMS
 * Automatic group creation when CircuitVerse is associated with a course in LMS
 * Assignment integration with LMS
-* More possibilites! 
+* More possibilities! 
 
 The work will require writing APIs for our backend and extensions/plugins for the respective LMS
 
 ### Expected results
 LMS Integration for:
-  * Moodle (open source, widely adopted in universities)
+  * Moodle (open-source, widely adopted in universities)
   * Google classroom (widely adopted in schools)
 
 **Knowledge/Skills Involved:** Rails
@@ -115,19 +115,25 @@ Challenges involve writing touch handlers to execute wiring logic and other simu
 
 **Knowledge/Skills Involved:**  UX Design, HTML5, CSS, JQuery, Javascript
 
-**Mentor:** [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http://github.com/satu0king/)
+**Mentor:** [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http://github.com/satu0king/), Nitin
 
 # Project 6 - FSM -> Circuit
 
 TBD
 
+Mentor - Satvik, Samiran
+
 # Project 7 - Improve Platform Pages 
 
 TBD - https://github.com/CircuitVerse/CircuitVerse/issues/2031
 
+Mentor - Aayush, Nitin
+
 # Project 8 - Assignment Restrictions 
 
 TBD - https://github.com/CircuitVerse/CircuitVerse/issues/1892
+
+Mentor - Aayush
 
 ## Your Idea! 
 
