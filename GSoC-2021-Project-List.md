@@ -65,10 +65,11 @@ However, our platform currently only supports English and we need to develop inf
 i18n support for:
   * Simulator  (Primary)
   * Platform (Primary)
+  * Mobile app (Secondary)
   * User Documentation (Secondary)
   * Interactive Book (Secondary)
 
-**Knowledge/Skills Involved:** Rails
+**Knowledge/Skills Involved:** Rails, Javascript
 
 **Bonus:** Knowledge of at least one language (apart from English)
 
