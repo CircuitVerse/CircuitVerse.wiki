@@ -3,6 +3,6 @@
 
 ## Create, Contribute, Learn and succeed with CircuitVerse!!!
 
-![CircuitVerse logo](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/img/cvlogo.svg)
+![CircuitVerse logo](https://github.com/CircuitVerse/CircuitVerse/blob/master/public/img/circuitverse_logo.svg)
 
 ***
