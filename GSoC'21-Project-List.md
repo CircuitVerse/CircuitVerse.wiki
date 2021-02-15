@@ -95,6 +95,8 @@ LMS Integration for:
   * Moodle (open-source, widely adopted in universities)
   * Google classroom (widely adopted in schools)
 
+Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/1880
+
 **Knowledge/Skills Involved:** Rails, HTML5, Javascript, CSS
 
 **Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407) 
