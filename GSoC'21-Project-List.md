@@ -148,7 +148,7 @@ Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/2031
 
 **Knowledge/Skills Involved:**  Web Design, HTML5, CSS, JQuery, Javascript
 
-Mentor - Aayush, [Nitin Singhal](https://github.com/nitin10s/)
+Mentor - [Aayush](https://github.com/aayush-05), [Nitin Singhal](https://github.com/nitin10s/)
 
 # Project 8 - Project Recommendation System
 
@@ -158,7 +158,8 @@ Mentor - Aayush, [Nitin Singhal](https://github.com/nitin10s/)
 As the number of CircuitVerse users grow, so does the number of projects. However, currently, project discovery is difficult and user engagement is minimal. In order to improve this, the aim of this project is to build a lightweight recommendation system which can recommend projects based on both content and collaborative filtering. 
 
 **Knowledge/Skills Involved:**  Rails, ML, NLP, Recommendation Systems
-Mentor - [Satvik Ramaprasad](http://github.com/satu0king/) [Aboobacker MK](https://github.com/tachyons)
+
+Mentor - [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407) 
 
 ## Your Idea! 
 
