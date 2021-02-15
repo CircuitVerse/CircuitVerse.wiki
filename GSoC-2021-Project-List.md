@@ -97,9 +97,9 @@ LMS Integration for:
   * Moodle (open-source, widely adopted in universities)
   * Google classroom (widely adopted in schools)
 
-**Knowledge/Skills Involved:** Rails
+**Knowledge/Skills Involved:** Rails, HTML5, Javascript, CSS
 
-**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons)
+**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407) 
 
 # Project 5 - Compatability for Touch Devices
 
@@ -116,34 +116,51 @@ Challenges involve writing touch handlers to execute wiring logic and other simu
 
 **Knowledge/Skills Involved:**  UX Design, HTML5, CSS, JQuery, Javascript
 
-**Mentor:** [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http://github.com/satu0king/), Nitin
+**Mentor:** [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http://github.com/satu0king/), [Nitin Singhal](https://github.com/nitin10s/), [Shreya Prasad](https://github.com/ShreyaPrasad1209)
 
-# Project 6 - FSM -> Circuit
+# Project 6 - FSM to Circuit Synthesizer
 
-TBD
+**Difficulty:** Medium
 
-Mentor - Satvik, Samiran
+### Brief Explanation:
+Finite State Machines are fundamental concepts in Automata Theory and Digital Logic Design. These FSMs can be converted into a circuit. In academia, this is called Moore and Meely machines. 
+These project aims to introduce a FSM editor in the simulator, generate state transition logic and generate the circuit. We ideally would like to build upon an exiting open source FSM editor. This is an open ended project and can be extended to demonstrate other concepts like DFA, NFA, PDA and Turing Machines.
 
-# Project 7 - Improve Platform Pages 
+Resources:
+1. http://www.cburch.com/proj/autosim/
+2. http://madebyevan.com/fsm/
 
-TBD - https://github.com/CircuitVerse/CircuitVerse/issues/2031
+### Expected results
+  * FSM Simulator
+  * FSM -> Circuit Synthesizer
 
-Mentor - Aayush, Nitin
+**Knowledge/Skills Involved:**  Digital Logic, UX Design, HTML5, CSS, JQuery, Javascript
 
-# Project 8 - Assignment Restrictions 
+Mentor - [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http://github.com/satu0king/)
 
-TBD - https://github.com/CircuitVerse/CircuitVerse/issues/1892
+# Project 7 - Enhance Platform Pages
 
-Mentor - Aayush
+**Difficulty:** Easy
 
-# Project 9 - Platform Recommendation System
+### Brief Explanation:
 
-TBD 
+The user interfaces of some pages in our website need a redesign. Project pages in specific have a lot of scope for better space utilization, user engagement etc. Other pages that need to be worked on include contributors page, about page and Interactive Book.
 
-# Project 10 - Integrate Interactive Book in Mobile App for easy learning
+Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/2031
 
-https://github.com/CircuitVerse/mobile-app/issues/25
+**Knowledge/Skills Involved:**  Web Design, HTML5, CSS, JQuery, Javascript
 
+Mentor - Aayush, [Nitin Singhal](https://github.com/nitin10s/)
+
+# Project 8 - Platform Recommendation System
+
+**Difficulty:** Hard
+
+### Brief Explanation:
+As the number of CircuitVerse users grow, so does the number of projects. However, currently project discovery is difficult and user engagement is minimal. In order to improve this, the aim of this project is to build a lightweight recommendation system which can recommend projects based on both content and collaboartive filtering. 
+
+**Knowledge/Skills Involved:**  Rails, ML, NLP, Recommendation Systems
+Mentor - [Satvik Ramaprasad](http://github.com/satu0king/) [Aboobacker MK](https://github.com/tachyons)
 
 ## Your Idea! 
 
