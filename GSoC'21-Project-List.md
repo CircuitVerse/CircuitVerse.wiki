@@ -150,7 +150,7 @@ Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/2031
 
 Mentor - Aayush, [Nitin Singhal](https://github.com/nitin10s/)
 
-# Project 8 - Platform Recommendation System
+# Project 8 - Project Recommendation System
 
 **Difficulty:** Hard
 
