@@ -123,8 +123,8 @@ Challenges involve writing touch handlers to execute wiring logic and other simu
 **Difficulty:** Medium
 
 ### Brief Explanation:
-Finite State Machines are fundamental concepts in Automata Theory and Digital Logic Design. These FSMs can be converted into a circuit. In academia, this is called Moore and Meely machines. 
-These project aims to introduce a FSM editor in the simulator, generate state transition logic and generate the circuit. We ideally would like to build upon an exiting open source FSM editor. This is an open ended project and can be extended to demonstrate other concepts like DFA, NFA, PDA and Turing Machines.
+Finite State Machines are fundamental concepts in Automata Theory and Digital Logic Design. These FSMs can be converted into a circuit. In academia, this is called Moore and Mealy machines. 
+These project aims to introduce an FSM editor in the simulator, generate state transition logic and generate the circuit. We ideally would like to build upon an exiting open-source FSM editor. This is an open-ended project and can be extended to demonstrate other concepts like DFA, NFA, PDA and Turing Machines.
 
 Resources:
 1. http://www.cburch.com/proj/autosim/
@@ -144,7 +144,7 @@ Mentor - [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http
 
 ### Brief Explanation:
 
-The user interfaces of some pages in our website need a redesign. Project pages in specific have a lot of scope for better space utilization, user engagement etc. Other pages that need to be worked on include contributors page, about page and Interactive Book.
+The user interfaces of some pages in our website need a redesign. Project pages in specific have a lot of scope for better space utilization, user-engagement etc. Other pages that need to be worked on include contributors page, about page and Interactive Book.
 
 Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/2031
 
@@ -157,7 +157,7 @@ Mentor - Aayush, [Nitin Singhal](https://github.com/nitin10s/)
 **Difficulty:** Hard
 
 ### Brief Explanation:
-As the number of CircuitVerse users grow, so does the number of projects. However, currently project discovery is difficult and user engagement is minimal. In order to improve this, the aim of this project is to build a lightweight recommendation system which can recommend projects based on both content and collaboartive filtering. 
+As the number of CircuitVerse users grow, so does the number of projects. However, currently, project discovery is difficult and user engagement is minimal. In order to improve this, the aim of this project is to build a lightweight recommendation system which can recommend projects based on both content and collaborative filtering. 
 
 **Knowledge/Skills Involved:**  Rails, ML, NLP, Recommendation Systems
 Mentor - [Satvik Ramaprasad](http://github.com/satu0king/) [Aboobacker MK](https://github.com/tachyons)
