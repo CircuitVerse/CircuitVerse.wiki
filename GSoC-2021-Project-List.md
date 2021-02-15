@@ -1,5 +1,3 @@
-# GSoC'21 Project List
-
 Welcome to the projects page. We encourage candidates to come up with their own project idea.
 
 Join our [Slack Channel](https://join.slack.com/t/circuitverse-team/shared_invite/enQtNjc4MzcyNDE5OTA3LTdjYTM5NjFiZWZlZGI2MmU1MmYzYzczNmZlZDg5MjYxYmQ4ODRjMjQxM2UyMWI5ODUzODQzMDU2ZDEzNjI4NmE) and stay tuned for updates. 
