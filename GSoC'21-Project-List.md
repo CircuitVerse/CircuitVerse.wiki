@@ -98,7 +98,7 @@ Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/1880
 
 **Knowledge/Skills Involved:** Rails, HTML5, Javascript, CSS
 
-**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407) 
+**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407, [Aayush](https://github.com/aayush-05)
 
 # Project 5 - Compatability for Touch Devices
 
@@ -135,23 +135,9 @@ Resources:
 
 **Knowledge/Skills Involved:**  Digital Logic, UX Design, HTML5, CSS, JQuery, Javascript
 
-Mentor - [Samiran Konwar](http://github.com/abstrekt/), [Satvik Ramaprasad](http://github.com/satu0king/)
+Mentor - [Aayush](https://github.com/aayush-05), [Satvik Ramaprasad](http://github.com/satu0king/)
 
-# Project 7 - Enhance Platform Pages
-
-**Difficulty:** Easy
-
-### Brief Explanation:
-
-The user interfaces of some pages in our website need a redesign. Project pages in specific have a lot of scope for better space utilization, user-engagement etc. Other pages that need to be worked on include contributors page, about page and Interactive Book.
-
-Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/2031
-
-**Knowledge/Skills Involved:**  Web Design, HTML5, CSS, JQuery, Javascript
-
-Mentor - [Aayush](https://github.com/aayush-05), [Nitin Singhal](https://github.com/nitin10s/)
-
-# Project 8 - Project Recommendation System
+# Project 7 - Project Recommendation System
 
 **Difficulty:** Hard
 
