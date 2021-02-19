@@ -9,7 +9,7 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 **Difficulty:** Hard
 
 ### Brief Explanation: 
-Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures reusability and generalizability of circuits. The way we propose to achieve this in CircuitVerse is to develop a tool in which the user can provide the specification of the circuit (by giving test cases) and then have an integration with the simulator to run the test cases and generate a report for the same. 
+Circuit designers need a way to test the correctness of their circuits once they create them. This is crucial to ensure that the circuit is as per specification. This ensures the reusability and generalizability of circuits. The way we propose to achieve this in CircuitVerse is to develop a tool in which the user can provide the specification of the circuit (by giving test cases) and then have an integration with the simulator to run the test cases and generate a report for the same. 
 
 Features to be implemented are:
 * Testbench creator suite 
@@ -39,7 +39,7 @@ For more details check this Issue linked below
 **Difficulty:** Medium
 
 ### Brief Explanation: 
-Over the years, CircuitVerse's simulator has gone through several changes. We do our best to ensure backward compatibility. However, sometimes that's not always easy or possible. Therefore, in order to be able to have the occasional breaking change, we need to have a system in place to toggle between simulator versions. A secondary goal is to provide a way for our users and developers to easily test the beta and experimental features.
+Over the years, CircuitVerse's simulator has gone through several changes. We do our best to ensure backward compatibility. However, sometimes that's not always easy or possible. Therefore, to be able to have the occasional breaking change, we need to have a system in place to toggle between simulator versions. A secondary goal is to provide a way for our users and developers to easily test the beta and experimental features.
 
 ### Expected results
   * Decouple simulator code from the backend 
@@ -57,7 +57,7 @@ Over the years, CircuitVerse's simulator has gone through several changes. We do
 ### Brief Explanation: 
 CircuitVerse's core vision is to make learning digital logic design accessible. The covid19 pandemic has proven how useful the platform has been in enabling teachers to take their classes online. 
 
-However, our platform currently only supports English and we need to develop infrastructure to support multiple languages in order to be more accessible.
+However, our platform currently only supports English and we need to develop infrastructure to support multiple languages to be more accessible.
 
 ### Expected results
 i18n support for:
@@ -78,9 +78,9 @@ i18n support for:
 **Difficulty:** Medium
 
 ### Brief Explanation:
-We currently have a basic LMS within CircuitVerse to manage assignments. We have been getting a lot of requests for full-fledged LMS features. However, our core product is the simulator. Therefore, we need to build integrations with complete LMS in order to bridge the gap.
+We currently have a basic LMS within CircuitVerse to manage assignments. We have been getting a lot of requests for full-fledged LMS features. However, our core product is the simulator. Therefore, we need to build integrations with complete LMS to bridge the gap.
 
-This is an experimental and open-ended project. The candidate is expected to do research on the possibilities of integrating with the different LMS. 
+This is an experimental and open-ended project. The candidate is expected to research the possibilities of integrating with the different LMS. 
 
 ### Some Possible Features
 * Single Sign-On (SSO) integration LMS
@@ -122,7 +122,7 @@ Challenges involve writing touch handlers to execute wiring logic and other simu
 **Difficulty:** Medium
 
 ### Brief Explanation:
-Finite State Machines are fundamental concepts in Automata Theory and Digital Logic Design. These FSMs can be converted into a circuit. In academia, this is called Moore and Mealy machines. 
+Finite State Machines are fundamental concepts in Automata Theory and Digital Logic Design. These FSMs can be converted into a circuit. In academia, these are called Moore and Mealy machines. 
 These project aims to introduce an FSM editor in the simulator, generate state transition logic and generate the circuit. We ideally would like to build upon an exiting open-source FSM editor. This is an open-ended project and can be extended to demonstrate other concepts like DFA, NFA, PDA and Turing Machines.
 
 Resources:
@@ -142,7 +142,7 @@ Mentor - [Aayush](https://github.com/aayush-05), [Satvik Ramaprasad](http://gith
 **Difficulty:** Hard
 
 ### Brief Explanation:
-As the number of CircuitVerse users grow, so does the number of projects. However, currently, project discovery is difficult and user engagement is minimal. In order to improve this, the aim of this project is to build a lightweight recommendation system which can recommend projects based on both content and collaborative filtering. 
+As the number of CircuitVerse users grow, so does the number of projects. However, currently, project discovery is difficult and user engagement is minimal. To improve this, this project aims to build a lightweight recommendation system that can recommend projects based on both content and collaborative filtering. 
 
 **Knowledge/Skills Involved:**  Rails, ML, NLP, Recommendation Systems
 
