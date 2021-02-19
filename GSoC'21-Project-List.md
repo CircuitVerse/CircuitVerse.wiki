@@ -82,11 +82,10 @@ We currently have a basic LMS within CircuitVerse to manage assignments. We have
 
 This is an experimental and open-ended project. The candidate is expected to do research on the possibilities of integrating with the different LMS. 
 
-### Possible Features
+### Some Possible Features
 * Single Sign-On (SSO) integration LMS
 * Automatic group creation when CircuitVerse is associated with a course in LMS
 * Assignment integration with LMS
-* More possibilities! 
 
 The work will require writing APIs for our backend and extensions/plugins for the respective LMS
 
