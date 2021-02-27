@@ -98,7 +98,7 @@ Linked Issue - https://github.com/CircuitVerse/CircuitVerse/issues/1880
 
 **Knowledge/Skills Involved:** Rails, HTML5, Javascript, CSS
 
-**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407, [Aayush](https://github.com/aayush-05)
+**Mentor:** [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407), [Aayush](https://github.com/aayush-05)
 
 # Project 5 - Compatability for Touch Devices
 
