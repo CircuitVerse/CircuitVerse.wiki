@@ -18,5 +18,7 @@
     - [[Abdullah Mohamed Report]]
 - GSoC '20
     - [[GSoC'20 Project List]]
+- GSoC '21
+   - [[GSoC'21 Project List]]
 - [[GCI 2019]]
 - [[Google Season of Docs 2020]]
