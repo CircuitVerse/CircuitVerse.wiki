@@ -146,7 +146,7 @@ As the number of CircuitVerse users grow, so does the number of projects. Howeve
 
 **Knowledge/Skills Involved:**  Rails, ML, NLP, Recommendation Systems
 
-Mentor - [Biswesh Mohopatra](https://github.com/biswesh456), [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407) 
+Mentor - [Biswesh Mohapatra](https://github.com/biswesh456), [Satvik Ramaprasad](http://github.com/satu0king/), [Aboobacker MK](https://github.com/tachyons), [Shivansh Srivastava](https://github.com/Shivansh2407) 
 
 ## Your Idea! 
 
