@@ -71,6 +71,8 @@ i18n support for:
 
 **Bonus:** Knowledge of at least one language (apart from English)
 
+**Task Link ** [I18n task](https://gist.github.com/tachyons/8eac33b3b44aed2364abdc6485bf596c)
+
 **Mentor:** [Nitish Aggarwal](https://github.com/Nitish145), [Aboobacker MK](https://github.com/tachyons)
 
 # Project 4 - LMS Integration
