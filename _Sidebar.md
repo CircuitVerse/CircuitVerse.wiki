@@ -11,6 +11,8 @@
 - Development
   - [[Development on Gitpod]]
   - [[Pull Requests using Gitpod]]
+- Internationalization (I18n)
+  - [[Internationalization (I18n)]]
 - GSoC '19
     - [[GSoC'19 Project List]]
     - [[Ankit Kataria Report]]
