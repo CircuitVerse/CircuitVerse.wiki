@@ -83,3 +83,22 @@ t('key3.key4')
 ```
 Here translation function will search for the respective key in locale specific YAML file according to the current language set by user and will return the string.
 
+## Rails initial Setup for I18n
+
+### Locale setup
+
+Locale currently can be setup using two ways as follows -
+
+* Using HTTP Language Header (locale value is set using browsers language)
+* Taking locale value from user (through Form or using Language Switcher)
+
+### Support for Nested Directory Structure
+
+Managing all locales just using top level directory structure is very inconvenient, as a solution Rails I18n allows us to use ```load_path``` to structure translation directory according to our needs.
+
+   ```config.I18n.load_path += Dir[Rails.root.join('config','locales', '**', '*.{rb,yml}')]```
+
+Configuring translation load path using appropriate wildcards leads in search for required files present at root of config/locale (eg. config/locale/en.yml). 
+
+If key to be searched not found in files present in config/locale at its root, then searching will jump into nested folders for finding required translation files and keys resulting in flexible translation directory structure (eg. config/locale/any_folder/any_yml_file).
+
