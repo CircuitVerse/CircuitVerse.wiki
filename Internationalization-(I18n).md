@@ -27,17 +27,19 @@ All the translations are Placed in ```config/locale``` folder using YAML as a tr
 
 YAML are highly readable data serialization files providing data storage in the form of key-value pairs . They are also widely used as configuration files including storage of translation files in the Rails community.
 
-### Structure of YAML file, locale specific YAML files and Nesting
+### Structure of YAML file, Locale specific YAML files and Nesting
 
 We name the YAML file belonging to the particular language by the locale name of the language (en.yml, hi.yml). Locale names are standard acronyms defined for each language according to the [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) standards. 
 
 For English language locale is ```en```. Contributor can visit curated list of locale along with their language names, [Here](https://gist.github.com/pavanjoshi914/fbd6ce04fe46dddfb6a4248f32391c95)
 
-Rails I18n support nesting of keys - 
+* Creating locale specific YAML files - 
+  * Every file must start with locale as top level key/namespace
+  * All the keys present inside the file shall be nested inside top level locale key using ```one tab space```.
 
-* Every file must start with locale as top level key/namespace
-* All the keys present inside the file shall be nested inside top level locale key using ```one tab space```.
+  Example - 
 
+  config/locale/en.yml (Locale file holding translations for English language)
    ```
      en:
        key1: "string1"
@@ -47,11 +49,15 @@ Rails I18n support nesting of keys -
        .
    ```
 
-   <strong>Top level namespace should be declared carefully as using top level key right YAML file is served by Rails I18n.</strong>
+   <strong>Top level namespace should be declared carefully, as using top level key, right YAML file is served by Rails I18n.</strong>
 
-* Rails I18n support further nesting of keys as follows -
+* Rails I18n support further nesting of keys
 
-  en.yml
+  * For managing translatins in better way nesting of keys is an important concept to be used
+
+  Example -
+
+  config/locale/en.yml
 
   ```
   en:
@@ -64,31 +70,16 @@ Rails I18n support nesting of keys -
   key1 and key2 are present at toplevel namespace and key4, key5 are nested inside key3, all keys are nested in ```en:``` which is required.
 
 
-### How to perform translation
+### General Usecase of translation function
 
-Translations YAML files are stored in form of key-value pairs, keys are passed into the translation function and it will match the key passed, to the keys present in locale specific yml files and will return the string.
+Translations in YAML files are stored in form of key-value pairs as shown above, keys are passed into the translation function and it will match the key passed, to the keys present in locale specific YAML file and will return the string.
 
-Example - 
-
-In View
+Example -
 ```
-t('hello_world')
-
+# accessing top level key
+t('key1')
+# accessing nested key using dot operator
+t('key3.key4')
 ```
-In config/locale/en.yml
-
-```
-en:
-  hello_world: "hello, World!"
-```
-
-In config/locale/hi.yml
-```
-hi:
-  hello_world: "नमस्ते दुनिया!"
-```
-According to the current language set by the user, Rails I18n will match the key present in the locale specific YAML file and will return the string.
-
-
-## Rails I18n setup
+Here translation function will search for the respective key in locale specific YAML file according to the current language set by user and will return the string.
 
