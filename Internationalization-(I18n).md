@@ -15,6 +15,65 @@ For more information about I18n in Rails you can refer the official documentatio
 
  By default we use Rails-i18n gem shipped with Ruby on Rails. It is easy to use and extensible framework for translating Rails platform into multiple language.
 
+Framework API provides basic two functions along with rich set of attribute readers and writers along with them - 
+
+* t() - For translation of strings
+* l() - For localization of DateTime
 
 
+### Translation Directory and file format used
 
+All the translations are Placed in ```config/locale``` folder using YAML as a translation file format.
+
+YAML are highly readable data serialization files providing data storage in the form of key-value pairs .They are also widely used as configuration files including storage of translation files in the Rails community.
+
+### structure of YAML file, locale specific YAML files and Nesting
+
+We name yml file belonging to the particular language by the locale name of the language. locale names are standard acronyms defined for each language according to the ISO 639-1 standards. For English language locale is ```en```
+
+Content of yml file should start with the locale name as the top level namespace. this is convention helps translation function to look into the right yml file for the current language of the user. 
+
+top level namespace should be declared carefully as using this only corresponding yml file is served by Rails I18n.
+
+Rails i18n support nesting of keys and we nest one key into the other using one tab space. All the keys of the file should be nested inside the locale name key.further, we can nest one key inside other key also.
+
+For Example - A YAML file for locale ```en``` looks like
+
+en.yml
+
+```
+en:
+  key1: "string1"
+  key2: "string2"
+  key3:
+      key4: "string4"
+      key5: "string5"
+```
+
+Here key1 and key2 are present directly at toplevel and key4, key5 are nested inside key3
+### How to perform translation
+
+Translations in yml files are stored in form of key-value pairs, generally keys are passed into the translation function and function will match the key passed, to the keys present in locale specific yml files and will return the string.
+
+For example, if we have to translate the string  ```hello, World!``` present in any of the view for English and Hindi language.
+
+In View
+```
+# Use translation function in place of strings
+
+t('hello_world')
+
+```
+In config/locale/en.yml
+
+```
+en:
+  hello_world: "hello, World!"
+```
+
+In config/locale/hi.yml
+```
+hi:
+  hello_world: "नमस्ते दुनिया!"
+```
+According to the current language set by the user, Rails i18n will match key present in the locale specific yml file and will return the string.
