@@ -1,4 +1,4 @@
-# Internationalization in CircuitVerse main platform
+# Internationalization (I18n)
 
 ## Introduction
 
