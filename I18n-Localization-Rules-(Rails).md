@@ -18,14 +18,13 @@ Explicit key names help in understanding the purpose and where it belongs easily
  
 ```Key name``` shall be named according to the purpose of the key and considering context as well.
 
-Example - 
-
 Right
 
 ```
 t("teachers.main_heading") 
 ```
 Wrong
+
 ```
 t(".main_heading") 
 
@@ -33,11 +32,9 @@ t(".main_heading")
 
 ## Treating keys as methods
  
-In order to avoid collisions and duplication of keys, keys shall be treated as methods in a particular namespace or in the whole translation file.
+To avoid collisions and duplication of keys, keys shall be treated as methods in a particular namespace or the whole translation file.
  
-Care shall be taken while introducing a new key in particular namespace of translation. Same key names can be valid but in different namespaces.
-
-Example - 
+Care shall be taken while introducing a new key in a particular namespace of translation. Same key names can be valid but in different namespaces.
 
 Right
 
@@ -87,72 +84,71 @@ A similar rule shall also be followed for the strings repeating throughout the a
 
 * case1: Module containing only single ERB template or 
 
- Here we use ```folder name``` as a top-level namespace and not use ERB template name as a namespace
+  Here we use ```folder name``` as a top-level namespace and not use ERB template name as a namespace
 
-Example -
+  For views/about/index.html.erb
 
-For views/about/index.html.erb
+  In config/locale/views/about/en.yml
 
-In config/locale/views/about/en.yml
+  Right
 
-Right
+    ```
+    en:
+      about:
+        all_keys present for about page
+    ```          
+  Wrong
+
+    ```
+     en:
+       about:
+        index:
+          all_keys present for about page
+
+    ```
+
+
+* Case 2: If a module with multiple ERB templates is present and has many static strings associated with each template. 
+
+  Here we use ```folder_name + template_name``` as a top-level namespace
+
+  For views/logix/teachers.html.erb  and views/logix/contribute.html.erb
+
+  In config/locale/views/logix/en.yml
 
   ```
-  en:
-    about:
-      all_keys present for about page
-  ```          
-Wrong
-
-```
- en:
-   about:
-    index:
-      all_keys present for about page
-  ```
-* Case 2: If a module with multiple ERB templates present and have a lot of static strings associated with each template. 
-
-Here we use ```folder_name + template_name``` as a top-level namespace
-
-Example - 
-
-For views/logix/teachers.html.erb  and views/logix/contribute.html.erb
-
-In config/locale/views/logix/en.yml
-
- ```
- en:
-   logix:
-        teachers:
-                all keys present for teachers page
+   en:
+     logix:
+          teachers:
+                  all keys present for teachers page
       
-        contribute:
+          contribute:
                   all keys present for contribute page
- ```
+  ```
+
 
 * Case3: If a module with multiple ERB templates present and most of the templates are partials for CRUD operations (update, edit, delete )
 
-Such modules more often have general strings and usually possess fewer strings. Here we use ```folder name ``` as a top-level namespace
+  Such modules more often have general strings and usually possess fewer strings. Here we use ```folder name ``` as a top-level namespace
 
-For views/announcements/_announcement.html.erb
+  For views/announcements/_announcement.html.erb
 
-In config/locales/views/announcements/en.yml
+  In config/locales/views/announcements/en.yml
 
-Right
+  Right
 
-```
+  ```
+  en:
+    announcements:
+                 key-value-pairs
+  ```
+  Wrong
 
-en:
-  announcements:
-               key-value-pairs
-```
-Wrong
-
-```
-en:
-  announcement_partial:
-    keys for partial
-```
+  ```
+  en:
+    announcement_partial:
+                        keys for partial
+  ```
 
 ## Some other situations to deal with
 
@@ -169,7 +165,7 @@ en:
       translations for submit button
 
 ```
-we don't have to use any t() function in forms rails will automatically look up for translations when translations will be put in proper namespaces.
+we don't have to use any t() function in forms rails will automatically look up translations when translations are put in proper namespaces.
 
 
 
