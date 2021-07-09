@@ -16,7 +16,7 @@ For more information about I18n in Rails refer to the official documentation des
 
 We use [rails-i18n](https://github.com/svenfuchs/rails-i18n) gem which is shipped with Ruby on Rails by default. It is an easy to use and extensible framework for translating Rails platform into multiple languages.
 
-Framework API provides basic two functions along with rich set of attribute readers and writers for general usecase of I18n in Rails - 
+Framework API provides basic two functions along with rich set of attribute readers and writers for general use case of I18n in Rails - 
 
 * ```t()``` for translation of strings
 * ```l()``` for localization of Date and Time objects
@@ -35,7 +35,7 @@ For English language locale is ```en```. Contributor can visit curated list of l
 
 * Creating locale specific YAML files - 
   * Every file must start with locale as top level key/namespace
-  * All the keys present inside the file shall be nested inside top level locale key using ```one tab space```.
+  * All the keys present inside the file shall be nested inside the top level locale key using ```one tab space```.
 
   Example - 
 
@@ -53,7 +53,7 @@ For English language locale is ```en```. Contributor can visit curated list of l
 
 * Rails I18n support further nesting of keys
 
-  * For managing translatins in better way nesting of keys is an important concept to be used
+  * For managing translations in better way nesting of keys is an important concept to be used
 
   Example -
 
@@ -72,7 +72,7 @@ For English language locale is ```en```. Contributor can visit curated list of l
 
 ### General Usecase of translation function
 
-Translations in YAML files are stored in form of key-value pairs as shown above, keys are passed into the translation function and it will match the key passed, to the keys present in locale specific YAML file and will return the string.
+Translations in YAML files are stored in form of key-value pairs as shown above, keys are passed into the translation function and it will match the key passed to the keys present in locale specific YAML file and will return the string.
 
 Example -
 ```
@@ -81,7 +81,7 @@ t('key1')
 # accessing nested key using dot operator
 t('key3.key4')
 ```
-Here translation function will search for the respective key in locale specific YAML file according to the current language set by user and will return the string.
+Here the translation function will search for the respective key in a locale specific YAML file according to the current language set by the user and will return the string.
 
 ## Rails initial Setup for I18n
 
