@@ -1,4 +1,3 @@
-# Internationalization (I18n)
 
 ## Introduction
 
