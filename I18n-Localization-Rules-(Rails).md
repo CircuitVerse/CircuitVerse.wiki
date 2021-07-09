@@ -185,32 +185,3 @@ en:
         create:
               key-value pairs
 ```
-
-
-## Rules for Naming of keys
-1. headings shall end with ```_heading``` suffix
-2. main paragraphs shall be named as ```main_description``` and submain para with ```submain_description
-3. eg of I18n in cards
-```
-teacher_card:
-        heading: "I am a Teacher"
-        item1_text: "Introduce the platform to your students"
-        item2_text: "Promote the platform within your circles"
-        item3_text: "Create exciting educational content using CircuitVerse"
-```
-
-4. If string posses instance variables in it they shall be translated via string interpolation
-```
-t("hii_there",name: @name.name)
-
-en:
-  hii_there: "hi there %{name}"
-```
-5. strings containing anchor tags or any HTML based things can be localized via adding ```_html``` suffix to the key name
-Rails will automatically escape HTML and HTML based part will be interpreted as HTML and not static string
-```
-t("hii_there_html")
-
-en:
-  hii_there_html: "some string with html"
-```
