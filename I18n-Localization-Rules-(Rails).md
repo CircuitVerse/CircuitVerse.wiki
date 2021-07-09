@@ -150,12 +150,13 @@ A similar rule shall also be followed for the strings repeating throughout the a
                         keys for partial
   ```
 
-## Some other situations to deal with
+## I18n in Rails forms
 
-```
-for views/announcements/_form.html.erb
+All translations must be placed in ```config/locale/forms/folder_name/en.yml```
 
-create directory structure config/locales/forms/announcements/en.yml
+For views/announcements/_form.html.erb
+
+In config/locales/forms/announcements/en.yml
 
 en:
   helpers:
@@ -165,8 +166,25 @@ en:
       translations for submit button
 
 ```
-we don't have to use any t() function in forms rails will automatically look up translations when translations are put in proper namespaces.
+Rails forms provide suitable helpers for translating different form attributes without the use of translation functions. When translations placed in an appropriate namespace, attributes are translated according to the current locale by Form Helpers.
 
+
+## I18n in controllers
+
+All the translations must be placed in ```config/locale/controllers/en.yml```. As controllers are less prone for static strings of all the controllers placed in a single YAML file under the appropriate namespace.
+
+Namespacing shall be done according to ```controller_name + method_name```
+
+For app/controllers/groups_controller.rb
+
+In config/locale/controllers/en.yml
+
+```
+en:
+  groups:
+        create:
+              key-value pairs
+```
 
 
 ## Rules for Naming of keys
