@@ -150,14 +150,14 @@ A similar rule shall also be followed for the strings repeating throughout the a
                         keys for partial
   ```
 
-## I18n in Rails forms
+### I18n in Rails forms
 
 All translations must be placed in ```config/locale/forms/folder_name/en.yml```
 
 For views/announcements/_form.html.erb
 
 In config/locales/forms/announcements/en.yml
-
+```
 en:
   helpers:
     label:
@@ -169,7 +169,7 @@ en:
 Rails forms provide suitable helpers for translating different form attributes without the use of translation functions. When translations placed in an appropriate namespace, attributes are translated according to the current locale by Form Helpers.
 
 
-## I18n in controllers
+### I18n in controllers
 
 All the translations must be placed in ```config/locale/controllers/en.yml```. As controllers are less prone for static strings of all the controllers placed in a single YAML file under the appropriate namespace.
 
