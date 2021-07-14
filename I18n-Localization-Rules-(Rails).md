@@ -38,7 +38,7 @@ Care shall be taken while introducing a new key in a particular namespace of tra
 
 Right
 
-```
+```yaml
 en:
   namespace1:
             main_heading: "string1"
@@ -47,7 +47,7 @@ en:
 ```
 Wrong
 
-```
+```yaml
 en:
   main_heading: "string1"
   main_heading: "string2" 
@@ -92,14 +92,14 @@ A similar rule shall also be followed for the strings repeating throughout the a
 
   Right
 
-    ```
+    ```yaml
     en:
       about:
         all_keys present for about page
     ```          
   Wrong
 
-    ```
+    ```yaml
      en:
        about:
         index:
@@ -137,7 +137,7 @@ A similar rule shall also be followed for the strings repeating throughout the a
 
   Right
 
-  ```
+  ```yaml
   en:
     announcements:
                  key-value-pairs
