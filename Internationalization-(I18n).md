@@ -39,7 +39,7 @@ For English language locale is ```en```. Contributor can visit curated list of l
   Example - 
 
   config/locale/en.yml (Locale file holding translations for English language)
-   ```
+   ```yaml
      en:
        key1: "string1"
        key2: "string2"
@@ -58,7 +58,7 @@ For English language locale is ```en```. Contributor can visit curated list of l
 
   config/locale/en.yml
 
-  ```
+  ```yaml
   en:
     key1: "string1"
     key2: "string2"
@@ -74,7 +74,7 @@ For English language locale is ```en```. Contributor can visit curated list of l
 Translations in YAML files are stored in form of key-value pairs as shown above, keys are passed into the translation function and it will match the key passed to the keys present in locale specific YAML file and will return the string.
 
 Example -
-```
+```ruby
 # accessing top level key
 t('key1')
 # accessing nested key using dot operator
