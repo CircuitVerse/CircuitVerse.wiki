@@ -1,11 +1,19 @@
+## Abstract
 
-## Locating Translation File
+Adding support for a new language is easy and can be done following below steps
+1. Locate translation directory of a module to be translated
+2. Create ```.yml``` translation file for new language
+3. copy and edit existing YAML templates for new language
+
+Below is the detailed guide for the same
+
+## Locating Translation Directory
 
 For locating the translation directory and corresponding YAML template for the particular module, We advise contributors to know a little more about the design of the directory structure before adding support for the new language. [Here](https://github.com/CircuitVerse/CircuitVerse/wiki/I18n-Localization-Rules-%28Rails%29#translation-directory)
 
 We follow the exact top-level directory structure for translations in the ```config/locale/``` folder as followed by codebase.
 
-## Locate the Translation Directory of the particular Page from the Frontend
+## Locate Translation Directory of Particular Page from Front-end
 
 In a very simple manner, you can copy a particular string present on the page and use the Search tab of your editor to reach the corresponding YAML file belonging to that page.
 
