@@ -21,9 +21,9 @@ Present in the directory where YAML template for a new language is to be created
 
 * If language is not in the list of supported locale
 
- * add locale value in the list of supported locales  
+  * add locale value in the list of supported locales  
     
-    config/application.rb
+     In config/application.rb
 
     ```
      config.i18n.available_locales = [:en, :hi]
@@ -35,8 +35,9 @@ Present in the directory where YAML template for a new language is to be created
 
 * Replace top-level namespace ```en:``` to the desired language locale (```zh:```) and replace English translation strings with the desired one.
 
-_** Similar guide can be followed for other modules such as controllers, models, forms etc **_
+
+_ Similar guide can be followed for other modules such as controllers, models, forms etc _
 
 
-## Concept of Rails interpolation
+## Testing 
 
