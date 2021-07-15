@@ -1,0 +1,42 @@
+
+## Locating Translation File
+
+For locating the translation directory and corresponding YAML template for the particular module, We advise contributors to know a little more about the design of the directory structure before adding support for the new language. [Here](https://github.com/CircuitVerse/CircuitVerse/wiki/I18n-Localization-Rules-%28Rails%29#translation-directory)
+
+We follow the exact top-level directory structure for translations in the ```config/locale/``` folder as that followed by codebase.
+
+## Locate the Translation Directory of the particular Page from the Frontend
+
+In a very simple manner, you can copy a particular string present on the page and use the Search tab of your editor to reach the corresponding YAML file belonging to that page.
+
+Or else you can locate the ERB template for the particular page in the ```app/views/``` directory and you see the exact structure in the ```config/locale/``` directory to reach the corresponding translation file.
+
+## Translating CircuitVerse Views (Pages)
+
+We already possess I18n infrastructure for the languages like English and Hindi. Following the same infrastructure I18n for a new language shall be introduced.
+
+Present in the directory where YAML template for a new language is to be created, Following steps shall be utilized -
+
+* Find the locale of the language for which you are providing support. [Here](https://gist.github.com/pavanjoshi914/fbd6ce04fe46dddfb6a4248f32391c95)
+
+* If language is not in the list of supported locale
+
+ * add locale value in the list of supported locales  
+    
+    config/application.rb
+
+    ```
+     config.i18n.available_locales = [:en, :hi]
+    ```
+  
+* Create template file in respective directory as ```locale.yml``` (eg. zh.yml). A restart of the server is required every time a new YAML template is created
+
+* Copy content of ```en.yml``` into the newly created template file.
+
+* Replace top-level namespace ```en:``` to the desired language locale (```zh:```) and replace English translation strings with the desired one.
+
+_** Similar guide can be followed for other modules such as controllers, models, forms etc **_
+
+
+## Concept of Rails interpolation
+
