@@ -35,9 +35,33 @@ Present in the directory where YAML template for a new language is to be created
 
 * Replace top-level namespace ```en:``` to the desired language locale (```zh:```) and replace English translation strings with the desired one.
 
+A similar guide can be followed for other modules such as controllers, models, forms etc
 
-_ Similar guide can be followed for other modules such as controllers, models, forms etc _
+
+## Testing
+
+After adding YAML files and feeding translations for a new language, A restart of the locale Rails Server is recommended. 
+
+We can switch language using ```locale ``` field present in ```User's Dashboard --> Edit Details``` to see results in the desired language
 
 
-## Testing 
+
+## Special Cases occurred while Feeding Translations
+
+* String containing instance variables
+
+Some of the strings can have instance variables included in them. Here we use Rails I18n interpolation.
+
+ ```
+   yml
+
+    hello %{user_name} 
+ ```
+Any string inside ```%{}``` (here ```user_name```) are interpolated variables and need not to be translated and shall be kept as it is.
+
+* 
+
+
+
+
 
