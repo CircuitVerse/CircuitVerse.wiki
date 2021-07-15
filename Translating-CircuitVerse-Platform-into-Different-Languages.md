@@ -48,18 +48,18 @@ We can switch language using ```locale ``` field present in ```User's Dashboard 
 
 ## Special Cases occurred while Feeding Translations
 
-* String containing instance variables
+* Interpolated variables shall not be translated
 
-Some of the strings can have instance variables included in them. Here we use Rails I18n interpolation.
+     Some of the strings can have instance variables included in them. Here we use Rails I18n interpolation.
 
- ```
-   yml
+     ```
+      yml
 
-    hello %{user_name} 
- ```
-Any string inside ```%{}``` (here ```user_name```) are interpolated variables and need not to be translated and shall be kept as it is.
+      hello %{user_name} 
+     ```
+     Any string inside ```%{}``` (here ```user_name```) are interpolated variables and need not be translated and shall be kept as it is.
 
-* 
+* Strings may hold links and HTML tags care shall be taken when localizing them.
 
 
 
