@@ -162,11 +162,19 @@ en:
   helpers:
     label:
       all labels translations
-    submit:
-      translations for submit button
-
 ```
 Rails forms provide suitable helpers for translating different form attributes without the use of translation functions. When translations placed in an appropriate namespace, attributes are translated according to the current locale by Form Helpers.
+
+If submit button of any form uses default strings (eg. update user, create user etc) then we can assign translations to the submit button without using ```t()``` in templates and by using helpers
+
+```
+helpers:
+       submit:
+             create: "create user"
+             update: "update user" 
+```
+
+If submit button of forms uses custom strings then we can simply use ```t()``` in views and assign string value in YAML templates to translate them.
 
 
 ### I18n in controllers
