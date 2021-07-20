@@ -70,3 +70,5 @@ We can switch language using ```locale ``` field present in ```User's Dashboard 
      Any string inside ```%{}``` (here ```user_name```) are interpolated variables and need not be translated but should be taken with the string as some language that flows from right to left can alter the position of instance variables.
 
 * Similarly, if part of a string contains links and HTML tags, they should be taken with the string as it is and care shall be taken when localizing them as in any different language their position may alter.
+
+* Forms attributes shall be localized according to the rules mentioned here. Form templates can also contain strings that are not the form attributes such strings shall be included in respective YAML files present ```views``` directory and in relevant namespace.
