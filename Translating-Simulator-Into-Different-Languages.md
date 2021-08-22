@@ -17,15 +17,29 @@ The name of the translation files start with the locale value eg. en.json, hi.js
 
 Add translations for existing supported languages or create a new JSON file in the format of ```locale.json``` to add support for new languages.
 
-## Adding translations
+## Localizing Existing String Resource
 
-The simulator is already localized for the English language. Translation file ```simulator/i18n/en.json``` can be used as a boiler plate to add support for the new languages.
+The simulator is already localized for the English language. Translation file ```simulator/i18n/en.json``` can be used as a boilerplate to add support for the new languages.
 
-Copy the existing content present in ```en.json``` do relevant edits in metadata and replace existing translations with the translations for the new language.
+* Create translation file for the new language ```eg. zh.json``` (ignore if the file already exists) and copy the content of the boilerplate into the new translation file.
+* Edit metadata as well as replace the translations present in the English language with the new language.
+* Support for new language will get added successfully.
+
+## Localizing New String Resource
+
+The banana-i18n library offers a translation function that fetches string from the string resource(JSON files ) and displays translations according to the current language.
+
+If a new JavaScript module or an existing module with new strings to be localized -
+
+* Import banana-i18n library into the JavaScript module using ```import banana from './i18n';```
+* Use translation function ```banana.i18n('key_name')``` in place of string
+* Place string into the translation file in the form of key-value pair ```"key_name": "String,"
+
+** Note: Last key-value pair of the translation file must not contain  comma ```,``` at its end **
 
 ## Localization Rules for the Simulator
 
-* 
+* translation
 
 
 
