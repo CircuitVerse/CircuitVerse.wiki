@@ -1,5 +1,8 @@
 ## Abstract
-CircuitVerse Main platform is written in Ruby on Rails and requires the use of Rails i18n for internationalization. For more have a look at [I18n technical Documentation](https://github.com/CircuitVerse/CircuitVerse/wiki/Internationalization-%28I18n%29).
+
+CircuitVerse Main platform is written in Ruby on Rails and requires the use of Rails i18n for internationalization. For more have a look at [I18n technical Documentation](https://github.com/CircuitVerse/CircuitVerse/wiki/Internationalization-%28I18n%29). 
+
+For localization Rules to be used in the Rails platform, kindly visit [I18n Localization Rules].(https://github.com/CircuitVerse/CircuitVerse/wiki/I18n-Localization-Rules-%28Rails%29)
 
 ## Adding translations 
 
