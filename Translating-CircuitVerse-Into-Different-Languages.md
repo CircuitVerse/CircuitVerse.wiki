@@ -1,9 +1,12 @@
 ## Abstract
+CircuitVerse Main platform is written in Ruby on Rails and requires the use of Rails i18n for internationalization. For more have a look at [I18n technical Documentation](https://github.com/CircuitVerse/CircuitVerse/wiki/Internationalization-%28I18n%29).
+
+## Adding translations 
 
 Adding support for a new language is easy and can be done following below steps -
 1. Locate the translation directory of a module to be translated.
-2. Create ```.yml``` translation file for new language.
-3. copy and edit existing YAML templates for new language.
+2. Create a ```.yml``` translation file for a new language.
+3. copy and edit existing YAML templates for a new language.
 
 Below is the detailed guide for the same.
 
@@ -25,7 +28,7 @@ Or else you can locate the ERB template for the particular page in the ```app/vi
 
 We already possess I18n infrastructure for the languages like English and Hindi. Following the same infrastructure I18n for a new language shall be introduced.
 
-After locating translation directory following steps can be followed to begin with translations - 
+After locating the translation directory following steps can be followed to begin with translations - 
 
 * Find the locale of the language for which you are providing support. [Here](https://gist.github.com/pavanjoshi914/fbd6ce04fe46dddfb6a4248f32391c95)
 
@@ -63,7 +66,7 @@ We can switch language using ```locale ``` field present in ```User's Dashboard 
      Some of the strings can have instance variables included in them. Here we use Rails I18n interpolation.
 
      ```
-      yml
+      YAML
 
       hello %{user_name} 
      ```
@@ -73,7 +76,7 @@ We can switch language using ```locale ``` field present in ```User's Dashboard 
 
 * Forms attributes shall be localized according to the rules mentioned here. Form templates can also contain strings that are not the form attributes such strings shall be included in respective YAML files present ```views``` directory and in relevant namespace.
 
-* Links generated using ```_path``` or ```_url``` Rails helpers should be localized using interpolation techniques so that links doesn't get separated from the string
+* Links generated using ```_path``` or ```_url``` Rails helpers should be localized using interpolation techniques so that links don't get separated from the string
 
     Before 
 
