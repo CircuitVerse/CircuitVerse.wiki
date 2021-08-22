@@ -15,7 +15,7 @@
   - [[Internationalization (I18n)]]
   - [[I18n Localization Rules (Rails)]]
   - [[Translating CircuitVerse Into Different Languages]]
-  - [[Translating Simulator Into Different Language]]
+  - [[Translating Simulator Into Different Languages]]
 - GSoC '19
     - [[GSoC'19 Project List]]
     - [[Ankit Kataria Report]]
