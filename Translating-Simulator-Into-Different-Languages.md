@@ -39,7 +39,13 @@ If a new JavaScript module or an existing module with new strings to be localize
 
 ## Localization Rules for the Simulator
 
-* translation
+* Start key name with the module name where the strings belong to.
+  
+  Eg: For the string present in ```tutorials.js```, the key name should start with ```"tutorials-".
+
+* Give suitable suffix to the key name so that purpose of the key is clear.
+  
+  Eg: ``` tutorials-tabbar-title```, ```tutorials-tabbar-description```
 
 
 
