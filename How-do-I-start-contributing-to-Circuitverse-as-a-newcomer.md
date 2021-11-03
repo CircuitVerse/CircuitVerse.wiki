@@ -43,7 +43,13 @@ Comprises the source code for interactive guide for digital electronics
 # Step 2
 
 Get familiarize with GitHub workflow
+* Learning path: 
+  * https://github.com/firstcontributions/first-contributions
+  * https://www.codecademy.com/learn/learn-git
+  * https://www.conventionalcommits.org/en/v1.0.0/
 
 # Step 3
 
+Setting up development environment
 
+- https://github.com/CircuitVerse/CircuitVerse/wiki/Development-on-Gitpod
