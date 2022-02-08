@@ -29,7 +29,7 @@ The goals for the project are:
 * Move file uploads to cloud
 
 
-**Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Manjot Singh Sidhu](http://github.com/manjotsidhu)
+**Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Manjot Singh Sidhu](http://github.com/manjotsidhu), [Aboobacker MK](http://github.com/tachyons)
 
 * [Learn about Kubernetes](https://www.youtube.com/watch?v=X48VuDVv0do)
 * [Learn about Helm](https://www.youtube.com/watch?v=-ykwb1d0DXU)
@@ -55,7 +55,7 @@ The goals for the project are:
 * SSO (Single Sign-On) integration: Many institutions that use CircuitVerse use a local copy of CircuitVerse with a custom SSO authentication. We intend to make this task easier for the institutions by natively supporting SSO with CircuitVerse
 * Implement sign in with Gitlab
 
-**Possible Mentors:** [Ayan Biswas](http://github.com/ayan-biswas0412), [Samiran Konwar](http://github.com/abstrekt), [Shivansh Srivastava](http://github.com/Shivansh2407), [Pavan Joshi](https://github.com/pavanjoshi914)
+**Possible Mentors:** [Ayan Biswas](http://github.com/ayan-biswas0412), [Samiran Konwar](http://github.com/abstrekt), [Shivansh Srivastava](http://github.com/Shivansh2407), [Pavan Joshi](https://github.com/pavanjoshi914), [Aboobacker MK](http://github.com/tachyons)
 * [Learn Ruby on Rails](https://youtu.be/fmyvWz5TUWg)
 * [More on Ruby on Rails](https://thoughtbot.com/upcase/rails)
 
@@ -121,7 +121,7 @@ The goals for the project are:
 * Provide an option to switch between simulator versions
 * Include simulator version in circuit data and choose compatible versions when loading the circuit
 
-**Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455)
+**Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Aboobacker MK](http://github.com/tachyons)
 
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
 
