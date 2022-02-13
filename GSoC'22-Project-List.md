@@ -4,7 +4,7 @@ Join our [Slack Channel](https://join.slack.com/t/circuitverse-team/shared_invit
 
 Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
 
-
+---
 # Project 1 - Improve the deployment infrastructure 
 
 **Skills:** Cloud (AWS, DO, Azure), Kubernetes / Helm, Terraform
@@ -31,10 +31,13 @@ The goals for the project are:
 
 **Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Manjot Singh Sidhu](http://github.com/manjotsidhu), [Aboobacker MK](http://github.com/tachyons)
 
+### Learning path
+
+* [Learn rails](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails)
 * [Learn about Kubernetes](https://www.youtube.com/watch?v=X48VuDVv0do)
 * [Learn about Helm](https://www.youtube.com/watch?v=-ykwb1d0DXU)
 * [Learn about Terraform](https://www.youtube.com/watch?v=SLB_c_ayRMo)
-
+---
 # Project 2 - CircuitVerse Platform Improvements
 
 **Skills:** Rails, Android / Flutter, Javascript
@@ -56,9 +59,13 @@ The goals for the project are:
 * Implement sign in with Gitlab
 
 **Possible Mentors:** [Ayan Biswas](http://github.com/ayan-biswas0412), [Samiran Konwar](http://github.com/abstrekt), [Shivansh Srivastava](http://github.com/Shivansh2407), [Pavan Joshi](https://github.com/pavanjoshi914), [Aboobacker MK](http://github.com/tachyons)
+### Learning path
+
+* [Learn Ruby on Rails](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails)
 * [Learn Ruby on Rails](https://youtu.be/fmyvWz5TUWg)
 * [More on Ruby on Rails](https://thoughtbot.com/upcase/rails)
 
+---
 # Project 3 - CircuitVerse Mobile App Enhancements
 
 **Skills:** Flutter, Javascript / Jquery, i18n
@@ -80,7 +87,7 @@ The goals for the project are:
 * Complete i18n for mobile app
 
 **Possible Mentors:** [Manjot Singh Sidhu](http://github.com/manjotsidhu), [Pavan Joshi](https://github.com/pavanjoshi914)
-
+---
 # Project 4 - CircuitVerse Simulator Improvements
 
 **Skills:** Javascript / Jquery, Electron, Rails forms, CircuitVerse simulator
@@ -100,8 +107,11 @@ The goals for the project are:
 
 **Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455)
 
+### Learning path
+
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
 * [Testbench engine function that can be used to run tests](https://github.com/CircuitVerse/CircuitVerse/blob/master/simulator/src/testbench.js#L395)
+---
 
 # Project 5 - Simulator Version Control
 
