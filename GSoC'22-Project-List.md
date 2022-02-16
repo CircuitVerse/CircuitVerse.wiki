@@ -134,6 +134,24 @@ The goals for the project are:
 **Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Aboobacker MK](http://github.com/tachyons)
 
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
+---
+
+# Project 6 - New Frontend Framework for Simulator UI
+
+**Skills:** Frontend JS framework (thinking Vue? but whatever you may propose), UI
+
+**Duration:** 3 Months
+
+**Difficulty:** Medium
+
+### Brief Explanation: 
+Simulator UI code is written with Jquery and Jquery-UI, Jquery is not a good choice since we are doing repeated DOM manipulation with strings (for example `$().html("<div>...</div>")`) which is messy. Apart from this JQuery-UI is not being maintained anymore. Also most new contributors are more familiar with libraries/frameworks like React, Vue etc. So we want to move our simulator UI from Jquery-UI to a modern javascript framework
+
+* Move the UI from Jquery-UI to a modern framework
+* Suggested framework is Vue.js but we are flexible on this depending on the proposal
+* There is no end user UI change to be made (the UI should look the same as it looks now, only the code changes to a modern lib/framework)
+
+**Possible Mentors:** [Samiran Konwar](https://github.com/abstrekt), [Ayan Biswas](https://github.com/ayan-biswas0412)
 
 ## Your Idea! 
 
