@@ -37,7 +37,9 @@ The goals for the project are:
 * [Learn about Kubernetes](https://www.youtube.com/watch?v=X48VuDVv0do)
 * [Learn about Helm](https://www.youtube.com/watch?v=-ykwb1d0DXU)
 * [Learn about Terraform](https://www.youtube.com/watch?v=SLB_c_ayRMo)
+
 ---
+
 # Project 2 - CircuitVerse Platform Improvements
 
 **Skills:** Rails, Android / Flutter, Javascript
@@ -66,6 +68,7 @@ The goals for the project are:
 * [More on Ruby on Rails](https://thoughtbot.com/upcase/rails)
 
 ---
+
 # Project 3 - CircuitVerse Mobile App Enhancements
 
 **Skills:** Flutter, Javascript / Jquery, i18n
@@ -87,7 +90,9 @@ The goals for the project are:
 * Complete i18n for mobile app
 
 **Possible Mentors:** [Manjot Singh Sidhu](http://github.com/manjotsidhu), [Pavan Joshi](https://github.com/pavanjoshi914)
+
 ---
+
 # Project 4 - CircuitVerse Simulator Improvements
 
 **Skills:** Javascript / Jquery, Electron, Rails forms, CircuitVerse simulator
@@ -111,6 +116,7 @@ The goals for the project are:
 
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
 * [Testbench engine function that can be used to run tests](https://github.com/CircuitVerse/CircuitVerse/blob/master/simulator/src/testbench.js#L395)
+
 ---
 
 # Project 5 - Simulator Version Control
@@ -134,6 +140,7 @@ The goals for the project are:
 **Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Aboobacker MK](http://github.com/tachyons)
 
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
+
 ---
 
 # Project 6 - New Frontend Framework for Simulator UI
@@ -152,6 +159,15 @@ Simulator UI code is written with Jquery and Jquery-UI, Jquery is not a good cho
 * There is no end user UI change to be made (the UI should look the same as it looks now, only the code changes to a modern lib/framework)
 
 **Possible Mentors:** [Samiran Konwar](https://github.com/abstrekt), [Ayan Biswas](https://github.com/ayan-biswas0412)
+
+---
+
+## Conflicting Projects
+
+If any two projects are in the same area of the code, then we might have to make a choice to only select one of the two projects. The decision between the projects will be decided purely based on the candidate and their proposal.
+
+Currently, the 'conflicting' projects are
+- `Simulator improvements` and `New frontent framework`
 
 ## Your Idea! 
 
