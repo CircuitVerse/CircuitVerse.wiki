@@ -162,13 +162,6 @@ Simulator UI code is written with Jquery and Jquery-UI, Jquery is not a good cho
 
 ---
 
-## Conflicting Projects
-
-If any two projects are in the same area of the code, then we might have to make a choice to only select one of the two projects. The decision between the projects will be decided purely based on the candidate and their proposal.
-
-Currently, the 'conflicting' projects are
-- `Simulator improvements` and `New frontend framework`
-
 ## Your Idea! 
 
 Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
