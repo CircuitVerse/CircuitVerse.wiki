@@ -9,7 +9,7 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 
 **Skills:** Cloud (AWS, DO, Azure), Kubernetes / Helm, Terraform
 
-**Duration:** 3 Months
+**Duration:** 175 Hours
 
 **Difficulty:** Hard
 
@@ -44,7 +44,7 @@ The goals for the project are:
 
 **Skills:** Rails, Android / Flutter, Javascript
 
-**Duration:** 3 Months
+**Duration:** 175 Hours
 
 **Difficulty:** Medium
 
@@ -73,7 +73,7 @@ The goals for the project are:
 
 **Skills:** Flutter, Javascript / Jquery, i18n
 
-**Duration:** 3 Months
+**Duration:** 175 Hours
 
 **Difficulty:** Easy-Medium
 
@@ -97,7 +97,7 @@ The goals for the project are:
 
 **Skills:** Javascript / Jquery, Electron, Rails forms, CircuitVerse simulator
 
-**Duration:** 3 Months
+**Duration:** 175 Hours
 
 **Difficulty:** Medium
 
@@ -123,7 +123,7 @@ The goals for the project are:
 
 **Skills:** Javascript, Circuitverse simulator
 
-**Duration:** 3 Months
+**Duration:** 175 Hours
 
 **Difficulty:** Hard
 
@@ -147,7 +147,7 @@ The goals for the project are:
 
 **Skills:** Frontend JS framework (thinking Vue? but whatever you may propose), UI
 
-**Duration:** 3 Months
+**Duration:** 175 Hours
 
 **Difficulty:** Medium
 
