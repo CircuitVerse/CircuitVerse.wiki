@@ -1,7 +1,6 @@
 Contributing author: @devartstar
 
 ## Setting up without using WSL :
----------------------
 
 On starting the development server using bin/dev you can get this error  :-
 -  **Error:**
@@ -37,7 +36,6 @@ On starting the development server using bin/dev you can get this error  :-
 
 
 ## Setting up using WSL
----------------------------------------------------
 
 **Note:-** Installing Redis.
 > Don't just run `sudo apt install redis-serve`r this might get you the older version of Redis
