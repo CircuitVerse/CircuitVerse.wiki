@@ -1,6 +1,5 @@
 Contributing author: @devartstar
 
-
 ## Setting up without using WSL :
 ---------------------
 
