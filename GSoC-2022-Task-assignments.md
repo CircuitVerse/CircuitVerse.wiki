@@ -5,7 +5,7 @@ These are the tasks for each GSoC 2022 idea we listed, while this is not mandato
 ### Common for all tasks
 - Setup project on your local machine
 
-### Improve deployment Infra2
+### Improve deployment Infra
 * Get aws, gcloud or azure free tier and deploy CircuitVerse
 
 ### Circuitverse Platform Improvements
