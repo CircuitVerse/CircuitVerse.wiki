@@ -39,3 +39,4 @@ These are the tasks for each GSoC 2022 idea we listed, while this is not mandato
 1. Make sure you follow standard conventions while creating issues, commits and a PR. Issue writing style, commit conventions and PR design will matter.
 1. Self review before submitting PR to the mentors.
 1. Submit links of PR to the respective mentors and in your proposal.
+1. Feel free to ask for help in Circuitverse slack channel, but never copy another student's solution
