@@ -25,12 +25,14 @@ These are the tasks for each GSoC 2022 idea we listed, while this is not mandato
 ### Simulator Improvements
 * Replace alerts and prompts with modals
 * PoC for using testbench to run test
-*   Simulator Version Control
+
+### Simulator Version Control
 * Proof of concept (for decoupling at least)
 
 ### New Frontend framework
 
 * Proof of concept for decoupling simulator ui
+
 
 
 ## General Guidelines
