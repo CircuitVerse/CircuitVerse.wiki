@@ -29,7 +29,7 @@ The goals for the project are:
 * Move file uploads to cloud
 
 
-**Possible Mentors:** [Ruturaj Mohite](http://github.com/gr455), [Aboobacker MK](http://github.com/tachyons), [Ayush Khare](https://github.com/ayukha)
+**Possible Mentors:** [Aboobacker MK](http://github.com/tachyons), [Ayush Khare](https://github.com/ayukha)
 
 ### Learning path
 
