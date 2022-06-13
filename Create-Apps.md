@@ -16,20 +16,18 @@
 
 ## Creating a Google App
 
-- Go to the [API Console](https://console.developers.google.com).
-- From the projects list, select a project or create a new one.
-- If the APIs & services page isn't already open, open the console left side menu and select APIs & services.
-- On the left, click Credentials.
-- Click New Credentials, then select OAuth client ID
-- Choose "Web Application".
+- Go to the [Credentials page](https://console.developers.google.com/apis/credentials).
+- Click Create credentials > OAuth client ID.
+- Select the **Web application** application type.
+- Name your OAuth 2.0 client and click Create
 - In the ``Authorized JavaScript origins field`` add the following :
 1. If you are running the application locally, then add this ``http://localhost:3000``
-2. If you are running the application via gitpod, then add your ``gitpod url``
-- In ``Authorized redirect URIs field`` add the following :
-1. If you are running the application locally, then add this ``http://localhost:3000/users/auth/google/callback``.
-2. If you are running the application via gitpod, then add this ``<gitpod url>/users/auth/google/callback``.
+2. If you are running the application via gitpod, then add your ``gitpod URL``
+- In the ``Authorized redirect URIs field`` add the following :
+1. If you are running the application locally, then add this ``http://localhost:3000/users/auth/google_oauth2/callback``.
+2. If you are running the application via gitpod, then add this ``<gitpod url>/users/auth/google_oauth2/callback``.
 - Voila :beers: You have created a Google app.
-- Note the client ID and client Secret.
+- Note the client ID and Client Secret.
 
 ## Creating a Github App
 
