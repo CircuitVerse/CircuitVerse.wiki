@@ -50,5 +50,5 @@
 3. Enable Scopes:
    - read_user
 4. Save the application.
-- Voila :beers: You have created a Github app.
+- Voila :beers: You have created a Gitlab app.
 - Note the client ID and Client Secret.
