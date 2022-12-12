@@ -58,4 +58,4 @@ After making changes you can save them to your workspace and re-run the preview 
 **bundle exec rails s**
 
 
-At last, you can close your workspace by clicking on `File -> Close` Workspace and then stop the workspace by `File -> Stop Workspace`. This will redirect you to your Dashboard where you can restart it again.
+At last, you can close your workspace by clicking on `File -> Close Workspace` and then stop the workspace by `File -> Stop Workspace`. This will redirect you to your Dashboard where you can restart it again.
