@@ -28,5 +28,7 @@
    - [[GSoC'21 Project List]]
 - GSoC '22
    - [[GSoC'22 Project List]]
+- GSoC '23
+   - [[GSoC'23 Project List]]
 - [[GCI 2019]]
 - [[Google Season of Docs 2020]]
