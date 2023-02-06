@@ -60,3 +60,30 @@ Follow up features:
 Ruturaj, Pulkit, Abhishek
 
 ---
+
+# Project 3 - Simulator Stability Improvements
+
+**Skills:** javascript, canvas
+
+**Duration:** 175 Hours
+
+**Difficulty:** Hard
+
+### Brief Idea
+
+The Simulator Stability Improvements project is focused on enhancing the stability and reliability of simulation environments. The project aims to address common issues such as crashes, slow performance, and unexpected behavior that can disrupt the simulation experience for complex circuits. 
+
+Follow up fixes & features:
+
+- Find and fix Data integrity issues that cause data corruption for many users
+- Implement a debug interface on the simulator that gives us more information about the simulator state from the dev console, allow to load circuits and dynamically load and unload parts of the circuit.
+- In debug mode, there must be a way for the circuit to recover from errors if the erroneous component is removed
+- Find out the areas where we need to write  code in more defensive manner instead of expecting data always in proper format
+- Make a better system for high impedance (X) values -> Use it in elements like Tristate which use high impedance
+
+
+**Possible Mentors:** 
+
+Ruturaj
+
+---
