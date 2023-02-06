@@ -36,3 +36,27 @@ Features to follow:
 
 ---
 
+# Project 2 - Simulator Real Time Collaboration
+
+**Skills:** javascript, canvas, (TBD)
+
+**Duration:** 175 Hours
+
+**Difficulty:** Hard
+
+### Brief Idea
+
+Simulator Real Time Collaboration allows multiple users to interact with a simulation environment in real-time. The project aims to provide a seamless experience for users to collaborate on simulation tasks, share resources, and communicate with each other in real-time.The real-time collaboration feature makes it possible for users to work on complex simulations together, resulting in increased efficiency and productivity.
+
+Follow up features:
+
+- Create Sessions that people can join. This can just be the collaboration feature that already exists.
+- Display avatar and name of the users currently editing the circuit
+- Collaboration permissions.
+- Use Operational Transformation or Conflict-Free Replicated DataTypes (there might be existing good CRDTs for graphs that we can use)
+
+**Possible Mentors:** 
+
+Ruturaj, Pulkit, Abhishek
+
+---
