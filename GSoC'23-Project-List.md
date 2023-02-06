@@ -12,22 +12,22 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 
 **Duration:** 175 Hours
 
-**Difficulty:** Hard
+**Difficulty:** Medium
 
 ### Brief Idea
 
-This project is collection of features that need to be implement in [cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) repo to make it the simulator production ready. Typescript is well-known for large-scale stability, initialising the typescript can make the simulator more stable for complex circuits.
+This project is a collection of features that need to be implemented in [cv-frontend-vue](https://github.com/CircuitVerse/cv-frontend-vue) repo to make the simulator production ready. Typescript is well-known for large-scale stability, initialising the typescript can make the simulator more stable for complex circuits.
 
 Features to follow:
 
-- Vue Project Integration into the Main Repository or finding a way for the simulators in two different repositories to work in sync.
+- Vue Project Integration into the Main Repository or finding a way for the simulators to work in sync in two repositories.
 - API Integration and Testing
 - Embed Feature - Discuss and implement the embedding of circuits feature.
 - TypeScript integration in the vue-js project, the setup was already done.
 - With the removal of jQuery-UI, there is also a scope of removing the use of jQuery from the project.
 - Internationalization of Simulator - Internationalization is already set up using Vue-i18n but progressive work needs to be done on it.
 - Panels drag functionality.
-- Refactoring of Styles - Refactor the global stylesheet to local stylesheets for individual components. There is also a scope of removing - - SASS using modern CSS features.
+- Refactoring of Styles - Refactor the global stylesheet to local stylesheets for individual components. There is also a scope for removing - - SASS using modern CSS features.
 - Few components - Verilog Module, Quick-Button, Testbench, and Timing-Diagram are yet to be converted to Vue. (Extra.vue)
 
 **Possible Mentors:** 
@@ -48,7 +48,7 @@ Features to follow:
 
 Simulator Real Time Collaboration allows multiple users to interact with a simulation environment in real-time. The project aims to provide a seamless experience for users to collaborate on simulation tasks, share resources, and communicate with each other in real-time.The real-time collaboration feature makes it possible for users to work on complex simulations together, resulting in increased efficiency and productivity.
 
-Follow up features:
+Follow-up features:
 
 - Create Sessions that people can join. This can just be the collaboration feature that already exists.
 - Display avatar and name of the users currently editing the circuit
@@ -73,12 +73,12 @@ Ruturaj, Pulkit, Abhishek
 
 The Simulator Stability Improvements project is focused on enhancing the stability and reliability of simulation environments. The project aims to address common issues such as crashes, slow performance, and unexpected behavior that can disrupt the simulation experience for complex circuits. 
 
-Follow up fixes & features:
+Follow-up fixes & features:
 
 - Find and fix Data integrity issues that cause data corruption for many users
 - Implement a debug interface on the simulator that gives us more information about the simulator state from the dev console, allow to load circuits and dynamically load and unload parts of the circuit.
 - In debug mode, there must be a way for the circuit to recover from errors if the erroneous component is removed
-- Find out the areas where we need to write  code in more defensive manner instead of expecting data always in proper format
+- Find out the areas where we need to write  code in a more defensive manner instead of expecting data always in the proper format
 - Make a better system for high impedance (X) values -> Use it in elements like Tristate which use high impedance
 
 
@@ -88,7 +88,7 @@ Ruturaj
 
 ---
 
-# Project 4 - Improve development environment
+# Project 4 - Improve the development environment
 
 **Skills:** Rails, Docker
 
@@ -114,7 +114,7 @@ Follow up fixes & features:
 
 **Possible Mentors:** 
 
-Aboobacker MK
+Aboobacker MK, Vedant
 
 ---
 
@@ -124,11 +124,11 @@ Aboobacker MK
 
 **Duration:** 175 Hours
 
-**Difficulty:** Hard
+**Difficulty:** Easy
 
 ### Brief Idea
 
-The 12 Factor Application project is a methodology for building and deploying software applications that are scalable, maintainable, and suitable. The project is based on 12 key principles that outline best practices for developing and deploying software applications, including:
+The 12 Factor Application project is a methodology for building and deploying scalable, maintainable, and suitable software applications. The project is based on 12 key principles that outline best practices for developing and deploying software applications, including:
 
 - Codebase: A single codebase for the entire application, with separate repositories for different parts of the application.
 - Dependencies: Declaring and managing dependencies explicitly, to ensure that the application can run in different environments.
