@@ -87,3 +87,33 @@ Follow up fixes & features:
 Ruturaj
 
 ---
+
+# Project 4 - Improve development environment
+
+**Skills:** Rails, Docker
+
+**Duration:** 175 Hours
+
+**Difficulty:** Medium
+
+### Brief Idea
+
+The Improve Development Environment project is aimed at enhancing the tools and processes used by contributors for the development. The project is focused on streamlining the development experience, reducing barriers to entry, and making it easier for developers to setup, contribute and test. 
+
+Follow up fixes & features:
+
+- Integrate Language server protocol with solargraph
+- Make unit test coverage 90%
+- Cover all important workflows in integration tests
+- Introduce static typing rbs
+- Integrate [undercover](https://github.com/grodowski/undercover)
+- Improve remote development environment (gitpod, github codespaces, coder etc)
+- Improve development experience with [docker](https://evilmartians.com/chronicles/ruby-on-whales-docker-for-ruby-rails-development)
+- Migrate assets to vite-rails
+- Integrate ruby [debugger](https://github.com/ruby/debug)
+
+**Possible Mentors:** 
+
+Aboobacker MK
+
+---
