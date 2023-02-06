@@ -38,7 +38,7 @@ Features to follow:
 
 # Project 2 - Simulator Real Time Collaboration
 
-**Skills:** javascript, canvas, (TBD)
+**Skills:** javascript, canvas
 
 **Duration:** 175 Hours
 
