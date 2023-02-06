@@ -32,7 +32,7 @@ Features to follow:
 
 **Possible Mentors:** 
 
-[Devjit Choudhury](https://github.com/devartstar)
+[Devjit Choudhury](https://github.com/devartstar), [Vedant Jain](https://github.com/vedant-jain03)
 
 ---
 
@@ -57,7 +57,7 @@ Follow-up features:
 
 **Possible Mentors:** 
 
-Ruturaj, Pulkit, Abhishek
+[Ruturaj Mohite](http://github.com/gr455), [Pulkit Gupta](https://github.com/pulkit-30), [Abhishek Zade](https://github.com/ZadeAbhishek)
 
 ---
 
@@ -84,7 +84,7 @@ Follow-up fixes & features:
 
 **Possible Mentors:** 
 
-Ruturaj, Pulkit Gupta
+[Ruturaj Mohite](http://github.com/gr455), [Pulkit Gupta](https://github.com/pulkit-30)
 
 ---
 
@@ -114,7 +114,7 @@ Follow up fixes & features:
 
 **Possible Mentors:** 
 
-Aboobacker MK, Vedant
+[Aboobacker MK](http://github.com/tachyons), [Vedant Jain](https://github.com/vedant-jain03)
 
 ---
 
@@ -145,6 +145,18 @@ The 12 Factor Application project is a methodology for building and deploying sc
 
 **Possible Mentors:** 
 
-Aboobacker MK
+[Aboobacker MK](http://github.com/tachyons)
+
 
 ---
+
+## Your Idea! 
+
+Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
+
+1. A brief description of the idea. 
+1. Wireframes, images, screenshots etc which can illustrate your idea better. 
+1. Who will this project primarily benefit? 
+1. Implementation details -  methodology, algorithm etc 
+
+It is recommended that you discuss your idea with one of the mentors before sending in your proposal. 
