@@ -84,7 +84,7 @@ Follow-up fixes & features:
 
 **Possible Mentors:** 
 
-Ruturaj
+Ruturaj, Pulkit Gupta
 
 ---
 
