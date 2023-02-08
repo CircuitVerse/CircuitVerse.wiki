@@ -118,7 +118,7 @@ Follow up fixes & features:
 
 ---
 
-# Project 5 - 12 Factor Application Initialisation
+# Project 5 - Improve deployment experience with 12 factor
 
 **Skills:** Rails, opentelemtery
 
@@ -128,20 +128,15 @@ Follow up fixes & features:
 
 ### Brief Idea
 
-The 12 Factor Application project is a methodology for building and deploying scalable, maintainable, and suitable software applications. The project is based on 12 key principles that outline best practices for developing and deploying software applications, including:
+The 12 Factor Application project is a methodology for building and deploying scalable, maintainable, and suitable software applications. The project is based on 12 key principles that outline best practices for developing and deploying software applications.
 
-- Codebase: A single codebase for the entire application, with separate repositories for different parts of the application.
-- Dependencies: Declaring and managing dependencies explicitly, to ensure that the application can run in different environments.
-- Config: Storing configuration data as environment variables, rather than in the codebase.
-- Backing services: Treating backing services, such as databases and message queues, as attached resources that can be swapped out as needed.
-- Build, release, run: Separating the build, release, and run stages of the application's life cycle, to make it easier to test and deploy updates.
-- Processes: Running the application as one or more stateless processes, with no permanent storage of data.
-- Port binding: Exposing the application's functionality through a set of well-defined ports, rather than relying on hard-coded addresses.
-- Concurrency: Scaling the application by running multiple instances of the process, rather than relying on a single instance.
-- Disposability: Building fast-start and graceful shutdown into the application, so that it can be stopped and restarted without losing data.
-- Dev/prod parity: Keeping the development, staging, and production environments as similar as possible, to avoid unexpected behavior in production.
-- Logs: Streaming logs to a central location, rather than storing them locally on each instance of the application.
-- Admin processes: Running administrative tasks as one-off processes, rather than as part of the main application process.
+* Make Circuitverse a [12 factor application](https://12factor.net/)
+* Progressively convert Circuitverse previews and profile avatars to object storage
+* Improve observability using open telemetry
+* Drop visitor tracking by storing user details and adopt HyperLogLog for view counts
+* Zero downtime deployment pipeline with Github actions and docker compose
+* Monitoring server with [monit](https://mmonit.com/monit/)
+
 
 **Possible Mentors:** 
 
