@@ -32,7 +32,7 @@ Features to follow:
 
 **Possible Mentors:** 
 
-[Devjit Choudhury](https://github.com/devartstar), [Vedant Jain](https://github.com/vedant-jain03)
+[Devjit Choudhury](https://github.com/devartstar), [Vedant Jain](https://github.com/vedant-jain03), Nitin
 
 ---
 
