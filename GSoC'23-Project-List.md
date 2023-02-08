@@ -8,7 +8,7 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 
 # Project 1 - Vue Simulator Integration and Typescript Initialisation
 
-**Skills:** vue, typescript, javascript
+**Technologies:** vue, typescript, javascript
 
 **Duration:** 175 Hours
 
@@ -38,7 +38,7 @@ Features to follow:
 
 # Project 2 - Simulator Real Time Collaboration
 
-**Skills:** javascript, canvas
+**Technologies:** javascript, canvas
 
 **Duration:** 175 Hours
 
@@ -63,7 +63,7 @@ Follow-up features:
 
 # Project 3 - Simulator Stability Improvements
 
-**Skills:** javascript, canvas
+**Technologies:** javascript, canvas
 
 **Duration:** 175 Hours
 
@@ -88,9 +88,9 @@ Follow-up fixes & features:
 
 ---
 
-# Project 4 - Improve the development environment
+# Project 4 - Improve the development experiance
 
-**Skills:** Rails, Docker
+**Technologies:** Rails, Docker
 
 **Duration:** 175 Hours
 
@@ -120,7 +120,7 @@ Follow up fixes & features:
 
 # Project 5 - Improve deployment experience with 12 factor
 
-**Skills:** Rails, opentelemtery
+**Technologies:** Rails, opentelemtery
 
 **Duration:** 175 Hours
 
