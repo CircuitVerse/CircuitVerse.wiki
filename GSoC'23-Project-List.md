@@ -88,7 +88,7 @@ Follow-up fixes & features:
 
 ---
 
-# Project 4 - Improve the development experiance
+# Project 4 - Improve the development experience
 
 **Technologies:** Rails, Docker
 
