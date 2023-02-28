@@ -77,9 +77,15 @@ Follow-up fixes & features:
 
 - Find and fix Data integrity issues that cause data corruption for many users
 - Implement a debug interface on the simulator that gives us more information about the simulator state from the dev console, allow to load circuits and dynamically load and unload parts of the circuit.
-- In debug mode, there must be a way for the circuit to recover from errors if the erroneous component is removed
+    * In debug mode, there must be a way for the circuit to recover from errors if the erroneous component is removed
+    * There should be a way to identify the currently selected component (on the canvas) and modify that component's object (in the globalscope)
+    * In case of the 'Simulation Stack Exceeded' error, there should be a way to find the components that are being added to the simulation stack unnaturally large number of times.
+    * It should also expose helpful functions such as the `load()` function to load circuits from circuit data.
 - Find out the areas where we need to write  code in a more defensive manner instead of expecting data always in the proper format
+- Implement a safe recovery from simulator crashes
+    - The safe recovery flow should ideally let user restore a previous non-errorenous state of the circuit.
 - Make a better system for high impedance (X) values -> Use it in elements like Tristate which use high impedance
+    * [node.js/L363](https://github.com/CircuitVerse/CircuitVerse/blob/master/simulator/src/node.js#L363) for example, has an if condition, that does not queue the nodes after a tristate if the tristate is in X state. We would want it to propagate an X state instead.
 
 
 **Possible Mentors:** 
