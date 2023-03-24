@@ -140,7 +140,7 @@ The 12 Factor Application project is a methodology for building and deploying sc
 * Progressively convert Circuitverse previews and profile avatars to object storage
 * Improve observability using open telemetry
 * Drop visitor tracking by storing user details and adopt HyperLogLog for view counts
-* Zero downtime deployment pipeline with Github actions and docker compose
+* Zero downtime deployment pipeline with Github actions and [mrsk](https://github.com/mrsked/mrsk)
 * Monitoring server with [monit](https://mmonit.com/monit/)
 
 
