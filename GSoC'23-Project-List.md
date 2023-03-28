@@ -90,7 +90,7 @@ Follow-up fixes & features:
 
 **Possible Mentors:** 
 
-[Ruturaj Mohite](http://github.com/gr455), [Pulkit Gupta](https://github.com/pulkit-30)
+[Ruturaj Mohite](http://github.com/gr455), [Pulkit Gupta](https://github.com/pulkit-30), [Pranay Simejiya](https://github.com/pranay-simejia)
 
 ---
 
