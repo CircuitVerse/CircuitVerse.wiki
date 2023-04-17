@@ -120,7 +120,7 @@ Follow up fixes & features:
 
 **Possible Mentors:** 
 
-[Aboobacker MK](http://github.com/tachyons), [Vedant Jain](https://github.com/vedant-jain03)
+Smriti Garg, [Vedant Jain](https://github.com/vedant-jain03)
 
 ---
 
