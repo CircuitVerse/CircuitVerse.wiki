@@ -1,0 +1,148 @@
+### (Drafted)
+---
+
+Welcome to the projects page. We encourage candidates to come up with their own project idea.
+
+Join our [Slack Channel](https://circuitverse.org/slack) and stay tuned for updates. 
+
+Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
+
+---
+
+# Project 1 - Platform Improvements
+
+**Technologies:** Rails, javascript
+
+**Duration:** 175 hrs
+
+**Difficulty:** Medium
+
+### Brief Idea: 
+With this project we want to finish up the unfinished work on the Weekly Contest. Additionally LMS & SSO integration is already there. We need to improve that.
+
+The goals for the project are -
+- Finish weekly contest https://github.com/CircuitVerse/CircuitVerse/issues/3316 
+- Improve LMS integration 
+- Improve SSO Integration
+- Do Email verification at the time of user registration.
+
+**Possible Mentors:**
+_TBD_
+
+---
+
+# Project 2 - Enhancing CircuitVerse User Experience
+
+**Technologies:** HTML, CSS, JavaScript, Rails, UX design
+
+**Duration:** 175 hrs
+
+**Difficulty:** Easy
+
+### Brief Idea: 
+Aimed at enhancing CircuitVerse.org website design, the project seeks to create a more intuitive and engaging interface that caters to both beginners and experienced users in the field of digital circuit design.
+
+The goals for the project are -
+- **Migrate to View Components:** CircuitVerse, currently using HTML erb, aims to transition its entire UI to Rails view components. This move facilitates component reuse across the website, promoting code efficiency. Details at https://viewcomponent.org/.
+- **Integrate UI-Based Language Contribution:** To accommodate users unfamiliar with Git and coding, we aim to integrate a solution enabling them to contribute to CircuitVerse's language support. The proposed approach involves implementing a user-friendly interface for adding/modifying language translations, leveraging tools like [Crowdin](https://crowdin.com/). This integration will enhance language support capabilities for CircuitVerse.
+- **UI improvements**
+  * Remove "Recent Circuits on Landing Page" due to decreased relevance caused by a high volume of new circuits per hour.
+  * Introduce a dedicated Testimonials section to showcase valuable end-user feedback and perspectives on the CircuitVerse platform.
+  * Add a section for previous tech conference talks, open source participations, and org. achievements.
+  * Add a section to show the universities’ using CircuitVerse in landing page
+  * Simplify Search Page: Make the user projects search page more user-friendly by simplifying the interface. You can take inspiration from [tinkercad gallery page](https://www.tinkercad.com/things)
+
+**Possible Mentors:**
+_TBD_
+
+---
+
+# Project 3 - CircuitVerse forum revamp
+
+**Technologies:** Rails, HTML, CSS, Javascript
+
+**Duration:** 175 hrs
+
+**Difficulty:** Medium
+
+### Brief Idea:
+This project aims to improve the CircuitVerse forum. Currently, we are using the `simple_discussion` gem to manage the forum. It lacks various important features and requires updating the UI. On the other hand, it doesn’t have support for moderation, so we need to add support for moderating content on forums.
+
+The goals for the project are - 
+- **Introduce Topic Search:** Facilitate end-users in searching topics by keywords, allowing seamless navigation to relevant discussions. This enhancement aims to simplify the process for end-users to find solutions to problems by locating previous discussions on similar topics.
+- **Markdown support:** Currently in the forum message content has support for markdown. Some additional support needs to be added with basic markdown support. 
+  * Ability to embed circuit
+  * Ability to embed video
+  * Ability to tag users
+- **Markdown editor support:** Make message drafting easy for non-technical users by integrating a markdown editor with a user-friendly interface. Check out [trix editor](https://trix-editor.org/) for inspiration.
+- **Moderation tools**
+  * Add support to remove topics from UI (moderators only)
+  * Spam message Removal: Implement a system to filter and delete spam discussion topics created by users, including instances created solely for testing purposes. This ensures a cleaner and more relevant discussion environment.
+  * Add language/profanity filter: Prevent the use of inappropriate language or hate speech by implementing a filter, ensuring a more positive and respectful communication environment (checkout [language_filter](https://rubygems.org/gems/language_filter), [profanity-filter](https://rubygems.org/gems/profanity-filter) gem)
+- **Leaderboard Page:** Add a separate page which will rank users by posts.
+- **Set up Slack Webhook:** Configure a Slack webhook to notify a specific Slack channel whenever a new topic is created in the forum. Utilise the [noticed](https://rubygems.org/gems/noticed/versions/1.6.3?locale=en) gem to streamline the integration and trigger notifications seamlessly.
+
+**Possible Mentors:**
+_TBD_
+
+---
+
+# Project 4 - Simulator Real Time Collaboration
+
+**Technologies:** Javascript, Canvas, Rails
+
+**Duration:** 175 hrs
+
+**Difficulty:** Hard
+
+### Brief Idea:
+Simulator Real Time Collaboration allows multiple users to interact with a simulation environment in real-time. The project aims to provide a seamless experience for users to collaborate on simulation tasks, share resources, and communicate with each other in real-time.The real-time collaboration feature makes it possible for users to work on complex simulations together, resulting in increased efficiency and productivity.
+
+Follow-up features:
+- Create Sessions that people can join. This can just be the collaboration feature that already exists.
+- Display avatar and name of the users currently editing the circuit
+- Collaboration permissions.
+- Use Conflict-Free Replicated DataTypes (there might be existing good CRDTs for graphs that we can use, you can checkout https://github.com/yjs/yjs)
+
+**Possible Mentors:**
+_TBD_
+
+**Note:** A proof of concept is required before proceeding with the project. 
+The main focus of the proof of concept should be on how the simulator operates with this feature, giving more attention to its functionality rather than just real-time communication.
+
+---
+
+# Project 5 - CircuitVerse Practice Section
+
+**Technologies:** HTML, CSS, Javascript, Rails
+
+**Duration:** 175 hrs
+
+**Difficulty:** Hard
+
+### Brief Idea:
+Enhance learning by introducing the CircuitVerse Practice section where students can practise a variety of questions grouped for convenience. Users can attempt questions, design circuits, and have their answers automatically verified by the system. This feature aims to make learning faster and more engaging for students.
+ 
+The goals for the project are - 
+- **Question Bank Management:** Create a Question Bank page where questions will be categorised into several groups. Users can easily browse and practise those. User’s should be able to filter out questions of a specific group as well.
+  * **Circuit Template :** Each question should have a circuit boilerplate. It can contain some input/output probe and a pre-configured testbench.
+  * **Markdown Content:** Add support to add and show questions as markdown text.
+  * **Question Bank Moderator :** Grant a role like question_creator to selected CircuitVerse users, empowering them to add and modify digital logic questions. Only admins can assign this role to some users.
+- **Auto-verify submitted answers:** CircuitVerse simulator already has a testbench feature to verify circuit against a predefined input/output. In practice mode, we can disable testbench so that users can’t access it and we can use it for verification.
+- **Progress Dashboard:** Show a personalised dashboard to each user, which will showcase the user’s submission history and progress. It can be part of the user profile and users can choose to make it public/private.
+
+**Possible Mentors:**
+_TBD_
+
+---
+
+## Your Idea! 
+
+Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
+
+1. A brief description of the idea. 
+1. Wireframes, images, screenshots etc which can illustrate your idea better. 
+1. Who will this project primarily benefit? 
+1. Implementation details -  methodology, algorithm etc 
+
+It is recommended that you discuss your idea with one of the mentors before sending in your proposal. 
