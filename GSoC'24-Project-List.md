@@ -1,4 +1,4 @@
-### (Drafted)
+### (Work in progress)
 ---
 
 Welcome to the projects page. We encourage candidates to come up with their own project idea.
