@@ -121,10 +121,10 @@ The main focus of the proof of concept should be on how the simulator operates w
 **Difficulty:** Hard
 
 ### Brief Idea:
-Enhance learning by introducing the CircuitVerse Practice section where students can practise a variety of questions grouped for convenience. Users can attempt questions, design circuits, and have their answers automatically verified by the system. This feature aims to make learning faster and more engaging for students.
+Enhance learning by introducing the CircuitVerse Practice section where students can practice a variety of questions grouped for convenience. Users can attempt questions, design circuits, and have their answers automatically verified by the system. This feature aims to make learning faster and more engaging for students.
  
 The goals for the project are - 
-- **Question Bank Management:** Create a Question Bank page where questions will be categorised into several groups. Users can easily browse and practise those. User’s should be able to filter out questions of a specific group as well.
+- **Question Bank Management:** Create a Question Bank page where questions will be categorised into several groups. Users can easily browse and practice those. User’s should be able to filter out questions of a specific group as well.
   * **Circuit Template :** Each question should have a circuit boilerplate. It can contain some input/output probe and a pre-configured testbench.
   * **Markdown Content:** Add support to add and show questions as markdown text.
   * **Question Bank Moderator :** Grant a role like question_creator to selected CircuitVerse users, empowering them to add and modify digital logic questions. Only admins can assign this role to some users.
