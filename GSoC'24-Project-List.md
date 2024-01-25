@@ -112,6 +112,11 @@ _TBD_
 **Note:** A proof of concept is required before proceeding with the project. 
 The main focus of the proof of concept should be on how the simulator operates with this feature, giving more attention to its functionality rather than just real-time communication.
 
+### Learning path
+
+* [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
+* [CircuitVerse Simulator Codebase Overview](https://docs.google.com/presentation/d/1u9gbeJ_OOtVxRAIlhbq0DwmlVWfvX2Xf4vfXdSFbBMo/edit#slide=id.g11a6f569168_0_47)
+
 ---
 
 # Project 5 - CircuitVerse Practice Section
@@ -139,6 +144,7 @@ _TBD_
 ### Learning path
 
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
+* [CircuitVerse Simulator Codebase Overview](https://docs.google.com/presentation/d/1u9gbeJ_OOtVxRAIlhbq0DwmlVWfvX2Xf4vfXdSFbBMo/edit#slide=id.g11a6f569168_0_47)
 * [Testbench engine function that can be used to run tests](https://github.com/CircuitVerse/CircuitVerse/blob/master/simulator/src/testbench.js#L395)
 
 ---
