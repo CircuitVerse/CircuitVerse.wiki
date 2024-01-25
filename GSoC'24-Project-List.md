@@ -134,6 +134,11 @@ The goals for the project are -
 **Possible Mentors:**
 _TBD_
 
+### Learning path
+
+* [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
+* [Testbench engine function that can be used to run tests](https://github.com/CircuitVerse/CircuitVerse/blob/master/simulator/src/testbench.js#L395)
+
 ---
 
 ## Your Idea! 
