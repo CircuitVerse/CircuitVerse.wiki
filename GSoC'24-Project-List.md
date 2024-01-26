@@ -24,7 +24,7 @@ The goals for the project are -
 - Finish weekly contest https://github.com/CircuitVerse/CircuitVerse/issues/3316 
 - Improve LMS integration 
 - Improve SSO Integration
-  - Support SAML based login via Okta, Azure AD etc
+  - Support SAML based login via Keycloak, Okta, Azure AD etc
   - Support OIDC based SSO
 - Do Email verification at the time of user registration.
 - Logs maintenance
