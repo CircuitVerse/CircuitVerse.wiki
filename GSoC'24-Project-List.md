@@ -59,7 +59,7 @@ _TBD_
 
 ---
 
-# Project 3 - CircuitVerse Rorum Revamp
+# Project 3 - CircuitVerse Forum Revamp
 
 **Technologies:** Rails, HTML, CSS, Javascript
 
