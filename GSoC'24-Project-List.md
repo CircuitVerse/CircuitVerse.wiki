@@ -27,6 +27,8 @@ The goals for the project are -
   - Support SAML based login via Okta, Azure AD etc
   - Support OIDC based SSO
 - Do Email verification at the time of user registration.
+- Logs maintenance
+  - Need a way to maintain a logs for each PR's merge. Possibly saves logs in markdown which can be shown in `About us` section in platform.
 
 **Possible Mentors:**
 _TBD_
