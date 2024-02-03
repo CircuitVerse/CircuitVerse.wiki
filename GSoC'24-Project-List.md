@@ -60,7 +60,7 @@ The goals for the project are -
   * Ability to embed circuit
   * Ability to embed video
   * Ability to tag users
-- **Markdown editor support:** Make message drafting easy for non-technical users by integrating a markdown editor with a user-friendly interface. Check out [trix editor](https://trix-editor.org/) for inspiration.
+- **Markdown editor support:** Make message drafting easy for non-technical users by integrating a markdown editor with a user-friendly interface. Check out [SimpleMDE Markdown Editor](https://simplemde.com/) for inspiration.
 - **Moderation tools**
   * Add support to remove topics from UI (moderators only)
   * Spam message Removal: Implement a system to filter and delete spam discussion topics created by users, including instances created solely for testing purposes. This ensures a cleaner and more relevant discussion environment.
