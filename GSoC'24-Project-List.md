@@ -31,7 +31,7 @@ The goals for the project are -
   - Need a way to maintain a logs for each PR's merge. Possibly saves logs in markdown which can be shown in `About us` section in platform.
 
 **Possible Mentors:**
-_TBD_
+[Vedant Jain](https://github.com/vedant-jain03)
 
 ---
 
