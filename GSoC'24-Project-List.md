@@ -21,7 +21,6 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 Aimed at enhancing CircuitVerse.org website design, the project seeks to create a more intuitive and engaging interface that caters to both beginners and experienced users in the field of digital circuit design.
 
 The goals for the project are -
-- **Migrate to View Components:** CircuitVerse, currently using HTML erb, aims to transition its entire UI to Rails view components. This move facilitates component reuse across the website, promoting code efficiency. Details at https://viewcomponent.org/.
 - **Integrate UI-Based Language Contribution:** To accommodate users unfamiliar with Git and coding, we aim to integrate a solution enabling them to contribute to CircuitVerse's language support. The proposed approach involves implementing a user-friendly interface for adding/modifying language translations, leveraging tools like [Crowdin](https://crowdin.com/). This integration will enhance language support capabilities for CircuitVerse.
 - **UI improvements**
   * Remove "Recent Circuits on Landing Page" due to decreased relevance caused by a high volume of new circuits per hour.
@@ -35,6 +34,7 @@ The goals for the project are -
   - Support SAML based login via Keycloak, Okta, Azure AD etc
   - Support OIDC based SSO
 - Do Email verification at the time of user registration.
+- **Migrate to View Components:** CircuitVerse, currently using HTML erb, aims to transition its entire UI to Rails view components. This move facilitates component reuse across the website, promoting code efficiency. We can create smaller components like button, modal, cards etc. Details at https://viewcomponent.org/. 
 - Logs maintenance
   - Need a way to maintain a logs for each PR's merge. Possibly saves logs in markdown which can be shown in `About us` section in platform.
 
