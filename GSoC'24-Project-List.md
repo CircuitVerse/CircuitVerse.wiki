@@ -9,39 +9,13 @@ Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQ
 
 ---
 
-# Project 1 - Platform Improvements
-
-**Technologies:** Rails, javascript
-
-**Duration:** 175 hrs
-
-**Difficulty:** Medium
-
-### Brief Idea: 
-With this project we want to finish up the unfinished work on the Weekly Contest. Additionally LMS & SSO integration is already there. We need to improve that.
-
-The goals for the project are -
-- Finish weekly contest https://github.com/CircuitVerse/CircuitVerse/issues/3316 
-- Improve LMS integration 
-- Improve SSO Integration
-  - Support SAML based login via Keycloak, Okta, Azure AD etc
-  - Support OIDC based SSO
-- Do Email verification at the time of user registration.
-- Logs maintenance
-  - Need a way to maintain a logs for each PR's merge. Possibly saves logs in markdown which can be shown in `About us` section in platform.
-
-**Possible Mentors:**
-[Vedant Jain](https://github.com/vedant-jain03)
-
----
-
-# Project 2 - Enhancing CircuitVerse User Experience
+# Project 1 - Enhancing CircuitVerse User Experience
 
 **Technologies:** HTML, CSS, JavaScript, Rails, UX design
 
 **Duration:** 175 hrs
 
-**Difficulty:** Easy
+**Difficulty:** Medium
 
 ### Brief Idea: 
 Aimed at enhancing CircuitVerse.org website design, the project seeks to create a more intuitive and engaging interface that caters to both beginners and experienced users in the field of digital circuit design.
@@ -55,13 +29,21 @@ The goals for the project are -
   * Add a section for previous tech conference talks, open source participations, and org. achievements.
   * Add a section to show the universities’ using CircuitVerse in landing page
   * Simplify Search Page: Make the user projects search page more user-friendly by simplifying the interface. You can take inspiration from [tinkercad gallery page](https://www.tinkercad.com/things)
+- Finish weekly contest https://github.com/CircuitVerse/CircuitVerse/issues/3316 
+- Improve LMS integration 
+- Improve SSO Integration
+  - Support SAML based login via Keycloak, Okta, Azure AD etc
+  - Support OIDC based SSO
+- Do Email verification at the time of user registration.
+- Logs maintenance
+  - Need a way to maintain a logs for each PR's merge. Possibly saves logs in markdown which can be shown in `About us` section in platform.
 
 **Possible Mentors:**
-_TBD_
+[Vedant Jain](https://github.com/vedant-jain03), [Arnab Das](https://github.com/Arnabdaz)
 
 ---
 
-# Project 3 - CircuitVerse Forum Revamp
+# Project 2 - CircuitVerse Forum Revamp
 
 **Technologies:** Rails, HTML, CSS, Javascript
 
@@ -87,11 +69,11 @@ The goals for the project are -
 - **Set up Slack Webhook:** Configure a Slack webhook to notify a specific Slack channel whenever a new topic is created in the forum. Utilise the [noticed](https://rubygems.org/gems/noticed/versions/1.6.3?locale=en) gem to streamline the integration and trigger notifications seamlessly.
 
 **Possible Mentors:**
-_TBD_
+[Aboobacker MK](https://github.com/tachyons), [Tanmoy Sarkar](https://github.com/tanmoysrt)
 
 ---
 
-# Project 4 - Simulator Real Time Collaboration
+# Project 3 - Simulator Real Time Collaboration
 
 **Technologies:** Javascript, Canvas, Rails
 
@@ -109,7 +91,7 @@ Follow-up features:
 - Use Conflict-Free Replicated DataTypes (there might be existing good CRDTs for graphs that we can use, you can checkout https://github.com/yjs/yjs)
 
 **Possible Mentors:**
-_TBD_
+[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Arnab Das](https://github.com/Arnabdaz)
 
 **Note:** A proof of concept is required before proceeding with the project. 
 The main focus of the proof of concept should be on how the simulator operates with this feature, giving more attention to its functionality rather than just real-time communication.
@@ -121,7 +103,7 @@ The main focus of the proof of concept should be on how the simulator operates w
 
 ---
 
-# Project 5 - CircuitVerse Practice Section
+# Project 4 - CircuitVerse Practice Section
 
 **Technologies:** HTML, CSS, Javascript, Rails
 
@@ -141,7 +123,7 @@ The goals for the project are -
 - **Progress Dashboard:** Show a personalised dashboard to each user, which will showcase the user’s submission history and progress. It can be part of the user profile and users can choose to make it public/private.
 
 **Possible Mentors:**
-_TBD_
+[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt)
 
 ### Learning path
 
