@@ -156,6 +156,37 @@ The goals for the project are:
 
 ---
 
+# Project 6 - Development of Vue Simulator
+
+**Skills Required:** Vue.js, JavaScript, TypeScript, CircuitVerse Simulator Architecture
+
+**Duration:** 175 Hours
+
+**Difficulty:** Medium
+
+### Brief Explanation
+This project focuses on completing the development of the [Vue.js-based CircuitVerse simulator](https://github.com/CircuitVerse/cv-fronted-vue). The development of the Vue simulator started back two years ago with the objective of decoupling the simulator from the [main codebase](https://github.com/CircuitVerse/CircuitVerse) & simplifying the simulator codebase while moving toward newer technologies. With these goals in mind the project this years aims toward finishing up the development of the simulator for production deployment & replace the current simulator by the end of the project.
+
+Main Goals of the project:
+* Identify and fix all existing bugs & Complete the implementation of any remaining simulator components.
+* Design and implement a better UI/UX for the mobile version, improving upon the existing simulator's mobile interface. Ensure full functionality and responsive design for an optimal mobile experience.
+* Finish-up the transition to TypeScript for improved type safety and developer experience, while Eliminate jQuery dependencies, transferring all DOM manipulations to Vue components utilizing Vue's reactive system.
+* Develop a comprehensive test suite like the existing simulator tests, covering unit, integration, and end-to-end tests for the Vue simulator.
+* Move the CSS styles component-scoped styles from global CSS files & Finish refactoring the codebase.
+* Integrate last year's stability improvements to enhance simulator engine reliability & Address any performance issues and optimize for efficient simulation.
+* Merge updates and bug fixes from the main CircuitVerse repository since the decoupling of the vue simulator.
+
+Additional goals:
+* Explore and propose additional improvements to enhance the simulator's functionality, user experience, and stability.
+
+---
+
+**Note:** Throughout the development process, make sure to maintain the simulator's ability to run in a decoupled manner from the main CircuitVerse repository. This ensures flexibility in deployment and integration, facilitating its use as a standalone application or within different environments. Additionally, as there are plans to develop a desktop application, so propose your ideas adhering to the best practices & keeping these points in mind.
+
+**Possible Mentors:** [Arnab Das](https://github.com/Arnabdaz), TBA
+
+---
+
 ## Your Idea! 
 
 Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
