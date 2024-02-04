@@ -91,7 +91,7 @@ Follow-up features:
 - Use Conflict-Free Replicated DataTypes (there might be existing good CRDTs for graphs that we can use, you can checkout https://github.com/yjs/yjs)
 
 **Possible Mentors:**
-[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Arnab Das](https://github.com/Arnabdaz)
+[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Arnab Das](https://github.com/Arnabdaz), [Smriti Garg](https://github.com/smritigarg)
 
 **Note:** A proof of concept is required before proceeding with the project. 
 The main focus of the proof of concept should be on how the simulator operates with this feature, giving more attention to its functionality rather than just real-time communication.
@@ -123,7 +123,7 @@ The goals for the project are -
 - **Progress Dashboard:** Show a personalised dashboard to each user, which will showcase the user’s submission history and progress. It can be part of the user profile and users can choose to make it public/private.
 
 **Possible Mentors:**
-[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt)
+[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt), [Smriti Garg](https://github.com/smritigarg)
 
 ### Learning path
 
