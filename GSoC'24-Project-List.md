@@ -165,7 +165,7 @@ The goals for the project are:
 **Difficulty:** Medium
 
 ### Brief Explanation
-This project focuses on completing the development of the [Vue.js-based CircuitVerse simulator](https://github.com/CircuitVerse/cv-fronted-vue). The development of the Vue simulator started back two years ago with the objective of decoupling the simulator from the [main codebase](https://github.com/CircuitVerse/CircuitVerse) & simplifying the simulator codebase while moving toward newer technologies. With these goals in mind the project this years aims toward finishing up the development of the simulator for production deployment & replace the current simulator by the end of the project.
+This project focuses on completing the development of the [Vue.js-based CircuitVerse simulator](https://github.com/CircuitVerse/cv-frontend-vue). The development of the Vue simulator started back two years ago with the objective of decoupling the simulator from the [main codebase](https://github.com/CircuitVerse/CircuitVerse) & simplifying the simulator codebase while moving toward newer technologies. With these goals in mind the project this years aims toward finishing up the development of the simulator for production deployment & replace the current simulator by the end of the project.
 
 Main Goals of the project:
 * Identify and fix all existing bugs & Complete the implementation of any remaining simulator components.
