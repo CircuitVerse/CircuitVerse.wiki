@@ -132,6 +132,29 @@ The goals for the project are -
 * [Testbench engine function that can be used to run tests](https://github.com/CircuitVerse/CircuitVerse/blob/master/simulator/src/testbench.js#L395)
 
 ---
+# Project 5 - Simulator Version Control
+
+**Skills:** Javascript, Circuitverse simulator
+
+**Duration:** 175 Hours
+
+**Difficulty:** Hard
+
+### Brief Explanation: 
+The simulator code keeps changing as we fix bugs or add new features. So far we have been limited with respect to changing the simulator code to keep it backward compatible with circuits that have already been made on the simulator. With this project, we aim to develop a version control system so that the newer versions may not be backward compatible with circuits made on older simulator version.
+
+The core idea is that if a circuit was made on some version of the simulator, then it should keep working on that version of the simulator. The circuit's version number (version of simulator that the circuit was made on) is stored along with circuit data and the simulator automatically sets itself to that version while loading the circuit. Any new circuit should be made on the latest simulator version.
+
+The goals for the project are:
+* Decouple simulator from the backend (Possibly make it so that simulator can run on its own without needing the backend): Efforts to do this have already been made [here](https://github.com/CircuitVerse/cv-frontend-vue).
+* Provide an option to switch between simulator versions
+* Include simulator version in circuit data and choose compatible versions when loading the circuit
+
+**Possible Mentors:** TBA
+
+* [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
+
+---
 
 ## Your Idea! 
 
