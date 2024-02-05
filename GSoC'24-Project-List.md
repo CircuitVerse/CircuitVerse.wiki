@@ -28,7 +28,9 @@ The goals for the project are -
   * Add a section for previous tech conference talks, open source participations, and org. achievements.
   * Add a section to show the universities’ using CircuitVerse in landing page
   * Simplify Search Page: Make the user projects search page more user-friendly by simplifying the interface. You can take inspiration from [tinkercad gallery page](https://www.tinkercad.com/things)
-- Finish weekly contest https://github.com/CircuitVerse/CircuitVerse/issues/3316 
+- Finish weekly contest ([PR reference](https://github.com/CircuitVerse/CircuitVerse/pull/3721))
+  - Need to make it release with latest master.
+  - Extend the scope(open for ideas).
 - Improve LMS integration 
 - Improve SSO Integration
   - Support SAML based login via Keycloak, Okta, Azure AD etc
