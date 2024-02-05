@@ -125,7 +125,7 @@ The goals for the project are -
 - **Progress Dashboard:** Show a personalised dashboard to each user, which will showcase the user’s submission history and progress. It can be part of the user profile and users can choose to make it public/private.
 
 **Possible Mentors:**
-[Vedant Jain](https://github.com/vedant-jain03), [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt), [Smriti Garg](https://github.com/smritigarg)
+[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt), [Smriti Garg](https://github.com/smritigarg), [Vedant Jain](https://github.com/vedant-jain03)
 
 ### Learning path
 
