@@ -123,7 +123,7 @@ The goals for the project are -
 - **Progress Dashboard:** Show a personalised dashboard to each user, which will showcase the user’s submission history and progress. It can be part of the user profile and users can choose to make it public/private.
 
 **Possible Mentors:**
-[Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt), [Smriti Garg](https://github.com/smritigarg)
+[Vedant Jain](https://github.com/vedant-jain03), [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Tanmoy Sarkar](https://github.com/tanmoysrt), [Smriti Garg](https://github.com/smritigarg)
 
 ### Learning path
 
@@ -183,7 +183,7 @@ Additional goals:
 
 **Note:** Throughout the development process, make sure to maintain the simulator's ability to run in a decoupled manner from the main CircuitVerse repository. This ensures flexibility in deployment and integration, facilitating its use as a standalone application or within different environments. Additionally, as there are plans to develop a desktop application, so propose your ideas adhering to the best practices & keeping these points in mind.
 
-**Possible Mentors:** [Arnab Das](https://github.com/Arnabdaz), TBA
+**Possible Mentors:** [Arnab Das](https://github.com/Arnabdaz), [Vedant Jain](https://github.com/vedant-jain03)
 
 ---
 
