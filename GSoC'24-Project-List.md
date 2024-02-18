@@ -152,7 +152,8 @@ The goals for the project are:
 * Provide an option to switch between simulator versions
 * Include simulator version in circuit data and choose compatible versions when loading the circuit
 
-**Possible Mentors:** [Aboobacker MK](https://github.com/tachyons)
+**Possible Mentors:** [Aboobacker MK](https://github.com/tachyons), [Prerna Sharma](https://github.com/Prerna-0202/)
+
 
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
 
