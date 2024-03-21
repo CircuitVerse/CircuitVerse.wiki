@@ -1,6 +1,3 @@
-### (Work in progress)
----
-
 Welcome to the projects page. We encourage candidates to come up with their own project idea.
 
 Join our [Slack Channel](https://circuitverse.org/slack) and stay tuned for updates. 
@@ -154,7 +151,9 @@ The goals for the project are:
 
 **Possible Mentors:** [Aboobacker MK](https://github.com/tachyons), [Prerna Sharma](https://github.com/Prerna-0202/)
 
+**Implementation guide:** https://docs.google.com/document/d/1ZFjod71ShSe4qDrUzkhO8F-2EG9h2H5MXYSg8yfGXFE/view
 
+### Learning path
 * [How CircuitVerse Simulator works](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview)
 
 ---
