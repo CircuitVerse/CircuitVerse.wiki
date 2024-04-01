@@ -149,7 +149,7 @@ The goals for the project are:
 * Provide an option to switch between simulator versions
 * Include simulator version in circuit data and choose compatible versions when loading the circuit
 
-**Possible Mentors:** [Aboobacker MK](https://github.com/tachyons), [Prerna Sharma](https://github.com/Prerna-0202/)
+**Possible Mentors:** [Aboobacker MK](https://github.com/tachyons), [Prerna Sharma](https://github.com/Prerna-0202/), [Josh Varga](https://github.com/JoshVarga)
 
 **Implementation guide:** https://docs.google.com/document/d/1ZFjod71ShSe4qDrUzkhO8F-2EG9h2H5MXYSg8yfGXFE/view
 
