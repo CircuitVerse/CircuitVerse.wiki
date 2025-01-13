@@ -9,9 +9,6 @@
   - [[How Data is loaded in Simulator?]]
   - [[How the Simulator Works]]
   - [[What is layout mode and it's implementation.]]
-- Development
-  - [[Development on Gitpod]]
-  - [[Pull Requests using Gitpod]]
 - Internationalization (I18n)
   - [[Internationalization (I18n)]]
   - [[I18n Localization Rules (Rails)]]
