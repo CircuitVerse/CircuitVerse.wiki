@@ -101,7 +101,7 @@ Improve the classroom and assignment management features of CircuitVerse.
 
 ## Project 5: Simulator Stability
 **Duration:** 175 hours  
-**Difficulty:** Medium  
+**Difficulty:** Hard 
 **Technologies:** JavaScript, Canvas
 
 Focus on improving the core simulator functionality and stability.
@@ -126,7 +126,7 @@ Focus on improving the core simulator functionality and stability.
 
 ## Project 6: Open Hardware Component Library
 **Duration:** 90 hours  
-**Difficulty:** Small  
+**Difficulty:** Hard
 **Technologies:** JavaScript, Rails
 
 ### Key Objectives
@@ -137,7 +137,7 @@ Focus on improving the core simulator functionality and stability.
 
 ## Project 7: Mobile App Development
 **Duration:** 175 hours  
-**Difficulty:** Medium  
+**Difficulty:** Easy
 **Technologies:** Dart, JavaScript
 
 ### Key Objectives
