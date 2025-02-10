@@ -133,7 +133,8 @@ Focus on improving the core simulator functionality and stability.
 #### Possible mentors: [Vedant Jain](https://github.com/vedant-jain03)
 
 ## Project 6: Open Hardware Component Library
-**Duration:** 90 hours  
+**Duration:** 90 hours 
+ 
 **Difficulty:** Hard
 
 **Technologies:** JavaScript, Rails
@@ -146,6 +147,7 @@ Focus on improving the core simulator functionality and stability.
 
 ## Project 7: Mobile App Development
 **Duration:** 90 hours
+
 **Difficulty:** Easy
 
 **Technologies:** Dart, JavaScript
