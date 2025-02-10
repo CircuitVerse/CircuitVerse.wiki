@@ -54,6 +54,9 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Implement end-to-end, integration, and unit tests
    - Ensure cross-platform compatibility
 
+
+#### Possible Mentors [Aryann Dwivedi](https://github.com/aryanndwi123)
+
 ## Project 3: Platform Evolution
 **Duration:** 175 hours  
 **Difficulty:** Easy  
