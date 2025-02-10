@@ -1,4 +1,4 @@
-# CircuitVerse GSoC 2025 Project Ideas
+# CircuitVerse GSoC 2025 Project Ideas [WIP]
 
 Welcome to the CircuitVerse Google Summer of Code projects page! We encourage candidates to propose their own project ideas as well.
 
