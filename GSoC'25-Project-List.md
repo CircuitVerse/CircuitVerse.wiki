@@ -96,12 +96,12 @@ Improve the classroom and assignment management features of CircuitVerse.
 ### Key Objectives
 1. Classroom Management
    - Implement multi-level classroom structure
-   - Enable student subgroups and collaboration
+   - Allow students to form subgroups for collaborative learning and projects.
    - Create assignment management for individuals and groups
 
 2. Assignment Features
-   - Add pre-built circuit submissions
-   - Integrate practice session auto-verification
+   - Add an option for pre-built circuit submissions with testcases 
+   - Integrate practice session (auto-verification)
    - Improve assignment submission workflow
    - Enhance Canvas LMS integration
 
