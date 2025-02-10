@@ -72,8 +72,7 @@ Focus on improving user experience and modernizing the platform's technical arch
    - Implement StimulusJS and Hotwire
    - Enhance responsive design
 
-#### Possible Mentors
-[Aman Asrani](https://github.com/Asrani-Aman)
+#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman)
 
 ## Project 4: Assignment Suite Enhancement
 **Duration:** 175 hours  
@@ -94,8 +93,7 @@ Improve the classroom and assignment management features of CircuitVerse.
    - Improve assignment submission workflow
    - Enhance Canvas LMS integration
 
-#### Possible Mentors
-[Aman Asrani](https://github.com/Asrani-Aman)
+#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman)
 
 ## Project 5: Simulator Stability
 **Duration:** 175 hours  
