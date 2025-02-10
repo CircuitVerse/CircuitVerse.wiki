@@ -61,8 +61,6 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
 
 Focus on improving user experience and modernizing the platform's technical architecture.
 
-#### Possible Mentors [Smriti Garg](https://github.com/smritigarg)
-
 ### Key Objectives
 1. UI/UX Improvements
    - Implement dark mode
@@ -130,6 +128,8 @@ Focus on improving the core simulator functionality and stability.
 ### Key Objectives
 - Expand digital component library (shift registers, sensors, counters, etc.)
 - Enable serial device connectivity for hardware integration
+
+#### Possible Mentors [Smriti Garg](https://github.com/smritigarg)
 
 ## Project 7: Mobile App Development
 **Duration:** 175 hours  
