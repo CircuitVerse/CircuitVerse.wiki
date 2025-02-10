@@ -29,7 +29,7 @@ This project focuses on improving CircuitVerse's core platform functionality thr
    - Create user-friendly interface for language support contributions
    - Automate weekly contest creation with leaderboard implementation
 
-Possible Mentors: [Vaibhav Upreti](https://github.com/VaibhavUpreti)
+Possible Mentors: [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg)
 
 ## Project 2: VueJS & TypeScript Migration
 **Duration:** 175 hours  
@@ -60,6 +60,8 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
 **Technologies:** HTML, CSS, JavaScript, Figma, Ruby on Rails
 
 Focus on improving user experience and modernizing the platform's technical architecture.
+
+#### Possible Mentors [Smriti Garg](https://github.com/smritigarg)
 
 ### Key Objectives
 1. UI/UX Improvements
