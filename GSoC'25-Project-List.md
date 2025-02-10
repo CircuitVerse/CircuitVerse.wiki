@@ -29,6 +29,8 @@ This project focuses on improving CircuitVerse's core platform functionality thr
    - Create user-friendly interface for language support contributions
    - Automate weekly contest creation with leaderboard implementation
 
+Possible Mentors: [Vaibhav Upreti](https://github.com/VaibhavUpreti)
+
 ## Project 2: VueJS & TypeScript Migration
 **Duration:** 175 hours  
 **Difficulty:** Medium  
