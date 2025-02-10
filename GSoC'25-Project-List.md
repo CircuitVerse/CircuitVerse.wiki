@@ -136,7 +136,7 @@ Focus on improving the core simulator functionality and stability.
 #### Possible Mentors [Smriti Garg](https://github.com/smritigarg)
 
 ## Project 7: Mobile App Development
-**Duration:** 175 hours  
+**Duration:** 90 hours  
 **Difficulty:** Easy
 **Technologies:** Dart, JavaScript
 
