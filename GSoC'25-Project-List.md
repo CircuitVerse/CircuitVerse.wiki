@@ -117,8 +117,12 @@ Focus on improving the core simulator functionality and stability.
 ### Key Objectives
 
 1. Verilog Integration
-   - Improve UI/UX for Verilog module
-   - Fix input/output pin visibility
+   -  Improve the user interface and experience for the Verilog module, making it more intuitive and user-friendly.
+   - Ensure that when a user generates a circuit using the Verilog module, they can:
+        - View all components of the generated circuit.
+        - Edit the circuit as needed.
+        - Test inputs and outputs seamlessly.
+
    - Add comprehensive documentation
 
 2. General Enhancements
