@@ -76,7 +76,7 @@ Focus on improving user experience and modernizing the platform's technical arch
    - Implement StimulusJS and Hotwire
    - Enhance responsive design
 
-#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Siddharth Asthana](https://github.com/edith007) [Yashika Jotwani] (https://github.com/yashikajotwani12)
+#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Siddharth Asthana](https://github.com/edith007) [Yashika Jotwani](https://github.com/yashikajotwani12)
 
 ## Project 4: Assignment Suite Enhancement
 **Duration:** 175 hours  
@@ -97,7 +97,7 @@ Improve the classroom and assignment management features of CircuitVerse.
    - Improve assignment submission workflow
    - Enhance Canvas LMS integration
 
-#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Siddharth Asthana](https://github.com/edith007) [Yashika Jotwani] (https://github.com/yashikajotwani12)
+#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Siddharth Asthana](https://github.com/edith007) [Yashika Jotwani](https://github.com/yashikajotwani12)
 
 ## Project 5: Simulator Stability
 **Duration:** 175 hours  
