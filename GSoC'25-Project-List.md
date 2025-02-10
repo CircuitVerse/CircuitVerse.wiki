@@ -44,7 +44,7 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Remove remaining jQuery and convert the logic into vue reactive
 
 2. Component Fixes
-   - Resolve Verilog module import issues
+   - Fix Verilog module issues
    - Fix layout element rendering problems
    - Create native desktop application using Tauri
 
@@ -53,8 +53,16 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Implement end-to-end, integration, and unit tests
    - Ensure cross-platform compatibility
 
+4. Sync the simulator changes from [CircuitVerse main repo](https://github.com/CircuitVerse/CircuitVerse) to vue simulator repo
 
-#### Possible Mentors [Vedant Jain](https://github.com/vedant-jain03) [Aryann Dwivedi](https://github.com/aryanndwi123) [Siddhant-K-code](https://github.com/Siddhant-K-code)
+5. Find existing bugs and fix them (verify the bugs with [CircuitVerse legacy simulator](https://circuitverse.org/simulator))
+
+6. TestBench Improvements
+   - Enhance user experience
+   - Extend support to all output components
+   - Implement robust error handling
+
+#### Possible Mentors [Vedant Jain](https://github.com/vedant-jain03) [Aryann Dwivedi](https://github.com/aryanndwi123) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Niladri Adhikary](https://github.com/niladrix719)
 
 ## Project 3: Platform Evolution
 **Duration:** 175 hours  
@@ -107,17 +115,13 @@ Improve the classroom and assignment management features of CircuitVerse.
 Focus on improving the core simulator functionality and stability.
 
 ### Key Objectives
-1. TestBench Improvements
-   - Enhance user experience
-   - Extend support to all output components
-   - Implement robust error handling
 
-2. Verilog Integration
+1. Verilog Integration
    - Improve UI/UX for Verilog module
    - Fix input/output pin visibility
    - Add comprehensive documentation
 
-3. General Enhancements
+2. General Enhancements
    - Implement play/pause functionality
    - Add full-screen view for Boolean Logic Table
    - Integrate Sentry for crash tracking
