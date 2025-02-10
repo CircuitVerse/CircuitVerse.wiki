@@ -135,6 +135,7 @@ Focus on improving the core simulator functionality and stability.
 ## Project 6: Open Hardware Component Library
 **Duration:** 90 hours  
 **Difficulty:** Hard
+
 **Technologies:** JavaScript, Rails
 
 ### Key Objectives
@@ -146,6 +147,7 @@ Focus on improving the core simulator functionality and stability.
 ## Project 7: Mobile App Development
 **Duration:** 90 hours
 **Difficulty:** Easy
+
 **Technologies:** Dart, JavaScript
 
 ### Key Objectives
