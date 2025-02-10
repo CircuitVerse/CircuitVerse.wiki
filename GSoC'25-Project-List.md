@@ -40,9 +40,8 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
 
 ### Key Objectives
 1. Technical Migration
-   - Integrate Vue.js simulator with Rails backend
-   - Convert JavaScript codebase to TypeScript
-   - Remove jQuery dependencies
+   - Convert remaining JavaScript codebase to TypeScript
+   - Remove remaining jQuery and convert the logic into vue reactive
 
 2. Component Fixes
    - Resolve Verilog module import issues
