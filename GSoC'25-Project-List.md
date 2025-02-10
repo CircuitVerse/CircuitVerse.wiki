@@ -1,3 +1,8 @@
+Welcome to the projects page. We encourage candidates to come up with their own project idea.
+
+Join our [Slack Channel](https://circuitverse.org/slack) and stay tuned for updates. 
+
+Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
 
 
 # Idea List
@@ -5,7 +10,7 @@
 Projects discussion link:  
 [https://github.com/orgs/CircuitVerse/discussions/5388](https://github.com/orgs/CircuitVerse/discussions/5388)
 
-**1\. Simplifying Circuit Management and increasing performance**   
+## 1. Simplifying Circuit Management and increasing performance
 **Technologies:** Ruby on Rails, Javascript  
 **Duration: 175 hrs**  
 **Difficulty:** Medium 
@@ -162,4 +167,18 @@ The goals for the project are \-
 * Need the ios app too
 
 Possible Mentors: 
+
+
+---
+
+## Your Idea! 
+
+Have an innovative feature or improvement in mind and want to implement it? We welcome your ideas for CircuitVerse. Your proposal will need to have the following details 
+
+1. A brief description of the idea. 
+1. Wireframes, images, screenshots etc which can illustrate your idea better. 
+1. Who will this project primarily benefit? 
+1. Implementation details -  methodology, algorithm etc 
+
+It is recommended that you discuss your idea with one of the mentors before sending in your proposal. 
 
