@@ -29,7 +29,7 @@ This project focuses on improving CircuitVerse's core platform functionality thr
    - Create user-friendly interface for language support contributions
    - Automate weekly contest creation with leaderboard implementation
 
-Possible Mentors: [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg) [Siddhant-K-code](https://github.com/Siddhant-K-code)
+Possible Mentors: [Vedant Jain](https://github.com/vedant-jain03) [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ## Project 2: VueJS & TypeScript Migration
 **Duration:** 175 hours  
@@ -54,7 +54,7 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Ensure cross-platform compatibility
 
 
-#### Possible Mentors [Aryann Dwivedi](https://github.com/aryanndwi123) [Siddhant-K-code](https://github.com/Siddhant-K-code)
+#### Possible Mentors [Vedant Jain](https://github.com/vedant-jain03) [Aryann Dwivedi](https://github.com/aryanndwi123) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ## Project 3: Platform Evolution
 **Duration:** 175 hours  
@@ -121,6 +121,8 @@ Focus on improving the core simulator functionality and stability.
    - Implement play/pause functionality
    - Add full-screen view for Boolean Logic Table
    - Integrate Sentry for crash tracking
+
+#### Possible mentors: [Vedant Jain](https://github.com/vedant-jain03)
 
 ## Project 6: Open Hardware Component Library
 **Duration:** 90 hours  
