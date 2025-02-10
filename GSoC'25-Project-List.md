@@ -40,13 +40,13 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
 
 ### Key Objectives
 1. Technical Migration
-   - Convert remaining JavaScript codebase to TypeScript
-   - Remove remaining jQuery and convert the logic into vue reactive
+   - Convert the remaining JavaScript codebase to TypeScript
+   - Remove the remaining jQuery and refactor the logic using Vue's reactivity system
 
 2. Component Fixes
    - Fix Verilog module issues
    - Fix layout element rendering problems
-   - Create native desktop application using Tauri
+   - Create desktop application using Tauri
 
 3. Testing Implementation
    - Develop comprehensive test suite using Vitest
