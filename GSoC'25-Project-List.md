@@ -29,7 +29,7 @@ This project focuses on improving CircuitVerse's core platform functionality thr
    - Create user-friendly interface for language support contributions
    - Automate weekly contest creation with leaderboard implementation
 
-Possible Mentors: [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg)
+Possible Mentors: [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ## Project 2: VueJS & TypeScript Migration
 **Duration:** 175 hours  
@@ -55,7 +55,7 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Ensure cross-platform compatibility
 
 
-#### Possible Mentors [Aryann Dwivedi](https://github.com/aryanndwi123)
+#### Possible Mentors [Aryann Dwivedi](https://github.com/aryanndwi123) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ## Project 3: Platform Evolution
 **Duration:** 175 hours  
@@ -77,7 +77,7 @@ Focus on improving user experience and modernizing the platform's technical arch
    - Implement StimulusJS and Hotwire
    - Enhance responsive design
 
-#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman)
+#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ## Project 4: Assignment Suite Enhancement
 **Duration:** 175 hours  
@@ -98,7 +98,7 @@ Improve the classroom and assignment management features of CircuitVerse.
    - Improve assignment submission workflow
    - Enhance Canvas LMS integration
 
-#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman)
+#### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ## Project 5: Simulator Stability
 **Duration:** 175 hours  
