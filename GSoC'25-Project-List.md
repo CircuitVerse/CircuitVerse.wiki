@@ -157,9 +157,9 @@ Focus on improving the core simulator functionality and stability.
 **Technologies:** Dart, JavaScript
 
 ### Key Objectives
-- Rebuild and fix existing Android app
-- Improve mobile UI/UX
-- Develop iOS version
+- Make the app compatiable with latest version of flutter
+- Implement circuit embedding on mobile app
+
 
 ## Propose Your Own Idea
 We welcome innovative ideas! Your proposal should include:
