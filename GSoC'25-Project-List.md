@@ -17,19 +17,27 @@ This project focuses on improving CircuitVerse's core platform functionality thr
 ### Key Objectives
 1. Organization Improvements
    - Implement folder structure for subcircuits
-   - Create "My Circuits" section in circuit elements panel with drag-and-drop functionality
-   - Enable circuit importing via CircuitVerse shareable links
+   - Create circuits with group visibility, ie the circuit should not be public, but accessible to all the group members
+   - ~~Create "My Circuits" section in circuit elements panel with drag-and-drop functionality~~
+   - ~~Enable circuit importing via CircuitVerse shareable links~~
 
 2. Performance Enhancements
-   - Implement web workers for improved performance on large circuits
+   - ~~Implement web workers for improved performance on large circuits~~
    - Optimize Rails N+1 queries using the bullet gem
-   - Enhance circuit search capabilities with grid view and tag-based filtering
+   - Add circuits explore page with search capabilities
 
 3. Platform Features
-   - Create user-friendly interface for language support contributions
-   - Automate weekly contest creation with leaderboard implementation
+   - Ability to switch locale from home page
+   - Add leaderboard for weekly contest
 
 Possible Mentors: [Vedant Jain](https://github.com/vedant-jain03) [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg) [Siddhant-K-code](https://github.com/Siddhant-K-code)
+
+
+Learning path
+
+- https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails
+- https://pragmaticstudio.com/rails
+ 
 
 ## Project 2: VueJS & TypeScript Migration
 **Duration:** 175 hours  
@@ -43,21 +51,19 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Convert the remaining JavaScript codebase to TypeScript
    - Remove the remaining jQuery and refactor the logic using Vue's reactivity system
 
-2. Component Fixes
+1. Component Fixes
    - Fix Verilog module issues
    - Fix layout element rendering problems
-   - Create desktop application using Tauri
+   - Create automated release for the desktop application
 
-3. Testing Implementation
+1. Testing Implementation
    - Develop comprehensive test suite using Vitest
    - Implement end-to-end, integration, and unit tests
-   - Ensure cross-platform compatibility
 
-4. Sync the simulator changes from [CircuitVerse main repo](https://github.com/CircuitVerse/CircuitVerse) to vue simulator repo
+1. Sync the simulator changes from [CircuitVerse main repo](https://github.com/CircuitVerse/CircuitVerse) to vue simulator repo
 
-5. Find existing bugs and fix them (verify the bugs with [CircuitVerse legacy simulator](https://circuitverse.org/simulator))
 
-6. TestBench Improvements
+1. TestBench Improvements
    - Enhance user experience
    - Extend support to all output components
    - Implement robust error handling
@@ -73,14 +79,12 @@ Focus on improving user experience and modernizing the platform's technical arch
 
 ### Key Objectives
 1. UI/UX Improvements
-   - Implement dark mode
    - Enhance practice session with question ratings
    - Improve email verification flow
-   - Address Bootstrap v5 layout issues
 
 2. Technical Upgrades
    - Add hot reloading to Rails app
-   - Migrate to ViewComponents
+   - Migrate all UI elements to ViewComponents
    - Implement StimulusJS and Hotwire
    - Enhance responsive design
 
