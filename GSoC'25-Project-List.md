@@ -5,7 +5,7 @@ Welcome to the CircuitVerse Google Summer of Code projects page! We encourage ca
 ## Important Links
 - Join our [Slack Channel](https://circuitverse.org/slack) for updates
 - Use our [Proposal Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) (Google Docs recommended)
-- Project discussions: [GitHub Discussions](https://github.com/orgs/CircuitVerse/discussions/5388)
+- Project idea discussions: [GitHub Discussions](https://github.com/orgs/CircuitVerse/discussions/5388)
 
 ## Project 1: Circuit Management & Performance Enhancement
 **Duration:** 175 hours  
@@ -28,7 +28,7 @@ This project focuses on improving CircuitVerse's core platform functionality thr
 
 3. Platform Features
    - Ability to switch locale from home page
-   - Add leaderboard for weekly contest
+   - Add leader board for weekly contest
 
 Possible Mentors: [Vedant Jain](https://github.com/vedant-jain03) [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg) [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
