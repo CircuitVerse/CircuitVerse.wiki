@@ -30,7 +30,7 @@ This project focuses on improving CircuitVerse's core platform functionality thr
    - Ability to switch locale from home page
    - Add leader board for weekly contest
 
-Possible Mentors: [Vedant Jain](https://github.com/vedant-jain03) [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg) [Siddhant-K-code](https://github.com/Siddhant-K-code)
+Possible Mentors: [Vedant Jain](https://github.com/vedant-jain03) [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Smriti Garg](https://github.com/smritigarg)
 
 
 Learning path
@@ -68,7 +68,7 @@ This project involves modernizing the CircuitVerse simulator codebase through Ty
    - Extend support to all output components
    - Implement robust error handling
 
-#### Possible Mentors [Vedant Jain](https://github.com/vedant-jain03) [Aryann Dwivedi](https://github.com/aryanndwi123) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Niladri Adhikary](https://github.com/niladrix719)
+#### Possible Mentors [Vedant Jain](https://github.com/vedant-jain03) [Aryann Dwivedi](https://github.com/aryanndwi123) [Niladri Adhikary](https://github.com/niladrix719)
 
 ## Project 3: Platform Evolution
 **Duration:** 175 hours  
