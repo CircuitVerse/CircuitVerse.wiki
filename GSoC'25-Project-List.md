@@ -134,7 +134,7 @@ Focus on improving the core simulator functionality and stability.
    - Add full-screen view for Boolean Logic Table
    - Integrate Sentry for crash tracking
 
-#### Possible mentors: [Vedant Jain](https://github.com/vedant-jain03)
+#### Possible mentors: [Vedant Jain](https://github.com/vedant-jain03) [Niladri Adhikary](https://github.com/niladrix719)
 
 ## Project 6: Open Hardware Component Library
 **Duration:** 90 hours 
