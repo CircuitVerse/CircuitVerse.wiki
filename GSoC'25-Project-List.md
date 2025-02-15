@@ -149,7 +149,7 @@ Focus on improving the core simulator functionality and stability.
 
 #### Possible Mentors [Smriti Garg](https://github.com/smritigarg)
 
-## Project 7: Mobile App Development
+## Project 7: Flutter upgrade
 **Duration:** 90 hours
 
 **Difficulty:** Easy
