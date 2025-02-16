@@ -39,34 +39,38 @@ Learning path
 - https://pragmaticstudio.com/rails
  
 
-## Project 2: VueJS & TypeScript Migration
+## Project 2:  Desktop Application & Vue Frontend updates
+
 **Duration:** 175 hours  
 **Difficulty:** Medium  
 **Technologies:** VueJS, Ruby on Rails, TypeScript, JavaScript
 
-This project involves modernizing the CircuitVerse simulator codebase through TypeScript migration and component improvements.
+This project focuses on modernizing the CircuitVerse simulator codebase by integrating a desktop application and improving various components.
 
 ### Key Objectives
-1. Technical Migration
+-  Develop the desktop application using Tauri for efficient and lightweight performance.
+-  Set up an automated release pipeline for seamless deployment.
+-  Convert all web-based components into reusable, platform-agnostic components for both desktop and web
+-  Optimize performance for desktop environments, ensuring efficient resource usage and responsiveness.
+-  Implement a robust update mechanism for delivering future patches and improvements.
+- Create comprehensive test cases using the existing Vitest setup, including end-to-end, integration, and unit tests
+#### Technical Migration
    - Convert the remaining JavaScript codebase to TypeScript
    - Remove the remaining jQuery and refactor the logic using Vue's reactivity system
 
-1. Component Fixes
+#### Component Fixes
    - Fix Verilog module issues
    - Fix layout element rendering problems
-   - Create automated release for the desktop application
-
-1. Testing Implementation
-   - Develop comprehensive test suite using Vitest
-   - Implement end-to-end, integration, and unit tests
-
-1. Sync the simulator changes from [CircuitVerse main repo](https://github.com/CircuitVerse/CircuitVerse) to vue simulator repo
 
 
-1. TestBench Improvements
-   - Enhance user experience
-   - Extend support to all output components
-   - Implement robust error handling
+
+ Sync the simulator changes from [CircuitVerse main repo](https://github.com/CircuitVerse/CircuitVerse) to vue simulator repo
+
+
+#### TestBench Improvements
+   - Enhance the user experience with a more intuitive interface and interactions.
+   - Expand support to seamlessly cover all output components.
+   - Implement robust error handling for better stability and reliability.
 
 #### Possible Mentors [Vedant Jain](https://github.com/vedant-jain03) [Aryann Dwivedi](https://github.com/aryanndwi123) [Niladri Adhikary](https://github.com/niladrix719)
 
