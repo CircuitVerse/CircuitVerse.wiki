@@ -111,7 +111,7 @@ Improve the classroom and assignment management features of CircuitVerse.
 
 #### Possible Mentors [Aman Asrani](https://github.com/Asrani-Aman) [Siddhant-K-code](https://github.com/Siddhant-K-code) [Siddharth Asthana](https://github.com/edith007) [Yashika Jotwani](https://github.com/yashikajotwani12)
 
-## Project 5: Simulator Stability
+## Project 5: Enhanced Verilog Support & Stability
 **Duration:** 175 hours  
 **Difficulty:** Hard 
 **Technologies:** JavaScript, Canvas
@@ -120,7 +120,7 @@ Focus on improving the core simulator functionality and stability.
 
 ### Key Objectives
 
-1. Verilog Integration
+1. Verilog Enhancement
    -  Improve the user interface and experience for the Verilog module, making it more intuitive and user-friendly.
    - Ensure that when a user generates a circuit using the Verilog module, they can:
         - View all components of the generated circuit.
