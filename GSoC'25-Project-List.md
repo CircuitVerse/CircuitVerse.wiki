@@ -2,6 +2,8 @@
 
 This document presents the project ideas for CircuitVerse’s participation in Google Summer of Code (GSoC) 2025. CircuitVerse is an open-source platform dedicated to digital logic education, and we invite motivated candidates to contribute to its development. The following projects aim to enhance functionality, performance, and user experience. Candidates are also encouraged to submit original proposals aligned with the platform’s objectives.
 
+Many of the ideas on this list could be over scoped, it is it give flexibility for candidates to propose ideas based on this. Final set of deliverable will be decided based on the discussion between the mentors and candidates to ensure better use of time. 
+
 ## Essential Information
 - **Community Engagement:** Participate in discussions and receive updates via our [Slack Channel](https://circuitverse.org/slack).  
 - **Proposal Submission:** Utilize the [Proposal Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) (Google Docs recommended).  
@@ -30,7 +32,7 @@ This project focuses on refining the organizational structure and performance of
 **Difficulty:** Medium  
 **Technologies:** VueJS, Ruby on Rails, TypeScript, JavaScript  
 
-This project aims to extend CircuitVerse’s reach by developing a desktop application and updating its frontend architecture. The task involves creating a lightweight desktop application using Tauri, ensuring efficient performance across operating systems, and establishing an automated release pipeline for streamlined deployment. Participants will refactor web-based components into reusable, platform-agnostic units suitable for both web and desktop environments, optimizing resource usage for desktop contexts. A reliable update mechanism will be implemented to deliver future improvements seamlessly. The project also entails modernizing the frontend by converting the JavaScript codebase to TypeScript, replacing jQuery with Vue’s reactivity system, and addressing issues in the Verilog module and layout rendering. Enhancements to the TestBench will improve usability and output compatibility, supported by thorough testing with Vitest. Synchronization with the main CircuitVerse repository will ensure consistency across platforms.
+This project aims to extend CircuitVerse’s reach by improving our lightweight desktop application using Tauri, ensuring efficient performance across operating systems, and establishing an automated release pipeline for streamlined deployment. Participants will refactor web-based components into reusable, platform-agnostic units suitable for both web and desktop environments, optimizing resource usage for desktop contexts. A reliable update mechanism will be implemented to deliver future improvements seamlessly. The project also entails modernizing the frontend by converting the JavaScript codebase to TypeScript, replacing jQuery with Vue’s reactivity system, and addressing issues in the Verilog module and layout rendering. Enhancements to the TestBench will improve usability and output compatibility, supported by thorough testing with Vitest. Synchronization with the main CircuitVerse repository will ensure consistency across platforms.
 
 **Learning Path:**  
 - Gain expertise in VueJS via the [Vue.js Official Guide](https://vuejs.org/guide/introduction.html) for reactive frontend development.  
@@ -42,12 +44,12 @@ This project aims to extend CircuitVerse’s reach by developing a desktop appli
 
 ---
 
-## Project 3: Platform Evolution
+## Project 3: Migrate to View components
 **Duration:** 175 hours  
 **Difficulty:** Easy  
 **Technologies:** HTML, CSS, JavaScript, Figma, Ruby on Rails  
 
-The focus of this project is to elevate the user experience and modernize CircuitVerse’s technical foundation. Participants will enhance the practice session by incorporating question ratings and improve the email verification process for greater usability. On the technical side, the project involves integrating hot reloading into the Rails application to accelerate development cycles, migrating UI elements to ViewComponents for maintainability, and adopting StimulusJS and Hotwire to enable dynamic interactions efficiently. Responsive design principles will be applied to ensure compatibility across devices. Candidates will utilize Figma to design interface improvements, translating them into functional code, resulting in a more polished and accessible platform.
+The focus of this project is to elevate the user experience and modernize CircuitVerse’s technical foundation. Participants will be migrating UI elements to ViewComponents for maintainability. Responsive design principles will be applied to ensure compatibility across devices. Candidates will utilize Figma to design interface improvements, translating them into functional code, resulting in a more polished and accessible platform.
 
 **Learning Path:**  
 - Build foundational skills in HTML, CSS, and JavaScript with [FreeCodeCamp’s Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design/).  
@@ -79,12 +81,12 @@ This project seeks to advance CircuitVerse’s educational tools by enhancing cl
 **Difficulty:** Hard  
 **Technologies:** JavaScript, Canvas  
 
-This project targets the enhancement of CircuitVerse’s Verilog module and overall simulator stability. The goal is to refine the Verilog interface, making it more intuitive and enabling users to generate, view, edit, and test circuits comprehensively. Detailed documentation will accompany these improvements to assist users. Additional enhancements include adding play/pause functionality to simulations, implementing a full-screen view for the Boolean Logic Table, and integrating Sentry for crash monitoring and resolution. This project requires a strong focus on technical precision to strengthen a critical component of the platform.
+This project targets the enhancement of CircuitVerse’s Verilog module and overall simulator stability. The goal is to refine the Verilog interface, making it more intuitive and enabling users to generate, view, edit, and test circuits comprehensively. Detailed documentation will accompany these improvements to assist users. Additional enhancements include adding play/pause functionality to simulations, implementing a full-screen view for the Boolean Logic Table This project requires a strong focus on technical precision to strengthen a critical component of the platform.
 
 **Learning Path:**  
 - Master JavaScript for simulation logic with [Eloquent JavaScript](https://eloquentjavascript.net/).  
 - Learn Canvas rendering techniques at [MDN Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial).  
-- Understand Sentry integration via its [Official Docs](https://docs.sentry.io/).  
+
 
 **Possible Mentors:** [Vedant Jain](https://github.com/vedant-jain03), [Niladri Adhikary](https://github.com/niladrix719)  
 
