@@ -16,14 +16,14 @@ Many of the ideas on this list could be over scoped, it is it give flexibility f
 **Difficulty:** Medium  
 **Technologies:** Ruby on Rails, JavaScript  
 
-This project focuses on refining the organizational structure and performance of the CircuitVerse platform. The objective is to enhance user efficiency by introducing a systematic approach to circuit management and optimizing backend operations. Participants will implement a folder-based system for subcircuits, enabling users to categorize their work effectively. Additionally, the project includes developing a feature for circuits with group-specific visibility, ensuring accessibility within designated teams while maintaining privacy. Performance improvements will involve optimizing Ruby on Rails N+1 queries with the Bullet gem to reduce latency, particularly for complex circuits. The scope also extends to creating a comprehensive circuits explore page with search functionality, integrating a leaderboard for weekly contests, and enabling locale switching from the homepage to improve accessibility.
+This project focuses on refining the organizational structure and performance of the CircuitVerse platform. The objective is to enhance user efficiency by introducing a systematic approach to circuit management and optimizing backend operations. Participants will implement a folder-based system for subcircuits, enabling users to categorize their work effectively. Additionally, the project includes developing a feature for circuits with group-specific visibility, ensuring accessibility within designated teams while maintaining privacy. Performance improvements will involve optimizing Ruby on Rails N+1 queries. The scope also extends to creating a comprehensive circuits explore page with search functionality, integrating a leaderboard for weekly contests, and enabling locale switching from the homepage to improve accessibility.
 
 **Learning Path:**  
 - Acquire proficiency in Ruby on Rails through [The Odin Project’s Full-Stack Ruby on Rails Course](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails), covering foundational and advanced concepts.  
 - Enhance Rails expertise with [Pragmatic Studio’s Rails Course](https://pragmaticstudio.com/rails) for structured, practical training.  
 - Develop JavaScript skills using [JavaScript.info](https://javascript.info/) to support frontend enhancements.  
 
-**Possible Mentors:** [Vedant Jain](https://github.com/vedant-jain03), [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Smriti Garg](https://github.com/smritigarg)  
+**Possible Mentors:**  [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Smriti Garg](https://github.com/smritigarg)  
 
 ---
 
@@ -49,14 +49,14 @@ This project aims to extend CircuitVerse’s reach by improving our lightweight 
 **Difficulty:** Easy  
 **Technologies:** HTML, CSS, JavaScript, Figma, Ruby on Rails  
 
-The focus of this project is to elevate the user experience and modernize CircuitVerse’s technical foundation. Participants will be migrating UI elements to ViewComponents for maintainability. Responsive design principles will be applied to ensure compatibility across devices. Candidates will utilize Figma to design interface improvements, translating them into functional code, resulting in a more polished and accessible platform.
+The focus of this project is to elevate the user experience and modernize CircuitVerse’s technical foundation. Participants will be migrating UI elements to ViewComponents for maintainability. Responsive design principles will be applied to ensure compatibility across devices. Candidates will utilize Figma to design interface improvements, translating them into functional code, resulting in a more polished and accessible platform. CSS will also be refactored to avoid duplicate rules and use grid and flexbox for layout effectively using bootstrap utlity classes.
 
 **Learning Path:**  
 - Build foundational skills in HTML, CSS, and JavaScript with [FreeCodeCamp’s Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design/).  
 - Learn UI/UX design with Figma through [Figma’s Official Tutorials](https://www.figma.com/resources/learn-design/).  
 - Study Rails ViewComponents at [ViewComponent Docs](https://viewcomponent.org/) and Hotwire via [Hotwire Docs](https://hotwired.dev/).  
 
-**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Siddhant-K-code](https://github.com/Siddhant-K-code), [Siddharth Asthana](https://github.com/edith007), [Yashika Jotwani](https://github.com/yashikajotwani12)  
+**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Siddhant-K-code](https://github.com/Siddhant-K-code)
 
 ---
 
@@ -71,8 +71,9 @@ This project seeks to advance CircuitVerse’s educational tools by enhancing cl
 - Develop Rails proficiency with [The Odin Project’s Ruby on Rails Course](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails).  
 - Enhance JavaScript knowledge at [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) for dynamic functionality.  
 - Review Canvas LMS integration through its [Developer Docs](https://canvas.instructure.com/doc/api/).  
+- Learning tools interoperability (LTI)[https://en.wikipedia.org/wiki/Learning_Tools_Interoperability] 
 
-**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Siddhant-K-code](https://github.com/Siddhant-K-code), [Siddharth Asthana](https://github.com/edith007), [Yashika Jotwani](https://github.com/yashikajotwani12)  
+**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Siddharth Asthana](https://github.com/edith007), [Yashika Jotwani](https://github.com/yashikajotwani12)  
 
 ---
 
