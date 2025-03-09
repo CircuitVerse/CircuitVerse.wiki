@@ -91,7 +91,7 @@ This project targets the enhancement of CircuitVerse’s Verilog module and over
 - Learn Canvas rendering techniques at [MDN Canvas Tutorial](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial).  
 
 
-**Possible Mentors:** [Vedant Jain](https://github.com/vedant-jain03), [Niladri Adhikary](https://github.com/niladrix719)  
+**Possible Mentors:** [Vedant Jain](https://github.com/vedant-jain03), [Niladri Adhikary](https://github.com/niladrix719), [Josh Varga](https://github.com/JoshVarga)
 
 ---
 
