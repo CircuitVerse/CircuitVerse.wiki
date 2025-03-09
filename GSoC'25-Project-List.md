@@ -44,12 +44,14 @@ This project aims to extend CircuitVerse’s reach by improving our lightweight 
 
 ---
 
-## Project 3: Migrate to View components
+## Project 3: Migrate to View Components & Improve Search Experience
 **Duration:** 175 hours  
 **Difficulty:** Easy  
 **Technologies:** HTML, CSS, JavaScript, Figma, Ruby on Rails  
 
-The focus of this project is to elevate the user experience and modernize CircuitVerse’s technical foundation. Participants will be migrating UI elements to ViewComponents for maintainability. Responsive design principles will be applied to ensure compatibility across devices. Candidates will utilize Figma to design interface improvements, translating them into functional code, resulting in a more polished and accessible platform. CSS will also be refactored to avoid duplicate rules and use grid and flexbox for layout effectively using bootstrap utlity classes.
+This project focuses on modernizing CircuitVerse’s technical foundation and enhancing the user experience. Participants will migrate UI elements to ViewComponents for better maintainability and scalability. Responsive design principles will be applied to ensure compatibility across devices. Candidates will also utilize Figma to design and implement UI improvements while refactoring CSS to reduce redundancy and effectively use grid and flexbox with Bootstrap utility classes.
+
+Additionally, the project includes an initiative to improve the search experience within CircuitVerse. This will involve analyzing existing search functionality, optimizing query performance, and enhancing the UI/UX to make search results more intuitive and accessible.
 
 **Learning Path:**  
 - Build foundational skills in HTML, CSS, and JavaScript with [FreeCodeCamp’s Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design/).  
