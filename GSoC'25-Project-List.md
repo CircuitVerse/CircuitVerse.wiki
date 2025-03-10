@@ -107,7 +107,7 @@ This project aims to expand CircuitVerse’s digital component library and intro
 - Study hardware integration concepts via [Arduino Tutorials](https://www.arduino.cc/en/Tutorial/HomePage).  
 - Deepen JavaScript proficiency at [You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS).  
 
-**Possible Mentors:** [Smriti Garg](https://github.com/smritigarg)  
+**Possible Mentors:** [Smriti Garg](https://github.com/smritigarg) [Aman Asrani](https://github.com/Asrani-Aman)
 
 ---
 
