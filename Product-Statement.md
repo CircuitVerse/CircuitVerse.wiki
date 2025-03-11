@@ -9,3 +9,4 @@ Our Core Principles:
    - **Maintainability**: We prioritize code simplicity and avoid features that increase long-term maintenance burden.
    - **User Experience (UX) over UI Complexity**: We aim for intuitive interfaces with sensible defaults, avoiding excessive configuration options and unnecessary visual changes.
    - **Resource Efficiency**: We avoid features that increase infrastructure costs or rely on external web services (except for third-party login).
+   - **Integration, Not Replacement:** We aim to integrate seamlessly with related tools, rather than trying to replace them. This allows users to leverage the best of different platforms.
