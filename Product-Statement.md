@@ -1,6 +1,4 @@
-CircuitVerse is dedicated to being the premier platform for 
-
-circuit simulation, community interaction, and educational resources. We empower users to learn and teach digital logic through intuitive, accessible tools.
+CircuitVerse is dedicated to being the premier platform for circuit simulation, community interaction, and educational resources. We empower users to learn and teach digital logic through intuitive, accessible tools.
 
 ### Our Core Principles:
 
