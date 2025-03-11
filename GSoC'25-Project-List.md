@@ -106,7 +106,7 @@ This project aims to expand CircuitVerse’s digital component library and intro
 - Strengthen Rails knowledge with [Rails Guides](https://guides.rubyonrails.org/).  
 - Study hardware integration concepts via [Arduino Tutorials](https://www.arduino.cc/en/Tutorial/HomePage).  
 - Deepen JavaScript proficiency at [You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS).  
-- Simulator Overview [You Don’t Know JS](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview). 
+- [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview). 
 
 **Possible Mentors:** [Smriti Garg](https://github.com/smritigarg) [Aman Asrani](https://github.com/Asrani-Aman)
 
