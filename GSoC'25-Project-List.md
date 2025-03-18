@@ -124,7 +124,7 @@ This project focuses on updating the CircuitVerse mobile application to ensure c
 - Study Dart essentials with the [Dart Language Tour](https://dart.dev/guides/language/language-tour).  
 - Review JavaScript fundamentals at [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide).  
 
-**Possible Mentors:** [Aboobacker MK](https://github.com/tachyons).  
+**Possible Mentors:** [Aboobacker MK](https://github.com/tachyons).[Hardik Sachdeva](https://github.com/hardik17771)  
 
 ---
 
