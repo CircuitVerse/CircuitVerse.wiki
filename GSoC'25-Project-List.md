@@ -51,7 +51,7 @@ This project aims to extend CircuitVerse’s reach by improving our lightweight 
 
 This project focuses on modernizing CircuitVerse’s technical foundation and enhancing the user experience. Participants will migrate UI elements to ViewComponents for better maintainability and scalability. Responsive design principles will be applied to ensure compatibility across devices. Candidates will also utilize Figma to design and implement UI improvements while refactoring CSS to reduce redundancy and effectively use grid and flexbox with Bootstrap utility classes.
 
-Additionally, the project includes an initiative to improve the search experience within CircuitVerse. This will involve analyzing existing search functionality, optimizing query performance, and enhancing the UI/UX to make search results more intuitive and accessible.
+Additionally, the project includes an initiative to improve the search experience within CircuitVerse. This will involve analyzing existing search functionality, optimizing query performance, and enhancing the UI/UX to make search results more intuitive and accessible. This also includes making circuit verse platform UI compatible with RTL languages
 
 **Learning Path:**  
 - Build foundational skills in HTML, CSS, and JavaScript with [FreeCodeCamp’s Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design/).  
