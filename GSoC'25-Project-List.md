@@ -23,7 +23,7 @@ This project focuses on refining the organizational structure and performance of
 - Enhance Rails expertise with [Pragmatic Studio’s Rails Course](https://pragmaticstudio.com/rails) for structured, practical training.  
 - Develop JavaScript skills using [JavaScript.info](https://javascript.info/) to support frontend enhancements.  
 
-**Possible Mentors:**  [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Smriti Garg](https://github.com/smritigarg)  
+**Possible Mentors:**  [Vaibhav Upreti](https://github.com/VaibhavUpreti)
 
 ---
 
@@ -108,7 +108,7 @@ This project aims to expand CircuitVerse’s digital component library and intro
 - Deepen JavaScript proficiency at [You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS).  
 - [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview). 
 
-**Possible Mentors:** [Smriti Garg](https://github.com/smritigarg) [Aman Asrani](https://github.com/Asrani-Aman)
+**Possible Mentors:**  [Aman Asrani](https://github.com/Asrani-Aman)
 
 ---
 
