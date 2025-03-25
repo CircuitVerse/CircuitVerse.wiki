@@ -73,7 +73,7 @@ This project seeks to advance CircuitVerse’s educational tools by enhancing cl
 - Develop Rails proficiency with [The Odin Project’s Ruby on Rails Course](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails).  
 - Enhance JavaScript knowledge at [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) for dynamic functionality.  
 - Review Canvas LMS integration through its [Developer Docs](https://canvas.instructure.com/doc/api/).  
-- Learning tools interoperability (LTI)[https://en.wikipedia.org/wiki/Learning_Tools_Interoperability] 
+- Learning tools interoperability (https://en.wikipedia.org/wiki/Learning_Tools_Interoperability)[LTI] 
 
 **Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Siddharth Asthana](https://github.com/edith007), [Yashika Jotwani](https://github.com/yashikajotwani12)  
 
