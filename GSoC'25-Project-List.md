@@ -108,7 +108,7 @@ This project aims to expand CircuitVerse’s digital component library and intro
 - Deepen JavaScript proficiency at [You Don’t Know JS](https://github.com/getify/You-Dont-Know-JS).  
 - [Simulator Overview](https://github.com/CircuitVerse/CircuitVerse/wiki/Simulator-Overview). 
 
-**Possible Mentors:**  [Aman Asrani](https://github.com/Asrani-Aman)
+**Possible Mentors:**  [Aman Asrani](https://github.com/Asrani-Aman), [Smriti Garg](https://github.com/smritigarg)
 
 ---
 
