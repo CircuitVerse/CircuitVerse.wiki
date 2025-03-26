@@ -58,7 +58,7 @@ Additionally, the project includes an initiative to improve the search experienc
 - Learn UI/UX design with Figma through [Figma’s Official Tutorials](https://www.figma.com/resources/learn-design/).  
 - Study Rails ViewComponents at [ViewComponent Docs](https://viewcomponent.org/) and Hotwire via [Hotwire Docs](https://hotwired.dev/).  
 
-**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Siddhant-K-code](https://github.com/Siddhant-K-code)
+**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Vedant Jain](https://github.com/vedant-jain03)
 
 ---
 
