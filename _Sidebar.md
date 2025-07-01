@@ -2,7 +2,6 @@
 - [[Running the server]]
 - Simulator
   - [[Simulator Overview]]
-  - [[CircuitVerse Simulator: Under the Hood]]
   - [[How To Contribute to Simulator?]]
   - [[How Simulator UI is Setup?]]
   - [[How SubCircuits are implemented?]]
