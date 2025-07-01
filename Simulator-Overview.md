@@ -34,3 +34,12 @@ A global variable, called `globalScope` contains the circuit that is currently s
 
 ## More Information
 If you want to learn more about the elements, start with modules.js, sequential.js and logix.js.
+
+
+
+
+### In-Depth Simulator Guide
+
+A detailed guide on the inner workings of the CircuitVerse Simulator has been developed by contributor [[Mrigesh Thakur](https://github.com/Legend101Zz)](https://github.com/Legend101Zz). It provides insights into the architecture and functionality of the simulator.
+
+📘 **Read the Guide**: [[CircuitVerse Simulator: Under the Hood](https://github.com/Legend101Zz/circuit-verse-GSOC-2025-POC/blob/main/docs/simulator-overview.md)](https://github.com/Legend101Zz/circuit-verse-GSOC-2025-POC/blob/main/docs/simulator-overview.md)
