@@ -43,6 +43,8 @@ This project aims to design and implement a **structured, canonical data format*
 * Graph Theory: Graph isomorphism and canonical graph representations
 * EDA standards such as SPICE and EDIF for inspiration
 
+**Possible Mentors:**
+
 ---
 
 ## Project 2: Assignment Suite & Classroom Workflow Enhancement
@@ -69,6 +71,7 @@ The project also includes enhancing assignments with pre-built circuit templates
 * Canvas LMS Developer APIs
 * Learning Tools Interoperability (LTI)
 
+**Possible Mentors:**
 
 ---
 
@@ -102,6 +105,8 @@ The collaboration layer must handle concurrent edits safely and efficiently, ens
 * Conflict-Free Replicated Data Types (CRDTs)
 * Existing CRDT research and implementations ([https://crdt.tech/](https://crdt.tech))
 
+**Possible Mentors:**
+
 ---
 
 ## Project 4: FSM to Circuit Synthesizer
@@ -125,6 +130,8 @@ The project will support Moore and Mealy machines and can be extended to demonst
 * [http://www.cburch.com/proj/autosim/](http://www.cburch.com/proj/autosim/)
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/)
 <!--* FSM synthesis reference document -->
+
+**Possible Mentors:**
 
 ---
 
@@ -152,3 +159,5 @@ The debugging tools will significantly improve learning outcomes by making circu
 * CircuitVerse simulator internals
 * State replay and time-travel debugging concepts
 * Existing circuit replay and visualization
+
+**Possible Mentors:**
