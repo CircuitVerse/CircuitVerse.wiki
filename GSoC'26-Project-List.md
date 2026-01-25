@@ -105,7 +105,7 @@ The collaboration layer must handle concurrent edits safely and efficiently, ens
 * Conflict-Free Replicated Data Types (CRDTs)
 * Existing CRDT research and implementations ([https://crdt.tech/](https://crdt.tech))
 
-**Possible Mentors:**
+**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman)
 
 ---
 
@@ -160,4 +160,4 @@ The debugging tools will significantly improve learning outcomes by making circu
 * State replay and time-travel debugging concepts
 * Existing circuit replay and visualization
 
-**Possible Mentors:**
+**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777)
