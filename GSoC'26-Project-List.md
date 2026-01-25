@@ -105,7 +105,7 @@ The collaboration layer must handle concurrent edits safely and efficiently, ens
 * Conflict-Free Replicated Data Types (CRDTs)
 * Existing CRDT research and implementations ([https://crdt.tech/](https://crdt.tech))
 
-**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman)
+**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Harsh Rao](https://github.com/ThatDeparted2061)
 
 ---
 
@@ -131,7 +131,7 @@ The project will support Moore and Mealy machines and can be extended to demonst
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/)
 <!--* FSM synthesis reference document -->
 
-**Possible Mentors:** [Vivek Kumar](https://github.com/092vk)
+**Possible Mentors:** [Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061)
 
 ---
 
