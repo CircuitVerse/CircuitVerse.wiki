@@ -43,7 +43,7 @@ This project aims to design and implement a **structured, canonical data format*
 * Graph Theory: Graph isomorphism and canonical graph representations
 * EDA standards such as SPICE and EDIF for inspiration
 
-**Possible Mentors:** [Arnabdaz](https://github.com/Arnabdaz)
+**Possible Mentors:**  [JoshVarga](https://github.com/JoshVarga)  [Arnabdaz](https://github.com/Arnabdaz) 
 
 ---
 
