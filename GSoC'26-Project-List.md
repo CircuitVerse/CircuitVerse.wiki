@@ -161,3 +161,19 @@ The debugging tools will significantly improve learning outcomes by making circu
 * Existing circuit replay and visualization
 
 **Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777)
+
+---
+
+## Propose Your Own Project Idea
+Candidates are encouraged to submit original project proposals. Submissions should include:  
+1. A clear description of the proposed concept and the problem it addresses.  
+2. Supporting visual materials, such as wireframes, mockups, or screenshots.  
+3. Identification of the intended beneficiaries (e.g., students, educators, or hardware users).  
+4. A detailed implementation plan outlining the approach and timeline.  
+
+Prior to submission, candidates should consult with mentors on [Slack](https://circuitverse.org/slack) or [GitHub Discussions](https://github.com/orgs/CircuitVerse/discussions/5388) to refine their proposals.
+
+---
+
+## Conclusion
+The projects outlined above provide a foundation for meaningful contributions to CircuitVerse during GSoC 2026. Each initiative offers opportunities for skill development and collaboration within an open-source community dedicated to advancing digital logic education. Candidates may select a listed project or propose a unique idea, and we look forward to working together to enhance the platform’s capabilities.
