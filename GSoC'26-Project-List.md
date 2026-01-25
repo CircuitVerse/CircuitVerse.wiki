@@ -131,7 +131,7 @@ The project will support Moore and Mealy machines and can be extended to demonst
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/)
 <!--* FSM synthesis reference document -->
 
-**Possible Mentors:**
+**Possible Mentors:** [Vivek Kumar](https://github.com/092vk)
 
 ---
 
