@@ -43,7 +43,7 @@ This project aims to design and implement a **structured, canonical data format*
 * Graph Theory: Graph isomorphism and canonical graph representations
 * EDA standards such as SPICE and EDIF for inspiration
 
-**Possible Mentors:**
+**Possible Mentors:** [Arnabdaz](https://github.com/Arnabdaz)
 
 ---
 
@@ -160,7 +160,7 @@ The debugging tools will significantly improve learning outcomes by making circu
 * State replay and time-travel debugging concepts
 * Existing circuit replay and visualization
 
-**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777)
+**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777) , [Arnabdaz](https://github.com/Arnabdaz)
 
 ---
 
