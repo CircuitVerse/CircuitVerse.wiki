@@ -105,7 +105,7 @@ The collaboration layer must handle concurrent edits safely and efficiently, ens
 * Conflict-Free Replicated Data Types (CRDTs)
 * Existing CRDT research and implementations ([https://crdt.tech/](https://crdt.tech))
 
-**Possible Mentors:** [Aman Asrani](https://github.com/Asrani-Aman), [Harsh Rao](https://github.com/ThatDeparted2061)
+**Possible Mentors:** [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Aman Asrani](https://github.com/Asrani-Aman) [Harsh Rao](https://github.com/ThatDeparted2061)
 
 ---
 
