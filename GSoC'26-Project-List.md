@@ -71,7 +71,7 @@ The project also includes enhancing assignments with pre-built circuit templates
 * Canvas LMS Developer APIs
 * Learning Tools Interoperability (LTI)
 
-**Possible Mentors:**
+**Possible Mentors:** [Anas Khan](https://github.com/anxkhn)
 
 ---
 
