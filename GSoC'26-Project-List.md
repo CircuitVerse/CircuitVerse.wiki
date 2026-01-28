@@ -162,6 +162,42 @@ The debugging tools will significantly improve learning outcomes by making circu
 
 **Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777) , [Arnabdaz](https://github.com/Arnabdaz)
 
+## Project 6: CircuitVerse Mobile App Enhancement
+
+**Duration:** 175 hours  
+**Difficulty:** Medium  
+**Technologies:** Flutter, Dart, JavaScript
+
+The CircuitVerse mobile application currently lacks several core features and stability compared to the web platform, which limits its effectiveness as a learning tool. This project aims to enhance the mobile application by achieving feature parity with the CircuitVerse website while improving performance, usability, and maintainability.
+
+The primary objective is to stabilize authentication, restore and enhance the interactive book module, and resolve existing technical and UI issues. The project will ensure a consistent user experience across platforms by aligning mobile UI components with the web interface and improving accessibility.
+
+Additionally, the project will prepare the application for production deployment by improving code quality, fixing critical bugs, and implementing scalable architecture. Support for localization and region-specific language requirements will be strengthened, including improvements to the simulator and learning modules for multilingual users.
+
+By the end of the project, the CircuitVerse mobile application will be fully functional, reliable, and ready for public deployment, providing students worldwide with seamless access to CircuitVerse’s interactive learning resources.
+
+**Key Deliverables:**
+
+* Implementation of core web features in the mobile application
+* Stable and secure authentication system
+* Fully functional interactive book module
+* Improved UI consistency and accessibility
+* Bug fixes and performance optimization
+* Enhanced localization and multilingual support
+* Production-ready deployment configuration
+
+**Learning Outcomes:** 
+Participants will gain hands-on experience in:
+
+* Flutter and Dart application development
+* API integration and authentication systems
+* Mobile–Web architecture and WebView integration
+* Localization and internationalization techniques
+* Mobile UI/UX design and accessibility standards
+* Software testing, debugging, and deployment practices
+
+**Possible Mentors:** [Hardik Sachdeva](https://github.com/hardik17771) , [Yashvant Singh](https://github.com/JatsuAkaYashvant)
+
 ---
 
 ## Propose Your Own Project Idea
