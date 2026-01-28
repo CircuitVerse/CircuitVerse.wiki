@@ -162,7 +162,7 @@ The debugging tools will significantly improve learning outcomes by making circu
 
 **Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777) , [Arnabdaz](https://github.com/Arnabdaz)
 
-## Project 6: CircuitVerse Mobile App Enhancement
+## Project 6: CircuitVerse Mobile App: Feature Parity with Web Platform and Deployment Readiness
 
 **Duration:** 175 hours  
 **Difficulty:** Medium  
