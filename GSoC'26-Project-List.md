@@ -160,7 +160,7 @@ The debugging tools will significantly improve learning outcomes by making circu
 * State replay and time-travel debugging concepts
 * Existing circuit replay and visualization
 
-**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777) , [Arnabdaz](https://github.com/Arnabdaz)
+**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777), [Arnabdaz](https://github.com/Arnabdaz), [Niladri Adhikary](https://github.com/niladrix719)
 
 ## Project 6: CircuitVerse Mobile App: Feature Parity with Web Platform and Deployment Readiness
 
