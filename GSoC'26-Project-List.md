@@ -198,6 +198,72 @@ Participants will gain hands-on experience in:
 
 **Possible Mentors:** [Hardik Sachdeva](https://github.com/hardik17771) , [Yashvant Singh](https://github.com/JatsuAkaYashvant)
 
+Project 7: Enterprise & Institutional Organization Features
+Duration: 350 hours
+
+Difficulty: Medium – Hard
+
+Technologies: Ruby on Rails, PostgreSQL, Devise, OAuth/OIDC
+
+Currently, CircuitVerse handles users and classrooms individually. However, large universities and organizations need a way to manage multiple groups, instructors, and students under a single umbrella. This project aims to introduce an Organization layer to the platform, allowing for hierarchical management and professional-grade security features.
+
+This will involve architecting a multi-tenant-like structure where "Org Admins" can oversee multiple classrooms and ensure seamless onboarding through Single Sign-On (SSO).
+
+Key Deliverables:
+
+Hierarchical Org Structure: Ability to create an Organization and nest multiple "Groups" or "Departments" within it.
+
+SSO Support:  OpenID Connect (OIDC) to allow students to log in using institutional credentials (e.g., Google Workspace, Microsoft Azure AD).
+
+Role-Based Access Control (RBAC): Distinct permissions for Org Admins, Department Leads, and Instructors.
+
+Custom Branding (Optional): Basic support for custom subdomains (e.g., university.circuitverse.org) and logo placement for institutional identity.
+
+Learning Path:
+
+Multi-tenancy patterns in Ruby on Rails
+
+Authentication protocols ( OAuth 2.0, OIDC)
+
+Advanced PostgreSQL indexing for organizational queries
+
+Security best practices for enterprise software
+
+Possible Mentors: TBD
+
+Project 8: Client-Side Verilog Synthesis via Yosys-Wasm
+Duration: 350 hours
+
+Difficulty: Hard
+
+Technologies: C++, WebAssembly (Emscripten), JavaScript, Yosys
+
+CircuitVerse currently supports Verilog, but synthesis often happens server-side or via complex bridges. This project aims to bring the power of Yosys (Open Synthesis Suite) directly to the browser using WebAssembly (Wasm). By migrating the synthesis engine to the client side, we can offer instantaneous Verilog-to-Circuit conversion without taxing server resources or requiring an internet connection for synthesis.
+
+This is a highly technical project that involves cross-compiling a large C++ codebase (Yosys) and creating a high-performance JavaScript wrapper to interface with the CircuitVerse simulator.
+
+Key Deliverables:
+
+Yosys-Wasm Port: A stable, optimized build of Yosys compiled to WebAssembly.
+
+Local Synthesis Pipeline: An integrated workflow where users type Verilog code and see it transformed into a CircuitVerse netlist locally.
+
+Virtual Filesystem Integration: Mapping browser-based Verilog files to the Wasm environment for multi-file module support.
+
+Performance Benchmarking: Comparative analysis of client-side vs. server-side synthesis times.
+
+Learning Path:
+
+Compiling C/C++ to WebAssembly using Emscripten
+
+Understanding RTL (Register Transfer Level) synthesis and Netlists
+
+Yosys internals and the RTLIL (RTL Intermediate Language)
+
+Browser-side performance optimization and Web Workers
+
+Possible Mentors: TBD
+
 ---
 
 ## Propose Your Own Project Idea
