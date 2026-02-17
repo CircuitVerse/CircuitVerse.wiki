@@ -1,6 +1,6 @@
 # CircuitVerse GSoC 2026 Project Ideas
 
-This document presents the project ideas for CircuitVerse’s participation in **Google Summer of Code (GSoC) 2026**. CircuitVerse is an open-source platform dedicated to digital logic education, and we invite motivated candidates to contribute to its continued growth and improvement. The following projects aim to enhance functionality, performance, scalability, and user experience. Candidates are also encouraged to submit original proposals aligned with the platform’s long-term objectives.
+This document presents the project ideas for CircuitVerse's participation in **Google Summer of Code (GSoC) 2026**. CircuitVerse is an open-source platform dedicated to digital logic education, and we invite motivated candidates to contribute to its continued growth and improvement. The following projects aim to enhance functionality, performance, scalability, and user experience. Candidates are also encouraged to submit original proposals aligned with the platform's long-term objectives.
 
 Many of the ideas listed below may be **intentionally over-scoped**. This is done to provide flexibility for candidates to tailor their proposals based on interests and strengths. The final set of deliverables will be decided through discussions between mentors and selected contributors to ensure realistic goals and effective use of the GSoC timeline.
 
@@ -43,7 +43,7 @@ This project aims to design and implement a **structured, canonical data format*
 * Graph Theory: Graph isomorphism and canonical graph representations
 * EDA standards such as SPICE and EDIF for inspiration
 
-**Possible Mentors:**  [JoshVarga](https://github.com/JoshVarga)  [Arnabdaz](https://github.com/Arnabdaz)  [Aryann Dwivedi](https://github.com/aryanndwi123)
+**Possible Mentors:** [JoshVarga](https://github.com/JoshVarga), [Arnabdaz](https://github.com/Arnabdaz), [Aryann Dwivedi](https://github.com/aryanndwi123)
 
 ---
 
@@ -53,9 +53,9 @@ This project aims to design and implement a **structured, canonical data format*
 **Difficulty:** Easy  
 **Technologies:** Ruby on Rails, JavaScript
 
-This project focuses on strengthening CircuitVerse’s classroom and assignment infrastructure to better support educators and students. Contributors will extend the assignment suite with multi-level classroom structures, enabling subgroup formation for collaborative projects and flexible submission workflows.
+This project focuses on strengthening CircuitVerse's classroom and assignment infrastructure to better support educators and students. Contributors will extend the assignment suite with multi-level classroom structures, enabling subgroup formation for collaborative projects and flexible submission workflows.
 
-The project also includes enhancing assignments with pre-built circuit templates, integrated test cases, and auto-verification from practice sessions. Improvements to Canvas LMS integration and Learning Tools Interoperability (LTI) support will further enhance CircuitVerse’s adoption in academic environments.
+The project also includes enhancing assignments with pre-built circuit templates, integrated test cases, and auto-verification from practice sessions. Improvements to Canvas LMS integration and Learning Tools Interoperability (LTI) support will further enhance CircuitVerse's adoption in academic environments.
 
 **Key Deliverables:**
 
@@ -71,7 +71,7 @@ The project also includes enhancing assignments with pre-built circuit templates
 * Canvas LMS Developer APIs
 * Learning Tools Interoperability (LTI)
 
-**Possible Mentors:** [Anas Khan](https://github.com/anxkhn) [Aman Asrani](https://github.com/Asrani-Aman) [Harsh Bhadu](https://github.com/senbo1)
+**Possible Mentors:** [Anas Khan](https://github.com/anxkhn), [Aman Asrani](https://github.com/Asrani-Aman), [Harsh Bhadu](https://github.com/senbo1)
 
 ---
 
@@ -105,7 +105,7 @@ The collaboration layer must handle concurrent edits safely and efficiently, ens
 * Conflict-Free Replicated Data Types (CRDTs)
 * Existing CRDT research and implementations ([https://crdt.tech/](https://crdt.tech))
 
-**Possible Mentors:** [Vaibhav Upreti](https://github.com/VaibhavUpreti) [Aman Asrani](https://github.com/Asrani-Aman) [Harsh Rao](https://github.com/ThatDeparted2061)
+**Possible Mentors:** [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Aman Asrani](https://github.com/Asrani-Aman), [Harsh Rao](https://github.com/ThatDeparted2061)
 
 ---
 
@@ -129,7 +129,6 @@ The project will support Moore and Mealy machines and can be extended to demonst
 
 * [http://www.cburch.com/proj/autosim/](http://www.cburch.com/proj/autosim/)
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/)
-<!--* FSM synthesis reference document -->
 
 **Possible Mentors:** [Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061)
 
@@ -162,6 +161,8 @@ The debugging tools will significantly improve learning outcomes by making circu
 
 **Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777), [Arnabdaz](https://github.com/Arnabdaz), [Niladri Adhikary](https://github.com/niladrix719)
 
+---
+
 ## Project 6: CircuitVerse Mobile App: Feature Parity with Web Platform and Deployment Readiness
 
 **Duration:** 175 hours  
@@ -174,7 +175,7 @@ The primary objective is to stabilize authentication, restore and enhance the in
 
 Additionally, the project will prepare the application for production deployment by improving code quality, fixing critical bugs, and implementing scalable architecture. Support for localization and region-specific language requirements will be strengthened, including improvements to the simulator and learning modules for multilingual users.
 
-By the end of the project, the CircuitVerse mobile application will be fully functional, reliable, and ready for public deployment, providing students worldwide with seamless access to CircuitVerse’s interactive learning resources.
+By the end of the project, the CircuitVerse mobile application will be fully functional, reliable, and ready for public deployment, providing students worldwide with seamless access to CircuitVerse's interactive learning resources.
 
 **Key Deliverables:**
 
@@ -186,7 +187,8 @@ By the end of the project, the CircuitVerse mobile application will be fully fun
 * Enhanced localization and multilingual support
 * Production-ready deployment configuration
 
-**Learning Outcomes:** 
+**Learning Outcomes:**
+
 Participants will gain hands-on experience in:
 
 * Flutter and Dart application development
@@ -196,86 +198,79 @@ Participants will gain hands-on experience in:
 * Mobile UI/UX design and accessibility standards
 * Software testing, debugging, and deployment practices
 
-**Possible Mentors:** [Hardik Sachdeva](https://github.com/hardik17771) , [Yashvant Singh](https://github.com/JatsuAkaYashvant)
+**Possible Mentors:** [Hardik Sachdeva](https://github.com/hardik17771), [Yashvant Singh](https://github.com/JatsuAkaYashvant)
 
-Project 7: Enterprise & Institutional Organization Features
-Duration: 350 hours
+---
 
-Difficulty: Medium – Hard
+## Project 7: Enterprise & Institutional Organization Features
 
-Technologies: Ruby on Rails, PostgreSQL, Devise, OAuth/OIDC
+**Duration:** 350 hours  
+**Difficulty:** Medium – Hard  
+**Technologies:** Ruby on Rails, PostgreSQL, Devise, OAuth/OIDC
 
 Currently, CircuitVerse handles users and classrooms individually. However, large universities and organizations need a way to manage multiple groups, instructors, and students under a single umbrella. This project aims to introduce an Organization layer to the platform, allowing for hierarchical management and professional-grade security features.
 
 This will involve architecting a multi-tenant-like structure where "Org Admins" can oversee multiple classrooms and ensure seamless onboarding through Single Sign-On (SSO).
 
-Key Deliverables:
+**Key Deliverables:**
 
-Hierarchical Org Structure: Ability to create an Organization and nest multiple "Groups" or "Departments" within it.
+* **Hierarchical Org Structure:** Ability to create an Organization and nest multiple "Groups" or "Departments" within it.
+* **SSO Support:** OpenID Connect (OIDC) to allow students to log in using institutional credentials (e.g., Google Workspace, Microsoft Azure AD).
+* **Role-Based Access Control (RBAC):** Distinct permissions for Org Admins, Department Leads, and Instructors.
+* **Custom Branding (Optional):** Basic support for custom subdomains (e.g., university.circuitverse.org) and logo placement for institutional identity.
 
-SSO Support:  OpenID Connect (OIDC) to allow students to log in using institutional credentials (e.g., Google Workspace, Microsoft Azure AD).
+**Learning Path:**
 
-Role-Based Access Control (RBAC): Distinct permissions for Org Admins, Department Leads, and Instructors.
+* Multi-tenancy patterns in Ruby on Rails
+* Authentication protocols (OAuth 2.0, OIDC)
+* Advanced PostgreSQL indexing for organizational queries
+* Security best practices for enterprise software
 
-Custom Branding (Optional): Basic support for custom subdomains (e.g., university.circuitverse.org) and logo placement for institutional identity.
+**Possible Mentors:** TBD
 
-Learning Path:
+---
 
-Multi-tenancy patterns in Ruby on Rails
+## Project 8: Client-Side Verilog Synthesis via Yosys-Wasm
 
-Authentication protocols ( OAuth 2.0, OIDC)
-
-Advanced PostgreSQL indexing for organizational queries
-
-Security best practices for enterprise software
-
-Possible Mentors: TBD
-
-Project 8: Client-Side Verilog Synthesis via Yosys-Wasm
-Duration: 350 hours
-
-Difficulty: Hard
-
-Technologies: C++, WebAssembly (Emscripten), JavaScript, Yosys
+**Duration:** 350 hours  
+**Difficulty:** Hard  
+**Technologies:** C++, WebAssembly (Emscripten), JavaScript, Yosys
 
 CircuitVerse currently supports Verilog, but synthesis often happens server-side or via complex bridges. This project aims to bring the power of Yosys (Open Synthesis Suite) directly to the browser using WebAssembly (Wasm). By migrating the synthesis engine to the client side, we can offer instantaneous Verilog-to-Circuit conversion without taxing server resources or requiring an internet connection for synthesis.
 
 This is a highly technical project that involves cross-compiling a large C++ codebase (Yosys) and creating a high-performance JavaScript wrapper to interface with the CircuitVerse simulator.
 
-Key Deliverables:
+**Key Deliverables:**
 
-Yosys-Wasm Port: A stable, optimized build of Yosys compiled to WebAssembly.
+* **Yosys-Wasm Port:** A stable, optimized build of Yosys compiled to WebAssembly.
+* **Local Synthesis Pipeline:** An integrated workflow where users type Verilog code and see it transformed into a CircuitVerse netlist locally.
+* **Virtual Filesystem Integration:** Mapping browser-based Verilog files to the Wasm environment for multi-file module support.
+* **Performance Benchmarking:** Comparative analysis of client-side vs. server-side synthesis times.
 
-Local Synthesis Pipeline: An integrated workflow where users type Verilog code and see it transformed into a CircuitVerse netlist locally.
+**Learning Path:**
 
-Virtual Filesystem Integration: Mapping browser-based Verilog files to the Wasm environment for multi-file module support.
+* Compiling C/C++ to WebAssembly using Emscripten
+* Understanding RTL (Register Transfer Level) synthesis and Netlists
+* Yosys internals and the RTLIL (RTL Intermediate Language)
+* Browser-side performance optimization and Web Workers
 
-Performance Benchmarking: Comparative analysis of client-side vs. server-side synthesis times.
-
-Learning Path:
-
-Compiling C/C++ to WebAssembly using Emscripten
-
-Understanding RTL (Register Transfer Level) synthesis and Netlists
-
-Yosys internals and the RTLIL (RTL Intermediate Language)
-
-Browser-side performance optimization and Web Workers
-
-Possible Mentors: TBD
+**Possible Mentors:** TBD
 
 ---
 
 ## Propose Your Own Project Idea
-Candidates are encouraged to submit original project proposals. Submissions should include:  
-1. A clear description of the proposed concept and the problem it addresses.  
-2. Supporting visual materials, such as wireframes, mockups, or screenshots.  
-3. Identification of the intended beneficiaries (e.g., students, educators, or hardware users).  
-4. A detailed implementation plan outlining the approach and timeline.  
+
+Candidates are encouraged to submit original project proposals. Submissions should include:
+
+1. A clear description of the proposed concept and the problem it addresses.
+2. Supporting visual materials, such as wireframes, mockups, or screenshots.
+3. Identification of the intended beneficiaries (e.g., students, educators, or hardware users).
+4. A detailed implementation plan outlining the approach and timeline.
 
 Prior to submission, candidates should consult with mentors on [Slack](https://circuitverse.org/slack) or [GitHub Discussions](https://github.com/orgs/CircuitVerse/discussions/5388) to refine their proposals.
 
 ---
 
 ## Conclusion
-The projects outlined above provide a foundation for meaningful contributions to CircuitVerse during GSoC 2026. Each initiative offers opportunities for skill development and collaboration within an open-source community dedicated to advancing digital logic education. Candidates may select a listed project or propose a unique idea, and we look forward to working together to enhance the platform’s capabilities.
+
+The projects outlined above provide a foundation for meaningful contributions to CircuitVerse during GSoC 2026. Each initiative offers opportunities for skill development and collaboration within an open-source community dedicated to advancing digital logic education. Candidates may select a listed project or propose a unique idea, and we look forward to working together to enhance the platform's capabilities.
