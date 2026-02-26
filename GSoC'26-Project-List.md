@@ -75,41 +75,7 @@ The project also includes enhancing assignments with pre-built circuit templates
 
 ---
 
-## Project 3: Simulator Real-Time Collaboration
-
-**Duration:** 175 – 350 hours  
-**Difficulty:** Hard  
-**Technologies:** JavaScript, Canvas API, Ruby on Rails
-
-This project introduces real-time collaborative editing in the CircuitVerse simulator, allowing multiple users to work on the same circuit simultaneously. The goal is to enable seamless collaboration similar to shared document editors, making it easier for teams, classrooms, and study groups to design and debug circuits together.
-
-The collaboration layer must handle concurrent edits safely and efficiently, ensuring consistency across clients even under conflicting updates.
-
-**Key Deliverables:**
-
-* Real-time multi-user circuit editing
-* Session-based collaboration system
-* User presence indicators (avatars and names)
-* Permission-based access control
-
-**Follow-up Features:**
-
-* Session creation and invite links
-* Read-only vs edit permissions
-* CRDT-based conflict resolution (e.g., Yjs or similar graph-friendly CRDTs)
-
-**Learning Path:**
-
-* CircuitVerse simulator architecture
-* Real-time systems and WebSockets
-* Conflict-Free Replicated Data Types (CRDTs)
-* Existing CRDT research and implementations ([https://crdt.tech/](https://crdt.tech))
-
-**Possible Mentors:** [Vaibhav Upreti](https://github.com/VaibhavUpreti), [Aman Asrani](https://github.com/Asrani-Aman), [Harsh Rao](https://github.com/ThatDeparted2061)
-
----
-
-## Project 4: FSM to Circuit Synthesizer
+## Project 2: FSM to Circuit Synthesizer
 
 **Duration:** 175 hours  
 **Difficulty:** Medium  
@@ -134,7 +100,7 @@ The project will support Moore and Mealy machines and can be extended to demonst
 
 ---
 
-## Project 5: Interactive Circuit Debugging Suite
+## Project 4: Interactive Circuit Debugging Suite
 
 **Duration:** 175 – 350 hours  
 **Difficulty:** Hard  
@@ -163,7 +129,7 @@ The debugging tools will significantly improve learning outcomes by making circu
 
 ---
 
-## Project 6: CircuitVerse Mobile App: Feature Parity with Web Platform and Deployment Readiness
+## Project 5: CircuitVerse Mobile App: Feature Parity with Web Platform and Deployment Readiness
 
 **Duration:** 175 hours  
 **Difficulty:** Medium  
@@ -202,7 +168,7 @@ Participants will gain hands-on experience in:
 
 ---
 
-## Project 7: Enterprise & Institutional Organization Features
+## Project 6: Enterprise & Institutional Organization Features
 
 **Duration:** 350 hours  
 **Difficulty:** Medium – Hard  
@@ -230,31 +196,32 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 ---
 
-## Project 8: Client-Side Verilog Synthesis via Yosys-Wasm
+## Project 7: Client-Side Verilog Synthesis (Rewriting yosys2digitaljs-server)
 
 **Duration:** 350 hours  
 **Difficulty:** Hard  
-**Technologies:** C++, WebAssembly (Emscripten), JavaScript, Yosys
+**Technologies:** JavaScript/TypeScript, WebAssembly (YoWASP/YosysJS), CircuitVerse Internals
 
-CircuitVerse currently supports Verilog, but synthesis often happens server-side or via complex bridges. This project aims to bring the power of Yosys (Open Synthesis Suite) directly to the browser using WebAssembly (Wasm). By migrating the synthesis engine to the client side, we can offer instantaneous Verilog-to-Circuit conversion without taxing server resources or requiring an internet connection for synthesis.
+### Objective
+Currently, Verilog synthesis depends on a remote Node.js server (`yosys2digitaljs-server`). This project aims to **eliminate all network calls** by porting the synthesis and conversion logic entirely to the browser. This is a critical requirement for making the **CircuitVerse Desktop version** fully functional offline, ensuring it remains a self-contained EDA tool without external API dependencies.
 
-This is a highly technical project that involves cross-compiling a large C++ codebase (Yosys) and creating a high-performance JavaScript wrapper to interface with the CircuitVerse simulator.
 
-**Key Deliverables:**
 
-* **Yosys-Wasm Port:** A stable, optimized build of Yosys compiled to WebAssembly.
-* **Local Synthesis Pipeline:** An integrated workflow where users type Verilog code and see it transformed into a CircuitVerse netlist locally.
-* **Virtual Filesystem Integration:** Mapping browser-based Verilog files to the Wasm environment for multi-file module support.
-* **Performance Benchmarking:** Comparative analysis of client-side vs. server-side synthesis times.
+### Key Deliverables
+* **Wasm Synthesis Engine:** Integrate **YoWASP** (Yosys via WebAssembly) into the frontend via Web Workers to perform local synthesis without blocking the main UI thread.
+* **The Conversion Engine:** Rewrite the `yosys2digitaljs` logic to translate Yosys JSON netlists directly into CircuitVerse-compatible structures.
 
-**Learning Path:**
+* **Offline Validation:** Ensure the entire pipeline works within Tauri environments without any external network requests.
 
-* Compiling C/C++ to WebAssembly using Emscripten
-* Understanding RTL (Register Transfer Level) synthesis and Netlists
-* Yosys internals and the RTLIL (RTL Intermediate Language)
-* Browser-side performance optimization and Web Workers
+### Learning Path
+* **WebAssembly:** Running complex C++ tools in a sandboxed browser environment using Emscripten-based builds.
+* **RTL Synthesis:** Understanding the translation from HDL (Hardware Description Language) to gate-level netlists.
+* **Automated Layouts:** Solving the "spaghetti wiring" problem using graph theory and layout engines.
 
-**Possible Mentors:** TBD
+### Possible Mentors
+
+TBD
+
 
 ---
 
