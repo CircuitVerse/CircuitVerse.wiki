@@ -196,32 +196,34 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 ---
 
-## Project 7: Client-Side Verilog Synthesis (Rewriting yosys2digitaljs-server)
+## Project 8: Client-Side Verilog Synthesis & Simulator Stability
 
 **Duration:** 350 hours  
 **Difficulty:** Hard  
-**Technologies:** JavaScript/TypeScript, WebAssembly (YoWASP/YosysJS), CircuitVerse Internals
+**Technologies:** Vue.js, JavaScript/TypeScript, WebAssembly (YoWASP/YosysJS), Tauri, Rust
 
 ### Objective
-Currently, Verilog synthesis depends on a remote Node.js server (`yosys2digitaljs-server`). This project aims to **eliminate all network calls** by porting the synthesis and conversion logic entirely to the browser. This is a critical requirement for making the **CircuitVerse Desktop version** fully functional offline, ensuring it remains a self-contained EDA tool without external API dependencies.
+This project aims to modernize the CircuitVerse synthesis pipeline and stabilize the core simulator environment. The primary goal is to **eliminate all network calls** for Verilog synthesis, enabling the **CircuitVerse Desktop version** to function entirely offline. By porting synthesis logic to the browser and moving toward a Tauri-based desktop architecture, we ensure a faster, more privacy-respecting, and robust experience for all users.
 
 
 
 ### Key Deliverables
-* **Wasm Synthesis Engine:** Integrate **YoWASP** (Yosys via WebAssembly) into the frontend via Web Workers to perform local synthesis without blocking the main UI thread.
-* **The Conversion Engine:** Rewrite the `yosys2digitaljs` logic to translate Yosys JSON netlists directly into CircuitVerse-compatible structures.
-
-* **Offline Validation:** Ensure the entire pipeline works within Tauri environments without any external network requests.
+* **Simulator Stabilization (Vue.js):** Hardened the Vue-based version of the simulator for `circuitverse.org`, fixing critical UI/UX bugs and performance bottlenecks to ensure production readiness.
+* **Tauri-based Desktop Application:** Enhance and stabilize the desktop application using Tauri, ensuring cross-platform reliability and efficient resource management.
+* **Wasm Synthesis Engine (The Rewrite):** Develop a client-side layer to replace `yosys2digitaljs-server`. This involves:
+    * Integrating **YoWASP** (Yosys via WebAssembly) via Web Workers.
+    * Rewriting the translation logic to map Yosys JSON netlists directly to CircuitVerse components.
+* **Primitive Mapping & Auto-Layout:** Create a robust translation layer for Yosys cells (e.g., `$_AND_`, `$_DFF_`) and implement a graph-based layout algorithm (e.g., ELK.js) to programmatically arrange synthesized gates.
+* **Offline Readiness:** Ensure the entire synthesis pipeline is self-contained within the Tauri/Desktop environment without any external API or backend dependencies.
 
 ### Learning Path
-* **WebAssembly:** Running complex C++ tools in a sandboxed browser environment using Emscripten-based builds.
-* **RTL Synthesis:** Understanding the translation from HDL (Hardware Description Language) to gate-level netlists.
-* **Automated Layouts:** Solving the "spaghetti wiring" problem using graph theory and layout engines.
+* **Vue.js & State Management:** Debugging and optimizing complex reactive components.
+* **WebAssembly & Tauri:** Running heavy C++ logic in a sandboxed environment and interfacing it with a Rust-based desktop framework.
+* **RTL Synthesis:** Understanding the translation from HDL to gate-level netlists.
+* **Graph Theory:** Applying automated layout engines to prevent "spaghetti" wiring in synthesized circuits.
 
 ### Possible Mentors
-
 TBD
-
 
 ---
 
