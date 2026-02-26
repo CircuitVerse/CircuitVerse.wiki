@@ -196,7 +196,7 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 ---
 
-## Project 8: Client-Side Verilog Synthesis & Simulator Stability
+## Project 7: Client-Side Verilog Synthesis & Simulator Stability
 
 **Duration:** 350 hours  
 **Difficulty:** Hard  
