@@ -75,7 +75,7 @@ The project also includes enhancing assignments with pre-built circuit templates
 
 ---
 
-## Project 2: FSM to Circuit Synthesizer
+## Project 3: FSM to Circuit Synthesizer
 
 **Duration:** 175 hours  
 **Difficulty:** Medium  
