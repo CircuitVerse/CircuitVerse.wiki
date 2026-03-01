@@ -57,7 +57,7 @@ This project focuses on strengthening CircuitVerse's classroom and assignment in
 
 The project also includes enhancing assignments with pre-built circuit templates, integrated test cases, and auto-verification from practice sessions. Improvements to Canvas LMS integration and Learning Tools Interoperability (LTI) support will further enhance CircuitVerse's adoption in academic environments.
 
-**Key Deliverables:**
+**Key Deliverables**
 
 * Multi-level classroom and subgroup support
 * Group and individual assignment workflows
@@ -108,11 +108,12 @@ The project will support Moore and Mealy machines and can be extended to demonst
 
 Circuitverse.org currently uses the legacy simulator written using Jquery UI. We need to replace it with the Vuejs version and make it live on circuitverse.org
 
-** Key Deliverables **
+**Key Deliverables**
 
 * Separate simulator-<version>.js and simulator-embed-<version>.js as separate output files.
 * Integrate simulator session with rails session
 * Implement authentication mechanism for desktop version using Tauri
+* Improve circuit debugging experiance
 
 **Learning Path:**
 
