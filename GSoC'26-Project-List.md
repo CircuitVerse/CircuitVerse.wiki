@@ -186,7 +186,9 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 * Advanced PostgreSQL indexing for organizational queries
 * Security best practices for enterprise software
 
-**Possible Mentors:** TBD
+**Possible Mentors:**
+
+Vedant Jain 
 
 ---
 
@@ -217,7 +219,8 @@ This project aims to modernize the CircuitVerse synthesis pipeline. The primary 
 * **Graph Theory:** Applying automated layout engines to prevent "spaghetti" wiring in synthesized circuits.
 
 ### Possible Mentors
-TBD
+
+[Vivek Kumar](https://github.com/092vk)
 
 ---
 
