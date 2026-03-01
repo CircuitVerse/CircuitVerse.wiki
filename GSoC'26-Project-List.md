@@ -100,30 +100,23 @@ The project will support Moore and Mealy machines and can be extended to demonst
 
 ---
 
-## Project 4: Interactive Circuit Debugging Suite
+## Project 4: CircuitVerse Simulator integration
 
 **Duration:** 175 – 350 hours  
 **Difficulty:** Hard  
 **Technologies:** HTML5, CSS, JavaScript, Canvas API
 
-CircuitVerse currently provides limited control over simulation execution, making it difficult for users to precisely identify when and where logical errors occur. This project aims to build a comprehensive, interactive debugging suite that allows users to inspect, pause, rewind, and analyze circuit behavior over time.
+Circuitverse.org currently uses the legacy simulator written using Jquery UI. We need to replace it with the Vuejs version and make it live on circuitverse.org
 
-The debugging tools will significantly improve learning outcomes by making circuit execution transparent and explorable.
+** Key Deliverables **
 
-**Key Features:**
-
-* **Bidirectional Time-Stepping:** Step forward and backward through simulation states using a state history buffer.
-* **Timeline Scrubbing:** Visual timeline slider for navigating simulation history.
-* **Logic-Triggered Breakpoints:** Automatically pause simulation when specific wires or components reach defined states.
-* **Live Probes & Hover Inspection:** Inspect wire values and bus data via tooltips or a watch panel.
-* **State Snapshots:** Save and restore complete circuit states instantly.
-* **Visual Signal Propagation:** Optional slow-motion mode highlighting active signal paths.
+* Separate simulator-<version>.js and simulator-embed-<version>.js as separate output files.
+* Integrate simulator session with rails session
+* Implement authentication mechanism for desktop version using Tauri
 
 **Learning Path:**
 
 * CircuitVerse simulator internals
-* State replay and time-travel debugging concepts
-* Existing circuit replay and visualization
 
 **Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777), [Arnabdaz](https://github.com/Arnabdaz), [Niladri Adhikary](https://github.com/niladrix719)
 
@@ -180,9 +173,9 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 **Key Deliverables:**
 
-* **Hierarchical Org Structure:** Ability to create an Organization and nest multiple "Groups" or "Departments" within it.
+* **Hierarchical Org Structure:** Ability to create an Organization and nest multiple "Groups" within it.
 * **SSO Support:** OpenID Connect (OIDC) to allow students to log in using institutional credentials (e.g., Google Workspace, Microsoft Azure AD).
-* **Role-Based Access Control (RBAC):** Distinct permissions for Org Admins, Department Leads, and Instructors.
+* **Role-Based Access Control (RBAC):** Distinct permissions for Org Admins, Group Leads, and Instructors.
 * **Custom Branding (Optional):** Basic support for custom subdomains (e.g., university.circuitverse.org) and logo placement for institutional identity.
 
 **Learning Path:**
@@ -196,14 +189,14 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 ---
 
-## Project 7: Client-Side Verilog Synthesis & Simulator Stability
+## Project 7: Client-Side Verilog Synthesis
 
 **Duration:** 350 hours  
 **Difficulty:** Hard  
 **Technologies:** Vue.js, JavaScript/TypeScript, WebAssembly (YoWASP/YosysJS), Tauri, Rust
 
 ### Objective
-This project aims to modernize the CircuitVerse synthesis pipeline and stabilize the core simulator environment. The primary goal is to **eliminate all network calls** for Verilog synthesis, enabling the **CircuitVerse Desktop version** to function entirely offline. By porting synthesis logic to the browser and moving toward a Tauri-based desktop architecture, we ensure a faster, more privacy-respecting, and robust experience for all users.
+This project aims to modernize the CircuitVerse synthesis pipeline. The primary goal is to **eliminate all network calls** for Verilog synthesis, enabling the **CircuitVerse Desktop version** to function entirely offline. By porting synthesis logic to the browser and moving toward a Tauri-based desktop architecture, we ensure a faster, more privacy-respecting, and robust experience for all users.
 
 
 
