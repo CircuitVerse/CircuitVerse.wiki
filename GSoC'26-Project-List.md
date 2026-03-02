@@ -202,14 +202,11 @@ Vedant Jain
 This project aims to modernize the CircuitVerse synthesis pipeline. The primary goal is to **eliminate all network calls** for Verilog synthesis, enabling the **CircuitVerse Desktop version** to function entirely offline. By porting synthesis logic to the browser and moving toward a Tauri-based desktop architecture, we ensure a faster, more privacy-respecting, and robust experience for all users.
 
 
-
 ### Key Deliverables
-* **Simulator Stabilization (Vue.js):** Hardened the Vue-based version of the simulator for `circuitverse.org`, fixing critical UI/UX bugs and performance bottlenecks to ensure production readiness.
-* **Tauri-based Desktop Application:** Enhance and stabilize the desktop application using Tauri, ensuring cross-platform reliability and efficient resource management.
+
 * **Wasm Synthesis Engine (The Rewrite):** Develop a client-side layer to replace `yosys2digitaljs-server`. This involves:
     * Integrating **YoWASP** (Yosys via WebAssembly) via Web Workers.
-    * Rewriting the translation logic to map Yosys JSON netlists directly to CircuitVerse components.
-* **Primitive Mapping & Auto-Layout:** Create a robust translation layer for Yosys cells (e.g., `$_AND_`, `$_DFF_`) and implement a graph-based layout algorithm (e.g., ELK.js) to programmatically arrange synthesized gates.
+    * Replace yosys interface from running cli program to invoking web assembly build .
 * **Offline Readiness:** Ensure the entire synthesis pipeline is self-contained within the Tauri/Desktop environment without any external API or backend dependencies.
 
 ### Learning Path
