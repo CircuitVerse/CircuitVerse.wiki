@@ -113,7 +113,7 @@ Circuitverse.org currently uses the legacy simulator written using Jquery UI. We
 * Separate simulator-<version>.js and simulator-embed-<version>.js as separate output files.
 * Integrate simulator session with rails session
 * Implement authentication mechanism for desktop version using Tauri
-* Improve circuit debugging experiance
+* Improve circuit debugging experience
 
 **Learning Path:**
 
