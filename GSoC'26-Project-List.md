@@ -119,7 +119,7 @@ Circuitverse.org currently uses the legacy simulator written using Jquery UI. We
 
 * CircuitVerse simulator internals
 
-**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777), [Arnabdaz](https://github.com/Arnabdaz), [Niladri Adhikary](https://github.com/niladrix719)
+**Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777), [Arnabdaz](https://github.com/Arnabdaz), [Niladri Adhikary](https://github.com/niladrix719), [Harsh Rao](https://github.com/ThatDeparted2061)
 
 ---
 
@@ -217,7 +217,7 @@ This project aims to modernize the CircuitVerse synthesis pipeline. The primary 
 
 ### Possible Mentors
 
-[Vivek Kumar](https://github.com/092vk)
+[Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061)
 
 ---
 
