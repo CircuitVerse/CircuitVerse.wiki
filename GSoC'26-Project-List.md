@@ -188,7 +188,7 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 **Possible Mentors:**
 
-Vedant Jain 
+Vedant Jain , Yashika Jotwani, Pratham
 
 ---
 
