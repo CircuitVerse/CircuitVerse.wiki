@@ -96,7 +96,7 @@ The project will support Moore and Mealy machines and can be extended to demonst
 * [http://www.cburch.com/proj/autosim/](http://www.cburch.com/proj/autosim/)
 * [http://madebyevan.com/fsm/](http://madebyevan.com/fsm/)
 
-**Possible Mentors:** [Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061)
+**Possible Mentors:** [Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061) [Dr. Gargi khanna](https://www.nith.ac.in/upload/Dr_gargi.pdf)
 
 ---
 
