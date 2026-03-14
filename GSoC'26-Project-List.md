@@ -120,6 +120,7 @@ Circuitverse.org currently uses the legacy simulator written using Jquery UI. We
 * CircuitVerse simulator internals
 
 **Possible Mentors:** [Nihal Rajpal](https://github.com/Nihal4777), [Arnabdaz](https://github.com/Arnabdaz), [Niladri Adhikary](https://github.com/niladrix719)
+
 ---
 
 ## Project 5: CircuitVerse Mobile App: Feature Parity with Web Platform and Deployment Readiness
