@@ -217,7 +217,7 @@ This project aims to modernize the CircuitVerse synthesis pipeline. The primary 
 
 ### Possible Mentors
 
-[Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061)
+[Vivek Kumar](https://github.com/092vk), [Harsh Rao](https://github.com/ThatDeparted2061), [Nihal Rajpal](https://github.com/Nihal4777)
 
 ---
 
