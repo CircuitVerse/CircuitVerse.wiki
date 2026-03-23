@@ -194,7 +194,7 @@ This will involve architecting a multi-tenant-like structure where "Org Admins" 
 
 ## Project 7: Client-Side Verilog Synthesis
 
-**Duration:** 350 hours  
+**Duration:** 175 hours  
 **Difficulty:** Hard  
 **Technologies:** Vue.js, JavaScript/TypeScript, WebAssembly (YoWASP/YosysJS), Tauri, Rust
 
