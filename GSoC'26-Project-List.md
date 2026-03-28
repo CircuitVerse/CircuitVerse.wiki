@@ -208,6 +208,8 @@ This project aims to modernize the CircuitVerse synthesis pipeline. The primary 
     * Integrating **YoWASP** (Yosys via WebAssembly) via Web Workers.
     * Replace yosys interface from running cli program to invoking web assembly build .
 * **Offline Readiness:** Ensure the entire synthesis pipeline is self-contained within the Tauri/Desktop environment without any external API or backend dependencies.
+* **Cloud Sync: Authenticated Circuit Import (Offline-First Integration):** Enable authenticated users to securely import and locally cache their cloud circuits for offline use in the desktop app.
+* **Bi-Directional Sync with Conflict Resolution:** Implement a sync system to push local changes to the cloud with conflict resolution to maintain consistency across versions. 
 
 ### Learning Path
 * **Vue.js & State Management:** Debugging and optimizing complex reactive components.
