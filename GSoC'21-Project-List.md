@@ -4,8 +4,6 @@ Join our [Slack Channel](https://join.slack.com/t/circuitverse-team/shared_invit
 
 Use our [Template](https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit?usp=sharing) for the proposal. We recommend the use of google docs for the proposal. 
 
-**Each Project has a bonus task to be done along with the proposal. Check the task list here - https://docs.google.com/document/d/1icZJRQr3yueFOPj3Nb7UIyHvyiFmXH0gGAUpa3pm9yU/edit**
-
 # Project 1 - Testbench Project
 
 **Difficulty:** Hard
